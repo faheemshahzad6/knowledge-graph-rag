@@ -1,19 +1,23 @@
 [project]
 name = "knowledge-graph-rag"
-version = "0.0.0"
-description = "Knowledge graph beside vector search: placeholder, nothing run yet."
+version = "0.1.0"
+description = "A knowledge graph with a fixed schema beside vector search, measured against vector-only answering."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.12"
-# Planned dependencies. Not yet locked: versions will be pinned when the first stage runs.
+requires-python = ">=3.12,<3.13"
 dependencies = [
-    "neo4j",
     "gliner",
     "sentence-transformers",
-    "transformers",
-    "torch",
-    "pydantic",
+    "mlx-lm",
+    "networkx",
+    "rapidfuzz",
+    "numpy",
+]
+
+[dependency-groups]
+dev = [
     "pytest",
+    "ruff",
 ]
 
 [build-system]
@@ -22,3 +26,11 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/knowledge_graph_rag"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# The router prompt holds one-line JSON examples.
+per-file-ignores = { "src/knowledge_graph_rag/answer.py" = ["E501"] }

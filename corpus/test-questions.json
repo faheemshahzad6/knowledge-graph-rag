@@ -1,0 +1,2491 @@
+[
+ {
+  "id": "q001",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2024-037?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2024-037"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q002",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2026-184?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1019"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-184"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q003",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2024-190?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2024-190"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q004",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2026-005?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2026-005"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q005",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2024-086?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1012"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2024-086"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q006",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2025-039?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1019"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2025-039"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q007",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2024-055?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1007"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2024-055"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q008",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2024-141?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1006"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2024-141"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q009",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2024-022?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2024-022"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q010",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2026-193?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-193"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q011",
+  "type": "lookup",
+  "question": "Who is the supplier under contract SA-2024-092?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1016"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2024-092"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q012",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2025-003?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1021"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2025-003"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q013",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2025-005?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1020"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2025-005"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q014",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2024-068?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2024-068"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q015",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2026-193?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1004"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2026-193"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q016",
+  "type": "lookup",
+  "question": "Who is the supplier under contract SA-2025-042?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1015"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2025-042"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q017",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2026-016?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1010"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-016"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q018",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2026-041?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1005"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-041"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q019",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2025-160?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2025-160"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q020",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2026-039?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-039"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q021",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2025-032?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1013"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2025-032"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q022",
+  "type": "lookup",
+  "question": "Who is the supplier under contract SA-2025-131?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1012"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2025-131"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q023",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2026-116?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1011"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-116"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q024",
+  "type": "lookup",
+  "question": "Who is the supplier under contract SA-2026-059?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2026-059"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q025",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2024-068?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1018"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2024-068"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q026",
+  "type": "list",
+  "question": "List every supplier that supplies the gasket GS-551.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1012",
+   "S-1018",
+   "S-1019",
+   "S-1021"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "GS-551"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q027",
+  "type": "list",
+  "question": "List every part covered by our contracts with Berora Metal.",
+  "answer_type": "part",
+  "gold": [
+   "BR-812",
+   "CV-485",
+   "IM-470",
+   "SH-212",
+   "SH-649"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1004"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q028",
+  "type": "list",
+  "question": "Which suppliers do we buy part PC-455 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1003",
+   "S-1008",
+   "S-1011"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "PC-455"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q029",
+  "type": "list",
+  "question": "List every supplier that supplies the mounting bracket BR-312.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1005",
+   "S-1006",
+   "S-1008",
+   "S-1009",
+   "S-1016",
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-312"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q030",
+  "type": "list",
+  "question": "Which suppliers do we buy part BR-599 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1008",
+   "S-1011",
+   "S-1013",
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-599"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q031",
+  "type": "list",
+  "question": "List every part covered by our contracts with Kinpelnel Seals.",
+  "answer_type": "part",
+  "gold": [
+   "BR-312",
+   "BR-472",
+   "BR-599",
+   "GS-645",
+   "IM-127",
+   "IM-405",
+   "PC-455",
+   "PC-630",
+   "SH-212",
+   "SH-806",
+   "SP-225",
+   "SP-419",
+   "SP-591"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1008"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q032",
+  "type": "list",
+  "question": "List every supplier that supplies the mounting bracket BR-867.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1002",
+   "S-1006",
+   "S-1010"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-867"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q033",
+  "type": "list",
+  "question": "Which suppliers do we buy part SP-591 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003",
+   "S-1007",
+   "S-1008",
+   "S-1009",
+   "S-1012",
+   "S-1015",
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "SP-591"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q034",
+  "type": "list",
+  "question": "Which parts does Oramotre Components supply to us? List all of them.",
+  "answer_type": "part",
+  "gold": [
+   "BR-599",
+   "FL-715",
+   "FL-890",
+   "IM-405",
+   "SH-649",
+   "VH-310"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1013"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q035",
+  "type": "list",
+  "question": "Which parts does Tredex Castings supply to us? List all of them.",
+  "answer_type": "part",
+  "gold": [
+   "BR-472",
+   "BR-593",
+   "BR-812",
+   "CV-126",
+   "GS-551",
+   "GS-645",
+   "IM-405",
+   "SH-212",
+   "SP-419"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1019"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q036",
+  "type": "list",
+  "question": "List every supplier that supplies the compression spring SP-419.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1008",
+   "S-1017",
+   "S-1019"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "SP-419"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q037",
+  "type": "list",
+  "question": "Which parts does Komoqu Castings supply to us? List all of them.",
+  "answer_type": "part",
+  "gold": [
+   "CV-472",
+   "SH-649",
+   "SP-591"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1015"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q038",
+  "type": "list",
+  "question": "Which parts does Tredexmo Plastics supply to us? List all of them.",
+  "answer_type": "part",
+  "gold": [
+   "BR-312",
+   "BR-472",
+   "BR-599",
+   "BR-812",
+   "FL-858",
+   "GS-645",
+   "IM-127",
+   "SH-212",
+   "SP-419",
+   "SP-591",
+   "VH-204",
+   "VH-310",
+   "VH-680"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1017"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q039",
+  "type": "list",
+  "question": "List every supplier that supplies the mounting bracket BR-247.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1006",
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-247"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q040",
+  "type": "list",
+  "question": "Which suppliers do we buy part GS-168 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1012",
+   "S-1014",
+   "S-1020"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "GS-168"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q041",
+  "type": "list",
+  "question": "List every part covered by our contracts with Kinlin Industries.",
+  "answer_type": "part",
+  "gold": [
+   "BR-312",
+   "CV-126",
+   "SH-806"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1005"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q042",
+  "type": "list",
+  "question": "List every supplier that supplies the mounting bracket BR-593.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1010",
+   "S-1011",
+   "S-1019"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-593"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q043",
+  "type": "list",
+  "question": "List every supplier that supplies the gasket GS-645.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003",
+   "S-1007",
+   "S-1008",
+   "S-1017",
+   "S-1019",
+   "S-1022"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "GS-645"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q044",
+  "type": "list",
+  "question": "Which suppliers do we buy part FL-890 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1003",
+   "S-1007",
+   "S-1009",
+   "S-1010",
+   "S-1012",
+   "S-1013",
+   "S-1021"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "FL-890"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q045",
+  "type": "list",
+  "question": "List every supplier that supplies the drive shaft SH-806.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003",
+   "S-1005",
+   "S-1008",
+   "S-1014"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "SH-806"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q046",
+  "type": "list",
+  "question": "Which parts does Marastva Components supply to us? List all of them.",
+  "answer_type": "part",
+  "gold": [
+   "BR-312",
+   "BR-599",
+   "BR-812",
+   "FL-890",
+   "GS-168",
+   "GS-551",
+   "PC-455",
+   "SH-212",
+   "SP-225",
+   "SP-419",
+   "VH-204"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1001"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q047",
+  "type": "list",
+  "question": "List every part covered by our contracts with Pelkin Forge.",
+  "answer_type": "part",
+  "gold": [
+   "BR-472",
+   "BU-503",
+   "FL-890",
+   "GS-551",
+   "SH-628",
+   "SP-225"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1021"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q048",
+  "type": "list",
+  "question": "Which suppliers do we buy part BR-472 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003",
+   "S-1008",
+   "S-1009",
+   "S-1017",
+   "S-1019",
+   "S-1021"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-472"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q049",
+  "type": "list",
+  "question": "Which parts does Motovtre Components supply to us? List all of them.",
+  "answer_type": "part",
+  "gold": [
+   "BR-593",
+   "BR-867",
+   "FL-890",
+   "SP-225",
+   "VH-204",
+   "VH-680"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1010"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q050",
+  "type": "list",
+  "question": "Which suppliers do we buy part SH-649 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1004",
+   "S-1013",
+   "S-1015"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "SH-649"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q051",
+  "type": "count",
+  "question": "How many contracts cover part FL-858?",
+  "answer_type": "count",
+  "gold": 2,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "FL-858"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q052",
+  "type": "count",
+  "question": "How many contracts cover part BR-312?",
+  "answer_type": "count",
+  "gold": 8,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "BR-312"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q053",
+  "type": "count",
+  "question": "How many different suppliers deliver to the Brno plant?",
+  "answer_type": "count",
+  "gold": 3,
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "plant",
+     "Brno"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q054",
+  "type": "count",
+  "question": "How many contracts cover part BR-812?",
+  "answer_type": "count",
+  "gold": 7,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "BR-812"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q055",
+  "type": "count",
+  "question": "How many contracts cover part SH-212?",
+  "answer_type": "count",
+  "gold": 6,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "SH-212"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q056",
+  "type": "count",
+  "question": "How many contracts cover part BU-163?",
+  "answer_type": "count",
+  "gold": 0,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "BU-163"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q057",
+  "type": "count",
+  "question": "How many different parts are delivered to the Brno plant under our contracts?",
+  "answer_type": "count",
+  "gold": 9,
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "plant",
+     "Brno"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q058",
+  "type": "count",
+  "question": "How many contracts cover part VH-310?",
+  "answer_type": "count",
+  "gold": 2,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "VH-310"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q059",
+  "type": "count",
+  "question": "How many different parts are delivered to the Timisoara plant under our contracts?",
+  "answer_type": "count",
+  "gold": 19,
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "plant",
+     "Timisoara"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q060",
+  "type": "count",
+  "question": "How many contracts cover part FL-715?",
+  "answer_type": "count",
+  "gold": 3,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "FL-715"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q061",
+  "type": "count",
+  "question": "How many contracts cover part PC-630?",
+  "answer_type": "count",
+  "gold": 1,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "PC-630"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q062",
+  "type": "count",
+  "question": "How many different suppliers deliver to the Linz plant?",
+  "answer_type": "count",
+  "gold": 4,
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q063",
+  "type": "count",
+  "question": "How many different suppliers deliver to the Gyor plant?",
+  "answer_type": "count",
+  "gold": 5,
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "plant",
+     "Gyor"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q064",
+  "type": "count",
+  "question": "How many different parts are delivered to the Porto plant under our contracts?",
+  "answer_type": "count",
+  "gold": 23,
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "plant",
+     "Porto"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q065",
+  "type": "count",
+  "question": "How many contracts cover part SH-749?",
+  "answer_type": "count",
+  "gold": 2,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "SH-749"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q066",
+  "type": "count",
+  "question": "How many contracts cover part GS-168?",
+  "answer_type": "count",
+  "gold": 4,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "GS-168"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q067",
+  "type": "count",
+  "question": "How many contracts cover part BR-599?",
+  "answer_type": "count",
+  "gold": 6,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "BR-599"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q068",
+  "type": "count",
+  "question": "How many contracts cover part VH-204?",
+  "answer_type": "count",
+  "gold": 6,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "VH-204"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q069",
+  "type": "count",
+  "question": "How many contracts cover part FL-271?",
+  "answer_type": "count",
+  "gold": 0,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "FL-271"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q070",
+  "type": "count",
+  "question": "How many contracts cover part SP-225?",
+  "answer_type": "count",
+  "gold": 7,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "SP-225"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q071",
+  "type": "count",
+  "question": "How many different suppliers deliver to the Timisoara plant?",
+  "answer_type": "count",
+  "gold": 7,
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "plant",
+     "Timisoara"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q072",
+  "type": "count",
+  "question": "How many contracts cover part VH-680?",
+  "answer_type": "count",
+  "gold": 4,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "VH-680"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q073",
+  "type": "count",
+  "question": "How many contracts cover part PC-455?",
+  "answer_type": "count",
+  "gold": 4,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "PC-455"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q074",
+  "type": "count",
+  "question": "How many contracts cover part BR-247?",
+  "answer_type": "count",
+  "gold": 2,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "BR-247"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q075",
+  "type": "count",
+  "question": "How many contracts cover part PC-590?",
+  "answer_type": "count",
+  "gold": 1,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "PC-590"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q076",
+  "type": "two-hop",
+  "question": "Which of our suppliers of BR-472 also deliver to the Gyor plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-472"
+    ],
+    [
+     "plant",
+     "Gyor"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q077",
+  "type": "two-hop",
+  "question": "Which of our suppliers of BR-472 also deliver to the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008",
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-472"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q078",
+  "type": "two-hop",
+  "question": "Which of our suppliers of BR-812 also deliver to the Porto plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1009",
+   "S-1017",
+   "S-1019"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-812"
+    ],
+    [
+     "plant",
+     "Porto"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q079",
+  "type": "two-hop",
+  "question": "Which of our suppliers of IM-405 also deliver to the Gyor plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "IM-405"
+    ],
+    [
+     "plant",
+     "Gyor"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q080",
+  "type": "two-hop",
+  "question": "Of the suppliers of the pump casing PC-455, which ones supply the Porto plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1003",
+   "S-1011"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "PC-455"
+    ],
+    [
+     "plant",
+     "Porto"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q081",
+  "type": "two-hop",
+  "question": "Of the suppliers of the bushing BU-503, which ones supply the Timisoara plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1014"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BU-503"
+    ],
+    [
+     "plant",
+     "Timisoara"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q082",
+  "type": "two-hop",
+  "question": "Which of our suppliers of BR-247 also deliver to the Kocaeli plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-247"
+    ],
+    [
+     "plant",
+     "Kocaeli"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q083",
+  "type": "two-hop",
+  "question": "Of the suppliers of the impeller IM-405, which ones supply the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008",
+   "S-1013"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "IM-405"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q084",
+  "type": "two-hop",
+  "question": "Which of our suppliers of FL-858 also deliver to the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "FL-858"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q085",
+  "type": "two-hop",
+  "question": "Which of our suppliers of VH-204 also deliver to the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1012",
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "VH-204"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q086",
+  "type": "two-hop",
+  "question": "Which of our suppliers of PC-455 also deliver to the Gyor plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "PC-455"
+    ],
+    [
+     "plant",
+     "Gyor"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q087",
+  "type": "two-hop",
+  "question": "Which of our suppliers of GS-168 also deliver to the Timisoara plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1014",
+   "S-1020"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "GS-168"
+    ],
+    [
+     "plant",
+     "Timisoara"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q088",
+  "type": "two-hop",
+  "question": "Of the suppliers of the mounting bracket BR-593, which ones supply the Timisoara plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1011"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-593"
+    ],
+    [
+     "plant",
+     "Timisoara"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q089",
+  "type": "two-hop",
+  "question": "Which of our suppliers of IM-405 also deliver to the Kocaeli plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "IM-405"
+    ],
+    [
+     "plant",
+     "Kocaeli"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q090",
+  "type": "two-hop",
+  "question": "Of the suppliers of the gasket GS-551, which ones supply the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1012"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "GS-551"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q091",
+  "type": "two-hop",
+  "question": "Of the suppliers of the compression spring SP-419, which ones supply the Porto plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1017",
+   "S-1019"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "SP-419"
+    ],
+    [
+     "plant",
+     "Porto"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q092",
+  "type": "two-hop",
+  "question": "Of the suppliers of the impeller IM-405, which ones supply the Brno plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "IM-405"
+    ],
+    [
+     "plant",
+     "Brno"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q093",
+  "type": "two-hop",
+  "question": "Of the suppliers of the mounting bracket BR-599, which ones supply the Brno plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-599"
+    ],
+    [
+     "plant",
+     "Brno"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q094",
+  "type": "two-hop",
+  "question": "Of the suppliers of the flange FL-890, which ones supply the Brno plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1007",
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "FL-890"
+    ],
+    [
+     "plant",
+     "Brno"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q095",
+  "type": "two-hop",
+  "question": "Which of our suppliers of BR-812 also deliver to the Gyor plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1004"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-812"
+    ],
+    [
+     "plant",
+     "Gyor"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q096",
+  "type": "two-hop",
+  "question": "Which of our suppliers of PC-455 also deliver to the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "PC-455"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q097",
+  "type": "two-hop",
+  "question": "Which of our suppliers of BR-599 also deliver to the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008",
+   "S-1013",
+   "S-1017"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-599"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q098",
+  "type": "two-hop",
+  "question": "Which of our suppliers of CV-485 also deliver to the Kocaeli plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1009",
+   "S-1018"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "CV-485"
+    ],
+    [
+     "plant",
+     "Kocaeli"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q099",
+  "type": "two-hop",
+  "question": "Of the suppliers of the mounting bracket BR-867, which ones supply the Porto plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1006"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BR-867"
+    ],
+    [
+     "plant",
+     "Porto"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q100",
+  "type": "two-hop",
+  "question": "Which of our suppliers of IM-405 also deliver to the Timisoara plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1008",
+   "S-1013"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "IM-405"
+    ],
+    [
+     "plant",
+     "Timisoara"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q101",
+  "type": "open",
+  "question": "What notice period applies to FC-2024-068?",
+  "answer_type": "months",
+  "gold": 12,
+  "gold_query": null
+ },
+ {
+  "id": "q102",
+  "type": "open",
+  "question": "What notice period applies to FC-2026-165?",
+  "answer_type": "months",
+  "gold": 3,
+  "gold_query": null
+ },
+ {
+  "id": "q103",
+  "type": "open",
+  "question": "What notice period applies to SA-2024-192?",
+  "answer_type": "months",
+  "gold": 9,
+  "gold_query": null
+ },
+ {
+  "id": "q104",
+  "type": "open",
+  "question": "What are the payment terms of SA-2024-115?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q105",
+  "type": "open",
+  "question": "What are the payment terms of SA-2026-059?",
+  "answer_type": "days",
+  "gold": 60,
+  "gold_query": null
+ },
+ {
+  "id": "q106",
+  "type": "open",
+  "question": "What are the payment terms of FC-2025-160?",
+  "answer_type": "days",
+  "gold": 30,
+  "gold_query": null
+ },
+ {
+  "id": "q107",
+  "type": "open",
+  "question": "What are the payment terms of FC-2026-039?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q108",
+  "type": "open",
+  "question": "What notice period applies to SA-2026-013?",
+  "answer_type": "months",
+  "gold": 9,
+  "gold_query": null
+ },
+ {
+  "id": "q109",
+  "type": "open",
+  "question": "What are the payment terms of SA-2025-042?",
+  "answer_type": "days",
+  "gold": 75,
+  "gold_query": null
+ },
+ {
+  "id": "q110",
+  "type": "open",
+  "question": "What are the payment terms of SA-2026-108?",
+  "answer_type": "days",
+  "gold": 90,
+  "gold_query": null
+ },
+ {
+  "id": "q111",
+  "type": "open",
+  "question": "What are the payment terms of SA-2025-186?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q112",
+  "type": "open",
+  "question": "What are the payment terms of FC-2026-193?",
+  "answer_type": "days",
+  "gold": 60,
+  "gold_query": null
+ },
+ {
+  "id": "q113",
+  "type": "open",
+  "question": "What are the payment terms of SA-2024-141?",
+  "answer_type": "days",
+  "gold": 90,
+  "gold_query": null
+ },
+ {
+  "id": "q114",
+  "type": "open",
+  "question": "What are the payment terms of FC-2026-016?",
+  "answer_type": "days",
+  "gold": 60,
+  "gold_query": null
+ },
+ {
+  "id": "q115",
+  "type": "open",
+  "question": "What are the payment terms of SA-2025-131?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q116",
+  "type": "open",
+  "question": "What are the payment terms of SA-2026-005?",
+  "answer_type": "days",
+  "gold": 30,
+  "gold_query": null
+ },
+ {
+  "id": "q117",
+  "type": "open",
+  "question": "What notice period applies to FC-2026-041?",
+  "answer_type": "months",
+  "gold": 12,
+  "gold_query": null
+ },
+ {
+  "id": "q118",
+  "type": "open",
+  "question": "What notice period applies to FC-2024-037?",
+  "answer_type": "months",
+  "gold": 3,
+  "gold_query": null
+ },
+ {
+  "id": "q119",
+  "type": "open",
+  "question": "What are the payment terms of FC-2025-005?",
+  "answer_type": "days",
+  "gold": 90,
+  "gold_query": null
+ },
+ {
+  "id": "q120",
+  "type": "open",
+  "question": "What notice period applies to SA-2025-039?",
+  "answer_type": "months",
+  "gold": 12,
+  "gold_query": null
+ },
+ {
+  "id": "q121",
+  "type": "open",
+  "question": "What are the payment terms of FC-2026-187?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q122",
+  "type": "open",
+  "question": "What are the payment terms of SA-2024-047?",
+  "answer_type": "days",
+  "gold": 75,
+  "gold_query": null
+ },
+ {
+  "id": "q123",
+  "type": "open",
+  "question": "What are the payment terms of FC-2026-116?",
+  "answer_type": "days",
+  "gold": 60,
+  "gold_query": null
+ },
+ {
+  "id": "q124",
+  "type": "open",
+  "question": "What are the payment terms of FC-2024-086?",
+  "answer_type": "days",
+  "gold": 90,
+  "gold_query": null
+ },
+ {
+  "id": "q125",
+  "type": "open",
+  "question": "What notice period applies to FC-2025-003?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q126",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Vessol Metal for BR-867 delivered to Kocaeli?",
+  "answer_type": "months",
+  "gold": 9,
+  "gold_query": null
+ },
+ {
+  "id": "q127",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Marastva Components for VH-204 delivered to Porto?",
+  "answer_type": "months",
+  "gold": 9,
+  "gold_query": null
+ },
+ {
+  "id": "q128",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Marastva Components for PC-455 delivered to Gyor?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q129",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Bertre Plastics supplies SH-806 to the Timisoara plant?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q130",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Kinpelnel Seals supplies GS-645 to the Timisoara plant?",
+  "answer_type": "days",
+  "gold": 30,
+  "gold_query": null
+ },
+ {
+  "id": "q131",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Kinpelnel Seals supplies PC-630 to the Timisoara plant?",
+  "answer_type": "days",
+  "gold": 30,
+  "gold_query": null
+ },
+ {
+  "id": "q132",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Pelkin Forge for GS-551 delivered to Kocaeli?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q133",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Vessol Metal supplies SP-225 to the Kocaeli plant?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q134",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Bertre Plastics for PC-455 delivered to Porto?",
+  "answer_type": "months",
+  "gold": 3,
+  "gold_query": null
+ },
+ {
+  "id": "q135",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Bertre Plastics for SP-225 delivered to Porto?",
+  "answer_type": "months",
+  "gold": 3,
+  "gold_query": null
+ },
+ {
+  "id": "q136",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Mokin Plastics supplies GS-645 to the Gyor plant?",
+  "answer_type": "days",
+  "gold": 75,
+  "gold_query": null
+ },
+ {
+  "id": "q137",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Berora Metal for IM-470 delivered to Gyor?",
+  "answer_type": "months",
+  "gold": 12,
+  "gold_query": null
+ },
+ {
+  "id": "q138",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Dexber Components supplies CV-126 to the Porto plant?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q139",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Tredex Castings supplies CV-126 to the Porto plant?",
+  "answer_type": "days",
+  "gold": 90,
+  "gold_query": null
+ },
+ {
+  "id": "q140",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Vatov Seals for BU-503 delivered to Timisoara?",
+  "answer_type": "months",
+  "gold": 3,
+  "gold_query": null
+ },
+ {
+  "id": "q141",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Kinlin Castings for SH-212 delivered to Timisoara?",
+  "answer_type": "months",
+  "gold": 3,
+  "gold_query": null
+ },
+ {
+  "id": "q142",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Kinlin Castings for SH-749 delivered to Porto?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q143",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Oramotre Components supplies FL-715 to the Linz plant?",
+  "answer_type": "days",
+  "gold": 60,
+  "gold_query": null
+ },
+ {
+  "id": "q144",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Bertre Plastics for BR-472 delivered to Timisoara?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q145",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Tredexmo Plastics supplies SP-419 to the Brno plant?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q146",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Pelkin Forge supplies BR-472 to the Kocaeli plant?",
+  "answer_type": "days",
+  "gold": 30,
+  "gold_query": null
+ },
+ {
+  "id": "q147",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Komoqu Castings supplies SH-649 to the Timisoara plant?",
+  "answer_type": "days",
+  "gold": 75,
+  "gold_query": null
+ },
+ {
+  "id": "q148",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Vatov Seals supplies SH-806 to the Timisoara plant?",
+  "answer_type": "days",
+  "gold": 45,
+  "gold_query": null
+ },
+ {
+  "id": "q149",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Komoqu Castings for SP-591 delivered to Timisoara?",
+  "answer_type": "months",
+  "gold": 9,
+  "gold_query": null
+ },
+ {
+  "id": "q150",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Kinpelnel Seals for IM-127 delivered to Linz?",
+  "answer_type": "months",
+  "gold": 3,
+  "gold_query": null
+ }
+]

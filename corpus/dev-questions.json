@@ -1,0 +1,489 @@
+[
+ {
+  "id": "q001",
+  "type": "lookup",
+  "question": "Who is the supplier under contract SA-2026-089?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2026-089"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q002",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2026-144?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1002"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-144"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q003",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2026-077?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1007"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "FC-2026-077"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q004",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2024-160?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1006"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2024-160"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q005",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2025-092?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "contract",
+     "SA-2025-092"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q006",
+  "type": "list",
+  "question": "List every part covered by our contracts with Oratre Industries.",
+  "answer_type": "part",
+  "gold": [
+   "SH-272",
+   "SH-475",
+   "SH-633",
+   "SP-779",
+   "VH-889"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1001"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q007",
+  "type": "list",
+  "question": "List every part covered by our contracts with Vessoltov Industries.",
+  "answer_type": "part",
+  "gold": [
+   "BU-479",
+   "CV-503",
+   "FL-188",
+   "IM-819",
+   "SP-779"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1009"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q008",
+  "type": "list",
+  "question": "List every supplier that supplies the valve housing VH-889.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1007"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "VH-889"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q009",
+  "type": "list",
+  "question": "Which parts does Beroralin Forge supply to us? List all of them.",
+  "answer_type": "part",
+  "gold": [
+   "BU-780",
+   "IM-210",
+   "VH-415"
+  ],
+  "gold_query": {
+   "find": "part",
+   "anchors": [
+    [
+     "supplier",
+     "S-1004"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q010",
+  "type": "list",
+  "question": "Which suppliers do we buy part VH-580 from? Give all of them.",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003",
+   "S-1005",
+   "S-1007",
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "VH-580"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q011",
+  "type": "count",
+  "question": "How many contracts cover part IM-332?",
+  "answer_type": "count",
+  "gold": 1,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "IM-332"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q012",
+  "type": "count",
+  "question": "How many contracts cover part CV-503?",
+  "answer_type": "count",
+  "gold": 2,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "CV-503"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q013",
+  "type": "count",
+  "question": "How many contracts cover part FL-188?",
+  "answer_type": "count",
+  "gold": 2,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "FL-188"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q014",
+  "type": "count",
+  "question": "How many contracts cover part IM-210?",
+  "answer_type": "count",
+  "gold": 2,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "IM-210"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q015",
+  "type": "count",
+  "question": "How many contracts cover part SH-272?",
+  "answer_type": "count",
+  "gold": 4,
+  "gold_query": {
+   "find": "contract",
+   "anchors": [
+    [
+     "part",
+     "SH-272"
+    ]
+   ],
+   "aggregate": "count"
+  }
+ },
+ {
+  "id": "q016",
+  "type": "two-hop",
+  "question": "Which of our suppliers of IM-819 also deliver to the Gyor plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1009"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "IM-819"
+    ],
+    [
+     "plant",
+     "Gyor"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q017",
+  "type": "two-hop",
+  "question": "Of the suppliers of the impeller IM-819, which ones supply the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1002",
+   "S-1007"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "IM-819"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q018",
+  "type": "two-hop",
+  "question": "Which of our suppliers of SH-272 also deliver to the Valladolid plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1003"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "SH-272"
+    ],
+    [
+     "plant",
+     "Valladolid"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q019",
+  "type": "two-hop",
+  "question": "Which of our suppliers of SH-272 also deliver to the Porto plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1001",
+   "S-1005",
+   "S-1008"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "SH-272"
+    ],
+    [
+     "plant",
+     "Porto"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q020",
+  "type": "two-hop",
+  "question": "Of the suppliers of the bushing BU-479, which ones supply the Linz plant?",
+  "answer_type": "supplier",
+  "gold": [
+   "S-1007"
+  ],
+  "gold_query": {
+   "find": "supplier",
+   "anchors": [
+    [
+     "part",
+     "BU-479"
+    ],
+    [
+     "plant",
+     "Linz"
+    ]
+   ],
+   "aggregate": "list"
+  }
+ },
+ {
+  "id": "q021",
+  "type": "open",
+  "question": "What notice period applies to SA-2024-058?",
+  "answer_type": "months",
+  "gold": 12,
+  "gold_query": null
+ },
+ {
+  "id": "q022",
+  "type": "open",
+  "question": "What notice period applies to FC-2026-077?",
+  "answer_type": "months",
+  "gold": 9,
+  "gold_query": null
+ },
+ {
+  "id": "q023",
+  "type": "open",
+  "question": "What notice period applies to FC-2025-145?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q024",
+  "type": "open",
+  "question": "What notice period applies to SA-2025-092?",
+  "answer_type": "months",
+  "gold": 9,
+  "gold_query": null
+ },
+ {
+  "id": "q025",
+  "type": "open",
+  "question": "What notice period applies to SA-2025-049?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q026",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Vesber Seals for VH-415 delivered to Linz?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q027",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Berzelmo Industries supplies BU-479 to the Porto plant?",
+  "answer_type": "days",
+  "gold": 60,
+  "gold_query": null
+ },
+ {
+  "id": "q028",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Dextov Components for SH-272 delivered to Porto?",
+  "answer_type": "months",
+  "gold": 6,
+  "gold_query": null
+ },
+ {
+  "id": "q029",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Draastsol Plastics supplies BU-479 to the Valladolid plant?",
+  "answer_type": "days",
+  "gold": 90,
+  "gold_query": null
+ },
+ {
+  "id": "q030",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Berzelmo Industries for IM-819 delivered to Porto?",
+  "answer_type": "months",
+  "gold": 12,
+  "gold_query": null
+ }
+]

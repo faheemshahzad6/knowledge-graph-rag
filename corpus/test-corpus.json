@@ -1,0 +1,2961 @@
+{
+ "seed": 7,
+ "suppliers": [
+  {
+   "id": "S-1001",
+   "name": "Marastva Components s.r.o.",
+   "short": "Marastva"
+  },
+  {
+   "id": "S-1002",
+   "name": "Vessol Metal s.r.o.",
+   "short": "Vessol"
+  },
+  {
+   "id": "S-1003",
+   "name": "Bertre Plastics GmbH",
+   "short": "Bertre"
+  },
+  {
+   "id": "S-1004",
+   "name": "Berora Metal Kft.",
+   "short": "Berora"
+  },
+  {
+   "id": "S-1005",
+   "name": "Kinlin Industries Ltd",
+   "short": "Kinlin"
+  },
+  {
+   "id": "S-1006",
+   "name": "Kinlin Precision sp. z o.o.",
+   "short": "Kinlin"
+  },
+  {
+   "id": "S-1007",
+   "name": "Kinlin Components GmbH",
+   "short": "Kinlin"
+  },
+  {
+   "id": "S-1008",
+   "name": "Kinpelnel Seals B.V.",
+   "short": "Kinpelnel"
+  },
+  {
+   "id": "S-1009",
+   "name": "Dexber Components A.S.",
+   "short": "Dexber"
+  },
+  {
+   "id": "S-1010",
+   "name": "Motovtre Components Kft.",
+   "short": "Motovtre"
+  },
+  {
+   "id": "S-1011",
+   "name": "Kinlin Castings B.V.",
+   "short": "Kinlin"
+  },
+  {
+   "id": "S-1012",
+   "name": "Kinora Forge sp. z o.o.",
+   "short": "Kinora"
+  },
+  {
+   "id": "S-1013",
+   "name": "Oramotre Components A.S.",
+   "short": "Oramotre"
+  },
+  {
+   "id": "S-1014",
+   "name": "Vatov Seals A.S.",
+   "short": "Vatov"
+  },
+  {
+   "id": "S-1015",
+   "name": "Komoqu Castings s.r.o.",
+   "short": "Komoqu"
+  },
+  {
+   "id": "S-1016",
+   "name": "Tovmar Precision Kft.",
+   "short": "Tovmar"
+  },
+  {
+   "id": "S-1017",
+   "name": "Tredexmo Plastics A.S.",
+   "short": "Tredexmo"
+  },
+  {
+   "id": "S-1018",
+   "name": "Kinranpel Forge Kft.",
+   "short": "Kinranpel"
+  },
+  {
+   "id": "S-1019",
+   "name": "Tredex Castings S.A.",
+   "short": "Tredex"
+  },
+  {
+   "id": "S-1020",
+   "name": "Draora Castings A.S.",
+   "short": "Draora"
+  },
+  {
+   "id": "S-1021",
+   "name": "Pelkin Forge sp. z o.o.",
+   "short": "Pelkin"
+  },
+  {
+   "id": "S-1022",
+   "name": "Mokin Plastics Kft.",
+   "short": "Mokin"
+  }
+ ],
+ "parts": {
+  "BU-503": "bushing",
+  "BR-593": "mounting bracket",
+  "BU-163": "bushing",
+  "GS-168": "gasket",
+  "GS-551": "gasket",
+  "SH-212": "drive shaft",
+  "FL-715": "flange",
+  "VH-204": "valve housing",
+  "VH-680": "valve housing",
+  "SH-649": "drive shaft",
+  "BR-472": "mounting bracket",
+  "CV-126": "check valve",
+  "BR-312": "mounting bracket",
+  "CV-485": "check valve",
+  "SH-749": "drive shaft",
+  "PC-455": "pump casing",
+  "CV-472": "check valve",
+  "SP-225": "compression spring",
+  "BR-599": "mounting bracket",
+  "SP-591": "compression spring",
+  "SP-419": "compression spring",
+  "BR-247": "mounting bracket",
+  "BR-867": "mounting bracket",
+  "FL-858": "flange",
+  "PC-590": "pump casing",
+  "SH-628": "drive shaft",
+  "VH-310": "valve housing",
+  "IM-470": "impeller",
+  "SH-806": "drive shaft",
+  "IM-127": "impeller",
+  "IM-405": "impeller",
+  "BR-812": "mounting bracket",
+  "PC-630": "pump casing",
+  "FL-271": "flange",
+  "FL-890": "flange",
+  "GS-645": "gasket"
+ },
+ "plants": [
+  "Brno",
+  "Gyor",
+  "Kocaeli",
+  "Linz",
+  "Porto",
+  "Timisoara"
+ ],
+ "contracts": [
+  {
+   "id": "SA-2026-059",
+   "kind": "supply agreement",
+   "supplier": "S-1001",
+   "plant": "Gyor",
+   "parts": [
+    "BR-312",
+    "FL-890",
+    "GS-551",
+    "PC-455",
+    "SP-419",
+    "VH-204"
+   ],
+   "payment_days": 60,
+   "notice_months": 6
+  },
+  {
+   "id": "SA-2025-186",
+   "kind": "supply agreement",
+   "supplier": "S-1002",
+   "plant": "Kocaeli",
+   "parts": [
+    "BR-812",
+    "BR-867",
+    "FL-858",
+    "SP-225"
+   ],
+   "payment_days": 45,
+   "notice_months": 9
+  },
+  {
+   "id": "FC-2025-160",
+   "kind": "framework contract",
+   "supplier": "S-1003",
+   "plant": "Porto",
+   "parts": [
+    "PC-455",
+    "SP-225"
+   ],
+   "payment_days": 30,
+   "notice_months": 3
+  },
+  {
+   "id": "SA-2026-193",
+   "kind": "supply agreement",
+   "supplier": "S-1004",
+   "plant": "Gyor",
+   "parts": [
+    "BR-812",
+    "CV-485",
+    "IM-470",
+    "SH-212",
+    "SH-649"
+   ],
+   "payment_days": 75,
+   "notice_months": 12
+  },
+  {
+   "id": "FC-2026-041",
+   "kind": "framework contract",
+   "supplier": "S-1005",
+   "plant": "Gyor",
+   "parts": [
+    "BR-312",
+    "CV-126",
+    "SH-806"
+   ],
+   "payment_days": 45,
+   "notice_months": 12
+  },
+  {
+   "id": "SA-2024-141",
+   "kind": "supply agreement",
+   "supplier": "S-1006",
+   "plant": "Porto",
+   "parts": [
+    "BR-247",
+    "BR-312",
+    "BR-867"
+   ],
+   "payment_days": 90,
+   "notice_months": 6
+  },
+  {
+   "id": "SA-2024-055",
+   "kind": "supply agreement",
+   "supplier": "S-1007",
+   "plant": "Brno",
+   "parts": [
+    "FL-715",
+    "FL-890",
+    "GS-645",
+    "SP-591"
+   ],
+   "payment_days": 90,
+   "notice_months": 9
+  },
+  {
+   "id": "SA-2026-108",
+   "kind": "supply agreement",
+   "supplier": "S-1008",
+   "plant": "Gyor",
+   "parts": [
+    "PC-455",
+    "SH-806"
+   ],
+   "payment_days": 90,
+   "notice_months": 12
+  },
+  {
+   "id": "FC-2026-039",
+   "kind": "framework contract",
+   "supplier": "S-1009",
+   "plant": "Porto",
+   "parts": [
+    "BR-247",
+    "BR-312",
+    "BR-812",
+    "CV-126",
+    "CV-485",
+    "SH-749"
+   ],
+   "payment_days": 45,
+   "notice_months": 12
+  },
+  {
+   "id": "FC-2026-016",
+   "kind": "framework contract",
+   "supplier": "S-1010",
+   "plant": "Kocaeli",
+   "parts": [
+    "BR-593",
+    "BR-867",
+    "FL-890",
+    "SP-225",
+    "VH-204",
+    "VH-680"
+   ],
+   "payment_days": 60,
+   "notice_months": 3
+  },
+  {
+   "id": "FC-2026-116",
+   "kind": "framework contract",
+   "supplier": "S-1011",
+   "plant": "Porto",
+   "parts": [
+    "BR-599",
+    "SH-749"
+   ],
+   "payment_days": 60,
+   "notice_months": 6
+  },
+  {
+   "id": "SA-2025-131",
+   "kind": "supply agreement",
+   "supplier": "S-1012",
+   "plant": "Porto",
+   "parts": [
+    "FL-890",
+    "GS-168",
+    "SP-591",
+    "VH-204",
+    "VH-680"
+   ],
+   "payment_days": 45,
+   "notice_months": 12
+  },
+  {
+   "id": "FC-2025-032",
+   "kind": "framework contract",
+   "supplier": "S-1013",
+   "plant": "Linz",
+   "parts": [
+    "BR-599",
+    "FL-715",
+    "FL-890",
+    "IM-405",
+    "SH-649"
+   ],
+   "payment_days": 60,
+   "notice_months": 3
+  },
+  {
+   "id": "FC-2026-165",
+   "kind": "framework contract",
+   "supplier": "S-1014",
+   "plant": "Timisoara",
+   "parts": [
+    "BU-503",
+    "CV-126",
+    "GS-168",
+    "SH-806"
+   ],
+   "payment_days": 45,
+   "notice_months": 3
+  },
+  {
+   "id": "SA-2025-042",
+   "kind": "supply agreement",
+   "supplier": "S-1015",
+   "plant": "Timisoara",
+   "parts": [
+    "CV-472",
+    "SH-649",
+    "SP-591"
+   ],
+   "payment_days": 75,
+   "notice_months": 9
+  },
+  {
+   "id": "SA-2024-092",
+   "kind": "supply agreement",
+   "supplier": "S-1016",
+   "plant": "Kocaeli",
+   "parts": [
+    "BR-312",
+    "PC-590"
+   ],
+   "payment_days": 60,
+   "notice_months": 12
+  },
+  {
+   "id": "SA-2026-005",
+   "kind": "supply agreement",
+   "supplier": "S-1017",
+   "plant": "Linz",
+   "parts": [
+    "BR-599",
+    "GS-645",
+    "SP-591",
+    "VH-204"
+   ],
+   "payment_days": 30,
+   "notice_months": 6
+  },
+  {
+   "id": "FC-2024-068",
+   "kind": "framework contract",
+   "supplier": "S-1018",
+   "plant": "Kocaeli",
+   "parts": [
+    "CV-485",
+    "GS-551"
+   ],
+   "payment_days": 45,
+   "notice_months": 12
+  },
+  {
+   "id": "SA-2025-039",
+   "kind": "supply agreement",
+   "supplier": "S-1019",
+   "plant": "Porto",
+   "parts": [
+    "BR-593",
+    "BR-812",
+    "GS-551",
+    "IM-405",
+    "SH-212",
+    "SP-419"
+   ],
+   "payment_days": 45,
+   "notice_months": 12
+  },
+  {
+   "id": "FC-2025-005",
+   "kind": "framework contract",
+   "supplier": "S-1020",
+   "plant": "Timisoara",
+   "parts": [
+    "BR-812",
+    "GS-168"
+   ],
+   "payment_days": 90,
+   "notice_months": 6
+  },
+  {
+   "id": "FC-2025-003",
+   "kind": "framework contract",
+   "supplier": "S-1021",
+   "plant": "Kocaeli",
+   "parts": [
+    "BR-472",
+    "BU-503",
+    "FL-890",
+    "GS-551",
+    "SH-628",
+    "SP-225"
+   ],
+   "payment_days": 30,
+   "notice_months": 6
+  },
+  {
+   "id": "SA-2024-047",
+   "kind": "supply agreement",
+   "supplier": "S-1022",
+   "plant": "Gyor",
+   "parts": [
+    "FL-715",
+    "GS-645",
+    "IM-127",
+    "VH-204"
+   ],
+   "payment_days": 75,
+   "notice_months": 6
+  },
+  {
+   "id": "SA-2024-065",
+   "kind": "supply agreement",
+   "supplier": "S-1009",
+   "plant": "Brno",
+   "parts": [
+    "BR-312",
+    "SP-591"
+   ],
+   "payment_days": 90,
+   "notice_months": 6
+  },
+  {
+   "id": "SA-2024-115",
+   "kind": "supply agreement",
+   "supplier": "S-1017",
+   "plant": "Brno",
+   "parts": [
+    "IM-127",
+    "SH-212",
+    "SP-419",
+    "SP-591",
+    "VH-310"
+   ],
+   "payment_days": 45,
+   "notice_months": 6
+  },
+  {
+   "id": "FC-2026-187",
+   "kind": "framework contract",
+   "supplier": "S-1011",
+   "plant": "Timisoara",
+   "parts": [
+    "BR-593",
+    "PC-455",
+    "SH-212"
+   ],
+   "payment_days": 45,
+   "notice_months": 3
+  },
+  {
+   "id": "SA-2024-022",
+   "kind": "supply agreement",
+   "supplier": "S-1003",
+   "plant": "Timisoara",
+   "parts": [
+    "BR-472",
+    "FL-890",
+    "GS-645",
+    "SH-806",
+    "SP-591"
+   ],
+   "payment_days": 45,
+   "notice_months": 6
+  },
+  {
+   "id": "SA-2024-068",
+   "kind": "supply agreement",
+   "supplier": "S-1009",
+   "plant": "Kocaeli",
+   "parts": [
+    "BR-472",
+    "FL-890",
+    "IM-405",
+    "VH-680"
+   ],
+   "payment_days": 60,
+   "notice_months": 6
+  },
+  {
+   "id": "FC-2024-086",
+   "kind": "framework contract",
+   "supplier": "S-1012",
+   "plant": "Linz",
+   "parts": [
+    "GS-551",
+    "SP-225"
+   ],
+   "payment_days": 90,
+   "notice_months": 6
+  },
+  {
+   "id": "FC-2024-037",
+   "kind": "framework contract",
+   "supplier": "S-1008",
+   "plant": "Linz",
+   "parts": [
+    "BR-312",
+    "BR-472",
+    "IM-127",
+    "IM-405",
+    "SH-212",
+    "SP-591"
+   ],
+   "payment_days": 45,
+   "notice_months": 3
+  },
+  {
+   "id": "FC-2026-184",
+   "kind": "framework contract",
+   "supplier": "S-1019",
+   "plant": "Porto",
+   "parts": [
+    "BR-472",
+    "CV-126",
+    "GS-645",
+    "IM-405",
+    "SP-419"
+   ],
+   "payment_days": 90,
+   "notice_months": 12
+  },
+  {
+   "id": "FC-2026-193",
+   "kind": "framework contract",
+   "supplier": "S-1017",
+   "plant": "Porto",
+   "parts": [
+    "BR-312",
+    "BR-472",
+    "BR-599",
+    "BR-812",
+    "FL-858",
+    "VH-680"
+   ],
+   "payment_days": 60,
+   "notice_months": 3
+  },
+  {
+   "id": "SA-2026-013",
+   "kind": "supply agreement",
+   "supplier": "S-1013",
+   "plant": "Timisoara",
+   "parts": [
+    "FL-890",
+    "VH-310"
+   ],
+   "payment_days": 75,
+   "notice_months": 9
+  },
+  {
+   "id": "SA-2024-192",
+   "kind": "supply agreement",
+   "supplier": "S-1001",
+   "plant": "Porto",
+   "parts": [
+    "BR-599",
+    "BR-812",
+    "GS-168",
+    "SH-212",
+    "SP-225",
+    "VH-204"
+   ],
+   "payment_days": 30,
+   "notice_months": 9
+  },
+  {
+   "id": "FC-2024-190",
+   "kind": "framework contract",
+   "supplier": "S-1008",
+   "plant": "Timisoara",
+   "parts": [
+    "BR-599",
+    "GS-645",
+    "PC-630",
+    "SP-225",
+    "SP-419"
+   ],
+   "payment_days": 30,
+   "notice_months": 6
+  }
+ ],
+ "passages": [
+  {
+   "id": "SA-2026-059#0",
+   "doc": "SA-2026-059",
+   "text": "This supply agreement (reference SA-2026-059) sets out the terms on which Marastva Components s.r.o. supplies Northfield Pumps. The delivery address is the Northfield plant in Gyor, goods receipt gate 2."
+  },
+  {
+   "id": "SA-2026-059#1",
+   "doc": "SA-2026-059",
+   "text": "Items covered by SA-2026-059, part 1 of the price list: mounting bracket BR-312, flange FL-890, gasket GS-551."
+  },
+  {
+   "id": "SA-2026-059#2",
+   "doc": "SA-2026-059",
+   "text": "Items covered by SA-2026-059, part 2 of the price list: pump casing PC-455, compression spring SP-419, valve housing VH-204."
+  },
+  {
+   "id": "SA-2026-059#3",
+   "doc": "SA-2026-059",
+   "text": "Invoices issued under SA-2026-059 fall due 60 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "SA-2025-186#0",
+   "doc": "SA-2025-186",
+   "text": "This supply agreement (reference SA-2025-186) sets out the terms on which Vessol supplies Northfield Pumps. The delivery address is the Northfield plant in Kocaeli, goods receipt gate 2."
+  },
+  {
+   "id": "SA-2025-186#1",
+   "doc": "SA-2025-186",
+   "text": "Annex B to SA-2025-186 lists the items in scope: mounting bracket BR-812, mounting bracket BR-867, flange FL-858. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2025-186#2",
+   "doc": "SA-2025-186",
+   "text": "Under clause 3.1 of SA-2025-186 the seller shall deliver the following items: compression spring SP-225, each with a material certificate."
+  },
+  {
+   "id": "SA-2025-186#3",
+   "doc": "SA-2025-186",
+   "text": "Invoices issued under SA-2025-186 fall due 45 days after receipt. The notice period for termination is 9 months."
+  },
+  {
+   "id": "FC-2025-160#0",
+   "doc": "FC-2025-160",
+   "text": "This framework contract (reference FC-2025-160) sets out the terms on which Bertre Plastics GmbH supplies Northfield Pumps. The delivery address is the Northfield plant in Porto, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2025-160#1",
+   "doc": "FC-2025-160",
+   "text": "Under clause 2.1 of FC-2025-160 the seller shall deliver the following items: pump casing PC-455, compression spring SP-225, each with a material certificate."
+  },
+  {
+   "id": "FC-2025-160#2",
+   "doc": "FC-2025-160",
+   "text": "Invoices issued under FC-2025-160 fall due 30 days after receipt. The notice period for termination is 3 months."
+  },
+  {
+   "id": "SA-2026-193#0",
+   "doc": "SA-2026-193",
+   "text": "Supply agreement SA-2026-193 is concluded between Northfield Pumps (the buyer) and BERORA METAL KFT. (the supplier). Goods under this agreement are delivered to the buyer's plant in Gyor. The agreement starts on 1 September and runs for 36 months."
+  },
+  {
+   "id": "SA-2026-193#1",
+   "doc": "SA-2026-193",
+   "text": "Items covered by SA-2026-193, part 1 of the price list: mounting bracket BR-812, check valve CV-485, impeller IM-470."
+  },
+  {
+   "id": "SA-2026-193#2",
+   "doc": "SA-2026-193",
+   "text": "Annex C to SA-2026-193 lists the items in scope: drive shaft SH-212, drive shaft SH-649. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2026-193#3",
+   "doc": "SA-2026-193",
+   "text": "Invoices issued under SA-2026-193 fall due 75 days after receipt. The notice period for termination is 12 months."
+  },
+  {
+   "id": "FC-2026-041#0",
+   "doc": "FC-2026-041",
+   "text": "This framework contract (reference FC-2026-041) sets out the terms on which Kinlin Industries Ltd supplies Northfield Pumps. The delivery address is the Northfield plant in Gyor, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2026-041#1",
+   "doc": "FC-2026-041",
+   "text": "Under clause 2.1 of FC-2026-041 the seller shall deliver the following items: mounting bracket BR-312, check valve CV-126, drive shaft SH-806, each with a material certificate."
+  },
+  {
+   "id": "FC-2026-041#2",
+   "doc": "FC-2026-041",
+   "text": "Payment terms for FC-2026-041: invoices are payable net 45 days from receipt. Either party may end the agreement with twelve months' written notice."
+  },
+  {
+   "id": "SA-2024-141#0",
+   "doc": "SA-2024-141",
+   "text": "Supply agreement SA-2024-141 is concluded between Northfield Pumps (the buyer) and KINLIN PRECISION SP. Z O.O. (the supplier). Goods under this agreement are delivered to the buyer's plant in Porto. The agreement starts on 1 June and runs for 36 months."
+  },
+  {
+   "id": "SA-2024-141#1",
+   "doc": "SA-2024-141",
+   "text": "Annex B to SA-2024-141 lists the items in scope: mounting bracket BR-247, mounting bracket BR-312, mounting bracket BR-867. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2024-141#2",
+   "doc": "SA-2024-141",
+   "text": "Payment terms for SA-2024-141: invoices are payable net 90 days from receipt. Either party may end the agreement with six months' written notice."
+  },
+  {
+   "id": "SA-2024-055#0",
+   "doc": "SA-2024-055",
+   "text": "Parties to SA-2024-055: Northfield Pumps, buyer, and Kinlin Components GmbH, seller. Place of delivery: Brno plant. Governing law and quality terms follow the Northfield general purchasing conditions."
+  },
+  {
+   "id": "SA-2024-055#1",
+   "doc": "SA-2024-055",
+   "text": "Under clause 2.1 of SA-2024-055 the seller shall deliver the following items: flange FL-715, flange FL-890, gasket GS-645, each with a material certificate."
+  },
+  {
+   "id": "SA-2024-055#2",
+   "doc": "SA-2024-055",
+   "text": "Under clause 3.1 of SA-2024-055 the seller shall deliver the following items: compression spring SP-591, each with a material certificate."
+  },
+  {
+   "id": "SA-2024-055#3",
+   "doc": "SA-2024-055",
+   "text": "Payment terms for SA-2024-055: invoices are payable net 90 days from receipt. Either party may end the agreement with nine months' written notice."
+  },
+  {
+   "id": "SA-2026-108#0",
+   "doc": "SA-2026-108",
+   "text": "Parties to SA-2026-108: Northfield Pumps, buyer, and Kinpelnel, seller. Place of delivery: Gyor plant. Governing law and quality terms follow the Northfield general purchasing conditions."
+  },
+  {
+   "id": "SA-2026-108#1",
+   "doc": "SA-2026-108",
+   "text": "Under clause 2.1 of SA-2026-108 the seller shall deliver the following items: pump casing PC-455, drive shaft SH-806, each with a material certificate."
+  },
+  {
+   "id": "SA-2026-108#2",
+   "doc": "SA-2026-108",
+   "text": "Payment terms for SA-2026-108: invoices are payable net 90 days from receipt. Either party may end the agreement with twelve months' written notice."
+  },
+  {
+   "id": "FC-2026-039#0",
+   "doc": "FC-2026-039",
+   "text": "Framework contract FC-2026-039 is concluded between Northfield Pumps (the buyer) and DEXBER COMPONENTS A.S. (the supplier). Goods under this agreement are delivered to the buyer's plant in Porto. The agreement starts on 1 September and runs for 36 months."
+  },
+  {
+   "id": "FC-2026-039#1",
+   "doc": "FC-2026-039",
+   "text": "Annex B to FC-2026-039 lists the items in scope: mounting bracket BR-247, mounting bracket BR-312, mounting bracket BR-812. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-039#2",
+   "doc": "FC-2026-039",
+   "text": "Annex C to FC-2026-039 lists the items in scope: check valve CV-126, check valve CV-485, drive shaft SH-749. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-039#3",
+   "doc": "FC-2026-039",
+   "text": "Invoices issued under FC-2026-039 fall due 45 days after receipt. The notice period for termination is 12 months."
+  },
+  {
+   "id": "FC-2026-016#0",
+   "doc": "FC-2026-016",
+   "text": "Parties to FC-2026-016: Northfield Pumps, buyer, and MOTOVTRE COMPONENTS KFT., seller. Place of delivery: Kocaeli plant. Governing law and quality terms follow the Northfield general purchasing conditions."
+  },
+  {
+   "id": "FC-2026-016#1",
+   "doc": "FC-2026-016",
+   "text": "Annex B to FC-2026-016 lists the items in scope: mounting bracket BR-593, mounting bracket BR-867, flange FL-890. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-016#2",
+   "doc": "FC-2026-016",
+   "text": "Under clause 3.1 of FC-2026-016 the seller shall deliver the following items: compression spring SP-225, valve housing VH-204, valve housing VH-680, each with a material certificate."
+  },
+  {
+   "id": "FC-2026-016#3",
+   "doc": "FC-2026-016",
+   "text": "Invoices issued under FC-2026-016 fall due 60 days after receipt. The notice period for termination is 3 months."
+  },
+  {
+   "id": "FC-2026-116#0",
+   "doc": "FC-2026-116",
+   "text": "This framework contract (reference FC-2026-116) sets out the terms on which KINLIN CASTINGS B.V. supplies Northfield Pumps. The delivery address is the Northfield plant in Porto, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2026-116#1",
+   "doc": "FC-2026-116",
+   "text": "Annex B to FC-2026-116 lists the items in scope: mounting bracket BR-599, drive shaft SH-749. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-116#2",
+   "doc": "FC-2026-116",
+   "text": "Invoices issued under FC-2026-116 fall due 60 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "SA-2025-131#0",
+   "doc": "SA-2025-131",
+   "text": "Supply agreement SA-2025-131 is concluded between Northfield Pumps (the buyer) and Kinora Forge (the supplier). Goods under this agreement are delivered to the buyer's plant in Porto. The agreement starts on 1 September and runs for 24 months."
+  },
+  {
+   "id": "SA-2025-131#1",
+   "doc": "SA-2025-131",
+   "text": "Items covered by SA-2025-131, part 1 of the price list: flange FL-890, gasket GS-168, compression spring SP-591."
+  },
+  {
+   "id": "SA-2025-131#2",
+   "doc": "SA-2025-131",
+   "text": "Annex C to SA-2025-131 lists the items in scope: valve housing VH-204, valve housing VH-680. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2025-131#3",
+   "doc": "SA-2025-131",
+   "text": "Invoices issued under SA-2025-131 fall due 45 days after receipt. The notice period for termination is 12 months."
+  },
+  {
+   "id": "FC-2025-032#0",
+   "doc": "FC-2025-032",
+   "text": "This framework contract (reference FC-2025-032) sets out the terms on which Oramotre Components supplies Northfield Pumps. The delivery address is the Northfield plant in Linz, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2025-032#1",
+   "doc": "FC-2025-032",
+   "text": "Under clause 2.1 of FC-2025-032 the seller shall deliver the following items: mounting bracket BR-599, flange FL-715, flange FL-890, each with a material certificate."
+  },
+  {
+   "id": "FC-2025-032#2",
+   "doc": "FC-2025-032",
+   "text": "Items covered by FC-2025-032, part 2 of the price list: impeller IM-405, drive shaft SH-649."
+  },
+  {
+   "id": "FC-2025-032#3",
+   "doc": "FC-2025-032",
+   "text": "Payment terms for FC-2025-032: invoices are payable net 60 days from receipt. Either party may end the agreement with three months' written notice."
+  },
+  {
+   "id": "FC-2026-165#0",
+   "doc": "FC-2026-165",
+   "text": "Framework contract FC-2026-165 is concluded between Northfield Pumps (the buyer) and Vatov Seals (the supplier). Goods under this agreement are delivered to the buyer's plant in Timisoara. The agreement starts on 1 September and runs for 36 months."
+  },
+  {
+   "id": "FC-2026-165#1",
+   "doc": "FC-2026-165",
+   "text": "Under clause 2.1 of FC-2026-165 the seller shall deliver the following items: bushing BU-503, check valve CV-126, gasket GS-168, each with a material certificate."
+  },
+  {
+   "id": "FC-2026-165#2",
+   "doc": "FC-2026-165",
+   "text": "Annex C to FC-2026-165 lists the items in scope: drive shaft SH-806. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-165#3",
+   "doc": "FC-2026-165",
+   "text": "Payment terms for FC-2026-165: invoices are payable net 45 days from receipt. Either party may end the agreement with three months' written notice."
+  },
+  {
+   "id": "SA-2025-042#0",
+   "doc": "SA-2025-042",
+   "text": "This supply agreement (reference SA-2025-042) sets out the terms on which Komoqu Castings supplies Northfield Pumps. The delivery address is the Northfield plant in Timisoara, goods receipt gate 2."
+  },
+  {
+   "id": "SA-2025-042#1",
+   "doc": "SA-2025-042",
+   "text": "Under clause 2.1 of SA-2025-042 the seller shall deliver the following items: check valve CV-472, drive shaft SH-649, compression spring SP-591, each with a material certificate."
+  },
+  {
+   "id": "SA-2025-042#2",
+   "doc": "SA-2025-042",
+   "text": "Invoices issued under SA-2025-042 fall due 75 days after receipt. The notice period for termination is 9 months."
+  },
+  {
+   "id": "SA-2024-092#0",
+   "doc": "SA-2024-092",
+   "text": "Supply agreement SA-2024-092 is concluded between Northfield Pumps (the buyer) and Tovmar Precision (the supplier). Goods under this agreement are delivered to the buyer's plant in Kocaeli. The agreement starts on 1 June and runs for 36 months."
+  },
+  {
+   "id": "SA-2024-092#1",
+   "doc": "SA-2024-092",
+   "text": "Items covered by SA-2024-092, part 1 of the price list: mounting bracket BR-312, pump casing PC-590."
+  },
+  {
+   "id": "SA-2024-092#2",
+   "doc": "SA-2024-092",
+   "text": "Invoices issued under SA-2024-092 fall due 60 days after receipt. The notice period for termination is 12 months."
+  },
+  {
+   "id": "SA-2026-005#0",
+   "doc": "SA-2026-005",
+   "text": "Supply agreement SA-2026-005 is concluded between Northfield Pumps (the buyer) and Tredexmo (the supplier). Goods under this agreement are delivered to the buyer's plant in Linz. The agreement starts on 1 March and runs for 48 months."
+  },
+  {
+   "id": "SA-2026-005#1",
+   "doc": "SA-2026-005",
+   "text": "Annex B to SA-2026-005 lists the items in scope: mounting bracket BR-599, gasket GS-645, compression spring SP-591. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2026-005#2",
+   "doc": "SA-2026-005",
+   "text": "Items covered by SA-2026-005, part 2 of the price list: valve housing VH-204."
+  },
+  {
+   "id": "SA-2026-005#3",
+   "doc": "SA-2026-005",
+   "text": "Invoices issued under SA-2026-005 fall due 30 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "FC-2024-068#0",
+   "doc": "FC-2024-068",
+   "text": "This framework contract (reference FC-2024-068) sets out the terms on which KINRANPEL FORGE KFT. supplies Northfield Pumps. The delivery address is the Northfield plant in Kocaeli, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2024-068#1",
+   "doc": "FC-2024-068",
+   "text": "Under clause 2.1 of FC-2024-068 the seller shall deliver the following items: check valve CV-485, gasket GS-551, each with a material certificate."
+  },
+  {
+   "id": "FC-2024-068#2",
+   "doc": "FC-2024-068",
+   "text": "Payment terms for FC-2024-068: invoices are payable net 45 days from receipt. Either party may end the agreement with twelve months' written notice."
+  },
+  {
+   "id": "SA-2025-039#0",
+   "doc": "SA-2025-039",
+   "text": "This supply agreement (reference SA-2025-039) sets out the terms on which Tredex supplies Northfield Pumps. The delivery address is the Northfield plant in Porto, goods receipt gate 2."
+  },
+  {
+   "id": "SA-2025-039#1",
+   "doc": "SA-2025-039",
+   "text": "Under clause 2.1 of SA-2025-039 the seller shall deliver the following items: mounting bracket BR-593, mounting bracket BR-812, gasket GS-551, each with a material certificate."
+  },
+  {
+   "id": "SA-2025-039#2",
+   "doc": "SA-2025-039",
+   "text": "Under clause 3.1 of SA-2025-039 the seller shall deliver the following items: impeller IM-405, drive shaft SH-212, compression spring SP-419, each with a material certificate."
+  },
+  {
+   "id": "SA-2025-039#3",
+   "doc": "SA-2025-039",
+   "text": "Invoices issued under SA-2025-039 fall due 45 days after receipt. The notice period for termination is 12 months."
+  },
+  {
+   "id": "FC-2025-005#0",
+   "doc": "FC-2025-005",
+   "text": "Parties to FC-2025-005: Northfield Pumps, buyer, and Draora Castings, seller. Place of delivery: Timisoara plant. Governing law and quality terms follow the Northfield general purchasing conditions."
+  },
+  {
+   "id": "FC-2025-005#1",
+   "doc": "FC-2025-005",
+   "text": "Items covered by FC-2025-005, part 1 of the price list: mounting bracket BR-812, gasket GS-168."
+  },
+  {
+   "id": "FC-2025-005#2",
+   "doc": "FC-2025-005",
+   "text": "Invoices issued under FC-2025-005 fall due 90 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "FC-2025-003#0",
+   "doc": "FC-2025-003",
+   "text": "This framework contract (reference FC-2025-003) sets out the terms on which PELKIN FORGE SP. Z O.O. supplies Northfield Pumps. The delivery address is the Northfield plant in Kocaeli, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2025-003#1",
+   "doc": "FC-2025-003",
+   "text": "Items covered by FC-2025-003, part 1 of the price list: mounting bracket BR-472, bushing BU-503, flange FL-890."
+  },
+  {
+   "id": "FC-2025-003#2",
+   "doc": "FC-2025-003",
+   "text": "Items covered by FC-2025-003, part 2 of the price list: gasket GS-551, drive shaft SH-628, compression spring SP-225."
+  },
+  {
+   "id": "FC-2025-003#3",
+   "doc": "FC-2025-003",
+   "text": "Invoices issued under FC-2025-003 fall due 30 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "SA-2024-047#0",
+   "doc": "SA-2024-047",
+   "text": "Supply agreement SA-2024-047 is concluded between Northfield Pumps (the buyer) and Mokin Plastics Kft. (the supplier). Goods under this agreement are delivered to the buyer's plant in Gyor. The agreement starts on 1 March and runs for 48 months."
+  },
+  {
+   "id": "SA-2024-047#1",
+   "doc": "SA-2024-047",
+   "text": "Annex B to SA-2024-047 lists the items in scope: flange FL-715, gasket GS-645, impeller IM-127. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2024-047#2",
+   "doc": "SA-2024-047",
+   "text": "Annex C to SA-2024-047 lists the items in scope: valve housing VH-204. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2024-047#3",
+   "doc": "SA-2024-047",
+   "text": "Invoices issued under SA-2024-047 fall due 75 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "SA-2024-065#0",
+   "doc": "SA-2024-065",
+   "text": "This supply agreement (reference SA-2024-065) sets out the terms on which Dexber supplies Northfield Pumps. The delivery address is the Northfield plant in Brno, goods receipt gate 2."
+  },
+  {
+   "id": "SA-2024-065#1",
+   "doc": "SA-2024-065",
+   "text": "Under clause 2.1 of SA-2024-065 the seller shall deliver the following items: mounting bracket BR-312, compression spring SP-591, each with a material certificate."
+  },
+  {
+   "id": "SA-2024-065#2",
+   "doc": "SA-2024-065",
+   "text": "Invoices issued under SA-2024-065 fall due 90 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "SA-2024-115#0",
+   "doc": "SA-2024-115",
+   "text": "Supply agreement SA-2024-115 is concluded between Northfield Pumps (the buyer) and Tredexmo Plastics (the supplier). Goods under this agreement are delivered to the buyer's plant in Brno. The agreement starts on 1 March and runs for 24 months."
+  },
+  {
+   "id": "SA-2024-115#1",
+   "doc": "SA-2024-115",
+   "text": "Annex B to SA-2024-115 lists the items in scope: impeller IM-127, drive shaft SH-212, compression spring SP-419. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2024-115#2",
+   "doc": "SA-2024-115",
+   "text": "Under clause 3.1 of SA-2024-115 the seller shall deliver the following items: compression spring SP-591, valve housing VH-310, each with a material certificate."
+  },
+  {
+   "id": "SA-2024-115#3",
+   "doc": "SA-2024-115",
+   "text": "Payment terms for SA-2024-115: invoices are payable net 45 days from receipt. Either party may end the agreement with six months' written notice."
+  },
+  {
+   "id": "FC-2026-187#0",
+   "doc": "FC-2026-187",
+   "text": "This framework contract (reference FC-2026-187) sets out the terms on which Kinlin Castings supplies Northfield Pumps. The delivery address is the Northfield plant in Timisoara, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2026-187#1",
+   "doc": "FC-2026-187",
+   "text": "Items covered by FC-2026-187, part 1 of the price list: mounting bracket BR-593, pump casing PC-455, drive shaft SH-212."
+  },
+  {
+   "id": "FC-2026-187#2",
+   "doc": "FC-2026-187",
+   "text": "Payment terms for FC-2026-187: invoices are payable net 45 days from receipt. Either party may end the agreement with three months' written notice."
+  },
+  {
+   "id": "SA-2024-022#0",
+   "doc": "SA-2024-022",
+   "text": "This supply agreement (reference SA-2024-022) sets out the terms on which Bertre Plastics GmbH supplies Northfield Pumps. The delivery address is the Northfield plant in Timisoara, goods receipt gate 2."
+  },
+  {
+   "id": "SA-2024-022#1",
+   "doc": "SA-2024-022",
+   "text": "Items covered by SA-2024-022, part 1 of the price list: mounting bracket BR-472, flange FL-890, gasket GS-645."
+  },
+  {
+   "id": "SA-2024-022#2",
+   "doc": "SA-2024-022",
+   "text": "Items covered by SA-2024-022, part 2 of the price list: drive shaft SH-806, compression spring SP-591."
+  },
+  {
+   "id": "SA-2024-022#3",
+   "doc": "SA-2024-022",
+   "text": "Payment terms for SA-2024-022: invoices are payable net 45 days from receipt. Either party may end the agreement with six months' written notice."
+  },
+  {
+   "id": "SA-2024-068#0",
+   "doc": "SA-2024-068",
+   "text": "Supply agreement SA-2024-068 is concluded between Northfield Pumps (the buyer) and DEXBER COMPONENTS A.S. (the supplier). Goods under this agreement are delivered to the buyer's plant in Kocaeli. The agreement starts on 1 June and runs for 36 months."
+  },
+  {
+   "id": "SA-2024-068#1",
+   "doc": "SA-2024-068",
+   "text": "Under clause 2.1 of SA-2024-068 the seller shall deliver the following items: mounting bracket BR-472, flange FL-890, impeller IM-405, each with a material certificate."
+  },
+  {
+   "id": "SA-2024-068#2",
+   "doc": "SA-2024-068",
+   "text": "Under clause 3.1 of SA-2024-068 the seller shall deliver the following items: valve housing VH-680, each with a material certificate."
+  },
+  {
+   "id": "SA-2024-068#3",
+   "doc": "SA-2024-068",
+   "text": "Invoices issued under SA-2024-068 fall due 60 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "FC-2024-086#0",
+   "doc": "FC-2024-086",
+   "text": "This framework contract (reference FC-2024-086) sets out the terms on which Kinora Forge supplies Northfield Pumps. The delivery address is the Northfield plant in Linz, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2024-086#1",
+   "doc": "FC-2024-086",
+   "text": "Annex B to FC-2024-086 lists the items in scope: gasket GS-551, compression spring SP-225. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2024-086#2",
+   "doc": "FC-2024-086",
+   "text": "Invoices issued under FC-2024-086 fall due 90 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "FC-2024-037#0",
+   "doc": "FC-2024-037",
+   "text": "This framework contract (reference FC-2024-037) sets out the terms on which KINPELNEL SEALS B.V. supplies Northfield Pumps. The delivery address is the Northfield plant in Linz, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2024-037#1",
+   "doc": "FC-2024-037",
+   "text": "Annex B to FC-2024-037 lists the items in scope: mounting bracket BR-312, mounting bracket BR-472, impeller IM-127. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2024-037#2",
+   "doc": "FC-2024-037",
+   "text": "Annex C to FC-2024-037 lists the items in scope: impeller IM-405, drive shaft SH-212, compression spring SP-591. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2024-037#3",
+   "doc": "FC-2024-037",
+   "text": "Payment terms for FC-2024-037: invoices are payable net 45 days from receipt. Either party may end the agreement with three months' written notice."
+  },
+  {
+   "id": "FC-2026-184#0",
+   "doc": "FC-2026-184",
+   "text": "This framework contract (reference FC-2026-184) sets out the terms on which TREDEX CASTINGS S.A. supplies Northfield Pumps. The delivery address is the Northfield plant in Porto, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2026-184#1",
+   "doc": "FC-2026-184",
+   "text": "Annex B to FC-2026-184 lists the items in scope: mounting bracket BR-472, check valve CV-126, gasket GS-645. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-184#2",
+   "doc": "FC-2026-184",
+   "text": "Annex C to FC-2026-184 lists the items in scope: impeller IM-405, compression spring SP-419. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-184#3",
+   "doc": "FC-2026-184",
+   "text": "Invoices issued under FC-2026-184 fall due 90 days after receipt. The notice period for termination is 12 months."
+  },
+  {
+   "id": "FC-2026-193#0",
+   "doc": "FC-2026-193",
+   "text": "Framework contract FC-2026-193 is concluded between Northfield Pumps (the buyer) and Tredexmo (the supplier). Goods under this agreement are delivered to the buyer's plant in Porto. The agreement starts on 1 September and runs for 36 months."
+  },
+  {
+   "id": "FC-2026-193#1",
+   "doc": "FC-2026-193",
+   "text": "Annex B to FC-2026-193 lists the items in scope: mounting bracket BR-312, mounting bracket BR-472, mounting bracket BR-599. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-193#2",
+   "doc": "FC-2026-193",
+   "text": "Annex C to FC-2026-193 lists the items in scope: mounting bracket BR-812, flange FL-858, valve housing VH-680. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "FC-2026-193#3",
+   "doc": "FC-2026-193",
+   "text": "Payment terms for FC-2026-193: invoices are payable net 60 days from receipt. Either party may end the agreement with three months' written notice."
+  },
+  {
+   "id": "SA-2026-013#0",
+   "doc": "SA-2026-013",
+   "text": "Parties to SA-2026-013: Northfield Pumps, buyer, and Oramotre Components, seller. Place of delivery: Timisoara plant. Governing law and quality terms follow the Northfield general purchasing conditions."
+  },
+  {
+   "id": "SA-2026-013#1",
+   "doc": "SA-2026-013",
+   "text": "Items covered by SA-2026-013, part 1 of the price list: flange FL-890, valve housing VH-310."
+  },
+  {
+   "id": "SA-2026-013#2",
+   "doc": "SA-2026-013",
+   "text": "Invoices issued under SA-2026-013 fall due 75 days after receipt. The notice period for termination is 9 months."
+  },
+  {
+   "id": "SA-2024-192#0",
+   "doc": "SA-2024-192",
+   "text": "Supply agreement SA-2024-192 is concluded between Northfield Pumps (the buyer) and Marastva Components s.r.o. (the supplier). Goods under this agreement are delivered to the buyer's plant in Porto. The agreement starts on 1 February and runs for 24 months."
+  },
+  {
+   "id": "SA-2024-192#1",
+   "doc": "SA-2024-192",
+   "text": "Annex B to SA-2024-192 lists the items in scope: mounting bracket BR-599, mounting bracket BR-812, gasket GS-168. Unit prices are fixed for the first twelve months."
+  },
+  {
+   "id": "SA-2024-192#2",
+   "doc": "SA-2024-192",
+   "text": "Items covered by SA-2024-192, part 2 of the price list: drive shaft SH-212, compression spring SP-225, valve housing VH-204."
+  },
+  {
+   "id": "SA-2024-192#3",
+   "doc": "SA-2024-192",
+   "text": "Payment terms for SA-2024-192: invoices are payable net 30 days from receipt. Either party may end the agreement with nine months' written notice."
+  },
+  {
+   "id": "FC-2024-190#0",
+   "doc": "FC-2024-190",
+   "text": "This framework contract (reference FC-2024-190) sets out the terms on which Kinpelnel Seals supplies Northfield Pumps. The delivery address is the Northfield plant in Timisoara, goods receipt gate 2."
+  },
+  {
+   "id": "FC-2024-190#1",
+   "doc": "FC-2024-190",
+   "text": "Items covered by FC-2024-190, part 1 of the price list: mounting bracket BR-599, gasket GS-645, pump casing PC-630."
+  },
+  {
+   "id": "FC-2024-190#2",
+   "doc": "FC-2024-190",
+   "text": "Items covered by FC-2024-190, part 2 of the price list: compression spring SP-225, compression spring SP-419."
+  },
+  {
+   "id": "FC-2024-190#3",
+   "doc": "FC-2024-190",
+   "text": "Invoices issued under FC-2024-190 fall due 30 days after receipt. The notice period for termination is 6 months."
+  },
+  {
+   "id": "NOTE-001#0",
+   "doc": "NOTE-001",
+   "text": "Email from purchasing: Berora Metal Kft. asked to be considered for the mounting bracket BR-599 at Kocaeli. We replied that the tender opens in the spring."
+  },
+  {
+   "id": "NOTE-002#0",
+   "doc": "NOTE-002",
+   "text": "Minutes of the sourcing review, week 40: KINLIN COMPONENTS GMBH sent a quotation for the gasket GS-168. No order was placed and the item stays with its current suppliers."
+  },
+  {
+   "id": "NOTE-003#0",
+   "doc": "NOTE-003",
+   "text": "Quality note from the Linz plant: an audit of Marastva is planned for next quarter. The auditors will also look at the incoming inspection of impeller IM-127."
+  },
+  {
+   "id": "NOTE-004#0",
+   "doc": "NOTE-004",
+   "text": "Email from purchasing: Pelkin Forge asked to be considered for the compression spring SP-225 at Porto. We replied that the tender opens in the spring."
+  },
+  {
+   "id": "NOTE-005#0",
+   "doc": "NOTE-005",
+   "text": "Quality note from the Timisoara plant: an audit of Kinpelnel Seals B.V. is planned for next quarter. The auditors will also look at the incoming inspection of drive shaft SH-628."
+  },
+  {
+   "id": "NOTE-006#0",
+   "doc": "NOTE-006",
+   "text": "Email from purchasing: Vessol Metal s.r.o. asked to be considered for the flange FL-271 at Linz. We replied that the tender opens in the spring."
+  },
+  {
+   "id": "NOTE-007#0",
+   "doc": "NOTE-007",
+   "text": "Quality note from the Gyor plant: an audit of Vatov Seals A.S. is planned for next quarter. The auditors will also look at the incoming inspection of gasket GS-168."
+  },
+  {
+   "id": "NOTE-008#0",
+   "doc": "NOTE-008",
+   "text": "Quality note from the Brno plant: an audit of Kinora Forge is planned for next quarter. The auditors will also look at the incoming inspection of compression spring SP-419."
+  },
+  {
+   "id": "NOTE-009#0",
+   "doc": "NOTE-009",
+   "text": "Quality note from the Gyor plant: an audit of Vatov Seals is planned for next quarter. The auditors will also look at the incoming inspection of drive shaft SH-212."
+  },
+  {
+   "id": "NOTE-010#0",
+   "doc": "NOTE-010",
+   "text": "Quality note from the Linz plant: an audit of Tredexmo Plastics A.S. is planned for next quarter. The auditors will also look at the incoming inspection of flange FL-715."
+  },
+  {
+   "id": "NOTE-011#0",
+   "doc": "NOTE-011",
+   "text": "Quality note from the Gyor plant: an audit of Kinlin Components is planned for next quarter. The auditors will also look at the incoming inspection of drive shaft SH-806."
+  },
+  {
+   "id": "NOTE-012#0",
+   "doc": "NOTE-012",
+   "text": "Minutes of the sourcing review, week 13: Berora sent a quotation for the compression spring SP-419. No order was placed and the item stays with its current suppliers."
+  },
+  {
+   "id": "NOTE-013#0",
+   "doc": "NOTE-013",
+   "text": "Quality note from the Porto plant: an audit of TOVMAR PRECISION KFT. is planned for next quarter. The auditors will also look at the incoming inspection of mounting bracket BR-593."
+  },
+  {
+   "id": "NOTE-014#0",
+   "doc": "NOTE-014",
+   "text": "Quality note from the Porto plant: an audit of Vessol Metal is planned for next quarter. The auditors will also look at the incoming inspection of mounting bracket BR-312."
+  },
+  {
+   "id": "NOTE-015#0",
+   "doc": "NOTE-015",
+   "text": "Email from purchasing: Vessol Metal s.r.o. asked to be considered for the check valve CV-485 at Linz. We replied that the tender opens in the spring."
+  },
+  {
+   "id": "NOTE-016#0",
+   "doc": "NOTE-016",
+   "text": "Minutes of the sourcing review, week 23: Kinlin Castings B.V. sent a quotation for the mounting bracket BR-812. No order was placed and the item stays with its current suppliers."
+  },
+  {
+   "id": "NOTE-017#0",
+   "doc": "NOTE-017",
+   "text": "Email from purchasing: KINLIN PRECISION SP. Z O.O. asked to be considered for the mounting bracket BR-472 at Kocaeli. We replied that the tender opens in the spring."
+  },
+  {
+   "id": "NOTE-018#0",
+   "doc": "NOTE-018",
+   "text": "Minutes of the sourcing review, week 12: Oramotre Components sent a quotation for the impeller IM-470. No order was placed and the item stays with its current suppliers."
+  },
+  {
+   "id": "NOTE-019#0",
+   "doc": "NOTE-019",
+   "text": "Quality note from the Brno plant: an audit of Marastva Components s.r.o. is planned for next quarter. The auditors will also look at the incoming inspection of gasket GS-551."
+  },
+  {
+   "id": "NOTE-020#0",
+   "doc": "NOTE-020",
+   "text": "Quality note from the Linz plant: an audit of Berora is planned for next quarter. The auditors will also look at the incoming inspection of flange FL-715."
+  },
+  {
+   "id": "NOTE-021#0",
+   "doc": "NOTE-021",
+   "text": "Minutes of the sourcing review, week 32: Vatov Seals A.S. sent a quotation for the mounting bracket BR-593. No order was placed and the item stays with its current suppliers."
+  },
+  {
+   "id": "NOTE-022#0",
+   "doc": "NOTE-022",
+   "text": "Quality note from the Gyor plant: an audit of Kinora is planned for next quarter. The auditors will also look at the incoming inspection of drive shaft SH-749."
+  },
+  {
+   "id": "NOTE-023#0",
+   "doc": "NOTE-023",
+   "text": "Quality note from the Gyor plant: an audit of Tovmar Precision Kft. is planned for next quarter. The auditors will also look at the incoming inspection of drive shaft SH-628."
+  },
+  {
+   "id": "NOTE-024#0",
+   "doc": "NOTE-024",
+   "text": "Minutes of the sourcing review, week 6: VESSOL METAL S.R.O. sent a quotation for the mounting bracket BR-472. No order was placed and the item stays with its current suppliers."
+  },
+  {
+   "id": "NOTE-025#0",
+   "doc": "NOTE-025",
+   "text": "Quality note from the Porto plant: an audit of Dexber Components is planned for next quarter. The auditors will also look at the incoming inspection of mounting bracket BR-599."
+  },
+  {
+   "id": "NOTE-026#0",
+   "doc": "NOTE-026",
+   "text": "Email from purchasing: Dexber Components asked to be considered for the mounting bracket BR-472 at Kocaeli. We replied that the tender opens in the spring."
+  },
+  {
+   "id": "NOTE-027#0",
+   "doc": "NOTE-027",
+   "text": "Email from purchasing: Kinlin Castings asked to be considered for the impeller IM-127 at Brno. We replied that the tender opens in the spring."
+  },
+  {
+   "id": "NOTE-028#0",
+   "doc": "NOTE-028",
+   "text": "Quality note from the Gyor plant: an audit of Pelkin Forge sp. z o.o. is planned for next quarter. The auditors will also look at the incoming inspection of mounting bracket BR-312."
+  },
+  {
+   "id": "NOTE-029#0",
+   "doc": "NOTE-029",
+   "text": "Minutes of the sourcing review, week 33: KOMOQU CASTINGS S.R.O. sent a quotation for the gasket GS-168. No order was placed and the item stays with its current suppliers."
+  },
+  {
+   "id": "NOTE-030#0",
+   "doc": "NOTE-030",
+   "text": "Email from purchasing: Tovmar Precision asked to be considered for the mounting bracket BR-247 at Timisoara. We replied that the tender opens in the spring."
+  }
+ ],
+ "gold_triples": [
+  {
+   "subject": "SA-2026-059",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1001",
+   "passage_id": "SA-2026-059#0"
+  },
+  {
+   "subject": "SA-2026-059",
+   "relation": "DELIVERS_TO",
+   "object": "Gyor",
+   "passage_id": "SA-2026-059#0"
+  },
+  {
+   "subject": "SA-2026-059",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "SA-2026-059#1"
+  },
+  {
+   "subject": "SA-2026-059",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "SA-2026-059#1"
+  },
+  {
+   "subject": "SA-2026-059",
+   "relation": "COVERS_PART",
+   "object": "GS-551",
+   "passage_id": "SA-2026-059#1"
+  },
+  {
+   "subject": "SA-2026-059",
+   "relation": "COVERS_PART",
+   "object": "PC-455",
+   "passage_id": "SA-2026-059#2"
+  },
+  {
+   "subject": "SA-2026-059",
+   "relation": "COVERS_PART",
+   "object": "SP-419",
+   "passage_id": "SA-2026-059#2"
+  },
+  {
+   "subject": "SA-2026-059",
+   "relation": "COVERS_PART",
+   "object": "VH-204",
+   "passage_id": "SA-2026-059#2"
+  },
+  {
+   "subject": "SA-2025-186",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1002",
+   "passage_id": "SA-2025-186#0"
+  },
+  {
+   "subject": "SA-2025-186",
+   "relation": "DELIVERS_TO",
+   "object": "Kocaeli",
+   "passage_id": "SA-2025-186#0"
+  },
+  {
+   "subject": "SA-2025-186",
+   "relation": "COVERS_PART",
+   "object": "BR-812",
+   "passage_id": "SA-2025-186#1"
+  },
+  {
+   "subject": "SA-2025-186",
+   "relation": "COVERS_PART",
+   "object": "BR-867",
+   "passage_id": "SA-2025-186#1"
+  },
+  {
+   "subject": "SA-2025-186",
+   "relation": "COVERS_PART",
+   "object": "FL-858",
+   "passage_id": "SA-2025-186#1"
+  },
+  {
+   "subject": "SA-2025-186",
+   "relation": "COVERS_PART",
+   "object": "SP-225",
+   "passage_id": "SA-2025-186#2"
+  },
+  {
+   "subject": "FC-2025-160",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1003",
+   "passage_id": "FC-2025-160#0"
+  },
+  {
+   "subject": "FC-2025-160",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "FC-2025-160#0"
+  },
+  {
+   "subject": "FC-2025-160",
+   "relation": "COVERS_PART",
+   "object": "PC-455",
+   "passage_id": "FC-2025-160#1"
+  },
+  {
+   "subject": "FC-2025-160",
+   "relation": "COVERS_PART",
+   "object": "SP-225",
+   "passage_id": "FC-2025-160#1"
+  },
+  {
+   "subject": "SA-2026-193",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1004",
+   "passage_id": "SA-2026-193#0"
+  },
+  {
+   "subject": "SA-2026-193",
+   "relation": "DELIVERS_TO",
+   "object": "Gyor",
+   "passage_id": "SA-2026-193#0"
+  },
+  {
+   "subject": "SA-2026-193",
+   "relation": "COVERS_PART",
+   "object": "BR-812",
+   "passage_id": "SA-2026-193#1"
+  },
+  {
+   "subject": "SA-2026-193",
+   "relation": "COVERS_PART",
+   "object": "CV-485",
+   "passage_id": "SA-2026-193#1"
+  },
+  {
+   "subject": "SA-2026-193",
+   "relation": "COVERS_PART",
+   "object": "IM-470",
+   "passage_id": "SA-2026-193#1"
+  },
+  {
+   "subject": "SA-2026-193",
+   "relation": "COVERS_PART",
+   "object": "SH-212",
+   "passage_id": "SA-2026-193#2"
+  },
+  {
+   "subject": "SA-2026-193",
+   "relation": "COVERS_PART",
+   "object": "SH-649",
+   "passage_id": "SA-2026-193#2"
+  },
+  {
+   "subject": "FC-2026-041",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1005",
+   "passage_id": "FC-2026-041#0"
+  },
+  {
+   "subject": "FC-2026-041",
+   "relation": "DELIVERS_TO",
+   "object": "Gyor",
+   "passage_id": "FC-2026-041#0"
+  },
+  {
+   "subject": "FC-2026-041",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "FC-2026-041#1"
+  },
+  {
+   "subject": "FC-2026-041",
+   "relation": "COVERS_PART",
+   "object": "CV-126",
+   "passage_id": "FC-2026-041#1"
+  },
+  {
+   "subject": "FC-2026-041",
+   "relation": "COVERS_PART",
+   "object": "SH-806",
+   "passage_id": "FC-2026-041#1"
+  },
+  {
+   "subject": "SA-2024-141",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1006",
+   "passage_id": "SA-2024-141#0"
+  },
+  {
+   "subject": "SA-2024-141",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "SA-2024-141#0"
+  },
+  {
+   "subject": "SA-2024-141",
+   "relation": "COVERS_PART",
+   "object": "BR-247",
+   "passage_id": "SA-2024-141#1"
+  },
+  {
+   "subject": "SA-2024-141",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "SA-2024-141#1"
+  },
+  {
+   "subject": "SA-2024-141",
+   "relation": "COVERS_PART",
+   "object": "BR-867",
+   "passage_id": "SA-2024-141#1"
+  },
+  {
+   "subject": "SA-2024-055",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1007",
+   "passage_id": "SA-2024-055#0"
+  },
+  {
+   "subject": "SA-2024-055",
+   "relation": "DELIVERS_TO",
+   "object": "Brno",
+   "passage_id": "SA-2024-055#0"
+  },
+  {
+   "subject": "SA-2024-055",
+   "relation": "COVERS_PART",
+   "object": "FL-715",
+   "passage_id": "SA-2024-055#1"
+  },
+  {
+   "subject": "SA-2024-055",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "SA-2024-055#1"
+  },
+  {
+   "subject": "SA-2024-055",
+   "relation": "COVERS_PART",
+   "object": "GS-645",
+   "passage_id": "SA-2024-055#1"
+  },
+  {
+   "subject": "SA-2024-055",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "SA-2024-055#2"
+  },
+  {
+   "subject": "SA-2026-108",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1008",
+   "passage_id": "SA-2026-108#0"
+  },
+  {
+   "subject": "SA-2026-108",
+   "relation": "DELIVERS_TO",
+   "object": "Gyor",
+   "passage_id": "SA-2026-108#0"
+  },
+  {
+   "subject": "SA-2026-108",
+   "relation": "COVERS_PART",
+   "object": "PC-455",
+   "passage_id": "SA-2026-108#1"
+  },
+  {
+   "subject": "SA-2026-108",
+   "relation": "COVERS_PART",
+   "object": "SH-806",
+   "passage_id": "SA-2026-108#1"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1009",
+   "passage_id": "FC-2026-039#0"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "FC-2026-039#0"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "COVERS_PART",
+   "object": "BR-247",
+   "passage_id": "FC-2026-039#1"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "FC-2026-039#1"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "COVERS_PART",
+   "object": "BR-812",
+   "passage_id": "FC-2026-039#1"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "COVERS_PART",
+   "object": "CV-126",
+   "passage_id": "FC-2026-039#2"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "COVERS_PART",
+   "object": "CV-485",
+   "passage_id": "FC-2026-039#2"
+  },
+  {
+   "subject": "FC-2026-039",
+   "relation": "COVERS_PART",
+   "object": "SH-749",
+   "passage_id": "FC-2026-039#2"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1010",
+   "passage_id": "FC-2026-016#0"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "DELIVERS_TO",
+   "object": "Kocaeli",
+   "passage_id": "FC-2026-016#0"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "COVERS_PART",
+   "object": "BR-593",
+   "passage_id": "FC-2026-016#1"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "COVERS_PART",
+   "object": "BR-867",
+   "passage_id": "FC-2026-016#1"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "FC-2026-016#1"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "COVERS_PART",
+   "object": "SP-225",
+   "passage_id": "FC-2026-016#2"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "COVERS_PART",
+   "object": "VH-204",
+   "passage_id": "FC-2026-016#2"
+  },
+  {
+   "subject": "FC-2026-016",
+   "relation": "COVERS_PART",
+   "object": "VH-680",
+   "passage_id": "FC-2026-016#2"
+  },
+  {
+   "subject": "FC-2026-116",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1011",
+   "passage_id": "FC-2026-116#0"
+  },
+  {
+   "subject": "FC-2026-116",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "FC-2026-116#0"
+  },
+  {
+   "subject": "FC-2026-116",
+   "relation": "COVERS_PART",
+   "object": "BR-599",
+   "passage_id": "FC-2026-116#1"
+  },
+  {
+   "subject": "FC-2026-116",
+   "relation": "COVERS_PART",
+   "object": "SH-749",
+   "passage_id": "FC-2026-116#1"
+  },
+  {
+   "subject": "SA-2025-131",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1012",
+   "passage_id": "SA-2025-131#0"
+  },
+  {
+   "subject": "SA-2025-131",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "SA-2025-131#0"
+  },
+  {
+   "subject": "SA-2025-131",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "SA-2025-131#1"
+  },
+  {
+   "subject": "SA-2025-131",
+   "relation": "COVERS_PART",
+   "object": "GS-168",
+   "passage_id": "SA-2025-131#1"
+  },
+  {
+   "subject": "SA-2025-131",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "SA-2025-131#1"
+  },
+  {
+   "subject": "SA-2025-131",
+   "relation": "COVERS_PART",
+   "object": "VH-204",
+   "passage_id": "SA-2025-131#2"
+  },
+  {
+   "subject": "SA-2025-131",
+   "relation": "COVERS_PART",
+   "object": "VH-680",
+   "passage_id": "SA-2025-131#2"
+  },
+  {
+   "subject": "FC-2025-032",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1013",
+   "passage_id": "FC-2025-032#0"
+  },
+  {
+   "subject": "FC-2025-032",
+   "relation": "DELIVERS_TO",
+   "object": "Linz",
+   "passage_id": "FC-2025-032#0"
+  },
+  {
+   "subject": "FC-2025-032",
+   "relation": "COVERS_PART",
+   "object": "BR-599",
+   "passage_id": "FC-2025-032#1"
+  },
+  {
+   "subject": "FC-2025-032",
+   "relation": "COVERS_PART",
+   "object": "FL-715",
+   "passage_id": "FC-2025-032#1"
+  },
+  {
+   "subject": "FC-2025-032",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "FC-2025-032#1"
+  },
+  {
+   "subject": "FC-2025-032",
+   "relation": "COVERS_PART",
+   "object": "IM-405",
+   "passage_id": "FC-2025-032#2"
+  },
+  {
+   "subject": "FC-2025-032",
+   "relation": "COVERS_PART",
+   "object": "SH-649",
+   "passage_id": "FC-2025-032#2"
+  },
+  {
+   "subject": "FC-2026-165",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1014",
+   "passage_id": "FC-2026-165#0"
+  },
+  {
+   "subject": "FC-2026-165",
+   "relation": "DELIVERS_TO",
+   "object": "Timisoara",
+   "passage_id": "FC-2026-165#0"
+  },
+  {
+   "subject": "FC-2026-165",
+   "relation": "COVERS_PART",
+   "object": "BU-503",
+   "passage_id": "FC-2026-165#1"
+  },
+  {
+   "subject": "FC-2026-165",
+   "relation": "COVERS_PART",
+   "object": "CV-126",
+   "passage_id": "FC-2026-165#1"
+  },
+  {
+   "subject": "FC-2026-165",
+   "relation": "COVERS_PART",
+   "object": "GS-168",
+   "passage_id": "FC-2026-165#1"
+  },
+  {
+   "subject": "FC-2026-165",
+   "relation": "COVERS_PART",
+   "object": "SH-806",
+   "passage_id": "FC-2026-165#2"
+  },
+  {
+   "subject": "SA-2025-042",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1015",
+   "passage_id": "SA-2025-042#0"
+  },
+  {
+   "subject": "SA-2025-042",
+   "relation": "DELIVERS_TO",
+   "object": "Timisoara",
+   "passage_id": "SA-2025-042#0"
+  },
+  {
+   "subject": "SA-2025-042",
+   "relation": "COVERS_PART",
+   "object": "CV-472",
+   "passage_id": "SA-2025-042#1"
+  },
+  {
+   "subject": "SA-2025-042",
+   "relation": "COVERS_PART",
+   "object": "SH-649",
+   "passage_id": "SA-2025-042#1"
+  },
+  {
+   "subject": "SA-2025-042",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "SA-2025-042#1"
+  },
+  {
+   "subject": "SA-2024-092",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1016",
+   "passage_id": "SA-2024-092#0"
+  },
+  {
+   "subject": "SA-2024-092",
+   "relation": "DELIVERS_TO",
+   "object": "Kocaeli",
+   "passage_id": "SA-2024-092#0"
+  },
+  {
+   "subject": "SA-2024-092",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "SA-2024-092#1"
+  },
+  {
+   "subject": "SA-2024-092",
+   "relation": "COVERS_PART",
+   "object": "PC-590",
+   "passage_id": "SA-2024-092#1"
+  },
+  {
+   "subject": "SA-2026-005",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1017",
+   "passage_id": "SA-2026-005#0"
+  },
+  {
+   "subject": "SA-2026-005",
+   "relation": "DELIVERS_TO",
+   "object": "Linz",
+   "passage_id": "SA-2026-005#0"
+  },
+  {
+   "subject": "SA-2026-005",
+   "relation": "COVERS_PART",
+   "object": "BR-599",
+   "passage_id": "SA-2026-005#1"
+  },
+  {
+   "subject": "SA-2026-005",
+   "relation": "COVERS_PART",
+   "object": "GS-645",
+   "passage_id": "SA-2026-005#1"
+  },
+  {
+   "subject": "SA-2026-005",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "SA-2026-005#1"
+  },
+  {
+   "subject": "SA-2026-005",
+   "relation": "COVERS_PART",
+   "object": "VH-204",
+   "passage_id": "SA-2026-005#2"
+  },
+  {
+   "subject": "FC-2024-068",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1018",
+   "passage_id": "FC-2024-068#0"
+  },
+  {
+   "subject": "FC-2024-068",
+   "relation": "DELIVERS_TO",
+   "object": "Kocaeli",
+   "passage_id": "FC-2024-068#0"
+  },
+  {
+   "subject": "FC-2024-068",
+   "relation": "COVERS_PART",
+   "object": "CV-485",
+   "passage_id": "FC-2024-068#1"
+  },
+  {
+   "subject": "FC-2024-068",
+   "relation": "COVERS_PART",
+   "object": "GS-551",
+   "passage_id": "FC-2024-068#1"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1019",
+   "passage_id": "SA-2025-039#0"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "SA-2025-039#0"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "COVERS_PART",
+   "object": "BR-593",
+   "passage_id": "SA-2025-039#1"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "COVERS_PART",
+   "object": "BR-812",
+   "passage_id": "SA-2025-039#1"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "COVERS_PART",
+   "object": "GS-551",
+   "passage_id": "SA-2025-039#1"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "COVERS_PART",
+   "object": "IM-405",
+   "passage_id": "SA-2025-039#2"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "COVERS_PART",
+   "object": "SH-212",
+   "passage_id": "SA-2025-039#2"
+  },
+  {
+   "subject": "SA-2025-039",
+   "relation": "COVERS_PART",
+   "object": "SP-419",
+   "passage_id": "SA-2025-039#2"
+  },
+  {
+   "subject": "FC-2025-005",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1020",
+   "passage_id": "FC-2025-005#0"
+  },
+  {
+   "subject": "FC-2025-005",
+   "relation": "DELIVERS_TO",
+   "object": "Timisoara",
+   "passage_id": "FC-2025-005#0"
+  },
+  {
+   "subject": "FC-2025-005",
+   "relation": "COVERS_PART",
+   "object": "BR-812",
+   "passage_id": "FC-2025-005#1"
+  },
+  {
+   "subject": "FC-2025-005",
+   "relation": "COVERS_PART",
+   "object": "GS-168",
+   "passage_id": "FC-2025-005#1"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1021",
+   "passage_id": "FC-2025-003#0"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "DELIVERS_TO",
+   "object": "Kocaeli",
+   "passage_id": "FC-2025-003#0"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "COVERS_PART",
+   "object": "BR-472",
+   "passage_id": "FC-2025-003#1"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "COVERS_PART",
+   "object": "BU-503",
+   "passage_id": "FC-2025-003#1"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "FC-2025-003#1"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "COVERS_PART",
+   "object": "GS-551",
+   "passage_id": "FC-2025-003#2"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "COVERS_PART",
+   "object": "SH-628",
+   "passage_id": "FC-2025-003#2"
+  },
+  {
+   "subject": "FC-2025-003",
+   "relation": "COVERS_PART",
+   "object": "SP-225",
+   "passage_id": "FC-2025-003#2"
+  },
+  {
+   "subject": "SA-2024-047",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1022",
+   "passage_id": "SA-2024-047#0"
+  },
+  {
+   "subject": "SA-2024-047",
+   "relation": "DELIVERS_TO",
+   "object": "Gyor",
+   "passage_id": "SA-2024-047#0"
+  },
+  {
+   "subject": "SA-2024-047",
+   "relation": "COVERS_PART",
+   "object": "FL-715",
+   "passage_id": "SA-2024-047#1"
+  },
+  {
+   "subject": "SA-2024-047",
+   "relation": "COVERS_PART",
+   "object": "GS-645",
+   "passage_id": "SA-2024-047#1"
+  },
+  {
+   "subject": "SA-2024-047",
+   "relation": "COVERS_PART",
+   "object": "IM-127",
+   "passage_id": "SA-2024-047#1"
+  },
+  {
+   "subject": "SA-2024-047",
+   "relation": "COVERS_PART",
+   "object": "VH-204",
+   "passage_id": "SA-2024-047#2"
+  },
+  {
+   "subject": "SA-2024-065",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1009",
+   "passage_id": "SA-2024-065#0"
+  },
+  {
+   "subject": "SA-2024-065",
+   "relation": "DELIVERS_TO",
+   "object": "Brno",
+   "passage_id": "SA-2024-065#0"
+  },
+  {
+   "subject": "SA-2024-065",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "SA-2024-065#1"
+  },
+  {
+   "subject": "SA-2024-065",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "SA-2024-065#1"
+  },
+  {
+   "subject": "SA-2024-115",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1017",
+   "passage_id": "SA-2024-115#0"
+  },
+  {
+   "subject": "SA-2024-115",
+   "relation": "DELIVERS_TO",
+   "object": "Brno",
+   "passage_id": "SA-2024-115#0"
+  },
+  {
+   "subject": "SA-2024-115",
+   "relation": "COVERS_PART",
+   "object": "IM-127",
+   "passage_id": "SA-2024-115#1"
+  },
+  {
+   "subject": "SA-2024-115",
+   "relation": "COVERS_PART",
+   "object": "SH-212",
+   "passage_id": "SA-2024-115#1"
+  },
+  {
+   "subject": "SA-2024-115",
+   "relation": "COVERS_PART",
+   "object": "SP-419",
+   "passage_id": "SA-2024-115#1"
+  },
+  {
+   "subject": "SA-2024-115",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "SA-2024-115#2"
+  },
+  {
+   "subject": "SA-2024-115",
+   "relation": "COVERS_PART",
+   "object": "VH-310",
+   "passage_id": "SA-2024-115#2"
+  },
+  {
+   "subject": "FC-2026-187",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1011",
+   "passage_id": "FC-2026-187#0"
+  },
+  {
+   "subject": "FC-2026-187",
+   "relation": "DELIVERS_TO",
+   "object": "Timisoara",
+   "passage_id": "FC-2026-187#0"
+  },
+  {
+   "subject": "FC-2026-187",
+   "relation": "COVERS_PART",
+   "object": "BR-593",
+   "passage_id": "FC-2026-187#1"
+  },
+  {
+   "subject": "FC-2026-187",
+   "relation": "COVERS_PART",
+   "object": "PC-455",
+   "passage_id": "FC-2026-187#1"
+  },
+  {
+   "subject": "FC-2026-187",
+   "relation": "COVERS_PART",
+   "object": "SH-212",
+   "passage_id": "FC-2026-187#1"
+  },
+  {
+   "subject": "SA-2024-022",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1003",
+   "passage_id": "SA-2024-022#0"
+  },
+  {
+   "subject": "SA-2024-022",
+   "relation": "DELIVERS_TO",
+   "object": "Timisoara",
+   "passage_id": "SA-2024-022#0"
+  },
+  {
+   "subject": "SA-2024-022",
+   "relation": "COVERS_PART",
+   "object": "BR-472",
+   "passage_id": "SA-2024-022#1"
+  },
+  {
+   "subject": "SA-2024-022",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "SA-2024-022#1"
+  },
+  {
+   "subject": "SA-2024-022",
+   "relation": "COVERS_PART",
+   "object": "GS-645",
+   "passage_id": "SA-2024-022#1"
+  },
+  {
+   "subject": "SA-2024-022",
+   "relation": "COVERS_PART",
+   "object": "SH-806",
+   "passage_id": "SA-2024-022#2"
+  },
+  {
+   "subject": "SA-2024-022",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "SA-2024-022#2"
+  },
+  {
+   "subject": "SA-2024-068",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1009",
+   "passage_id": "SA-2024-068#0"
+  },
+  {
+   "subject": "SA-2024-068",
+   "relation": "DELIVERS_TO",
+   "object": "Kocaeli",
+   "passage_id": "SA-2024-068#0"
+  },
+  {
+   "subject": "SA-2024-068",
+   "relation": "COVERS_PART",
+   "object": "BR-472",
+   "passage_id": "SA-2024-068#1"
+  },
+  {
+   "subject": "SA-2024-068",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "SA-2024-068#1"
+  },
+  {
+   "subject": "SA-2024-068",
+   "relation": "COVERS_PART",
+   "object": "IM-405",
+   "passage_id": "SA-2024-068#1"
+  },
+  {
+   "subject": "SA-2024-068",
+   "relation": "COVERS_PART",
+   "object": "VH-680",
+   "passage_id": "SA-2024-068#2"
+  },
+  {
+   "subject": "FC-2024-086",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1012",
+   "passage_id": "FC-2024-086#0"
+  },
+  {
+   "subject": "FC-2024-086",
+   "relation": "DELIVERS_TO",
+   "object": "Linz",
+   "passage_id": "FC-2024-086#0"
+  },
+  {
+   "subject": "FC-2024-086",
+   "relation": "COVERS_PART",
+   "object": "GS-551",
+   "passage_id": "FC-2024-086#1"
+  },
+  {
+   "subject": "FC-2024-086",
+   "relation": "COVERS_PART",
+   "object": "SP-225",
+   "passage_id": "FC-2024-086#1"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1008",
+   "passage_id": "FC-2024-037#0"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "DELIVERS_TO",
+   "object": "Linz",
+   "passage_id": "FC-2024-037#0"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "FC-2024-037#1"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "COVERS_PART",
+   "object": "BR-472",
+   "passage_id": "FC-2024-037#1"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "COVERS_PART",
+   "object": "IM-127",
+   "passage_id": "FC-2024-037#1"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "COVERS_PART",
+   "object": "IM-405",
+   "passage_id": "FC-2024-037#2"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "COVERS_PART",
+   "object": "SH-212",
+   "passage_id": "FC-2024-037#2"
+  },
+  {
+   "subject": "FC-2024-037",
+   "relation": "COVERS_PART",
+   "object": "SP-591",
+   "passage_id": "FC-2024-037#2"
+  },
+  {
+   "subject": "FC-2026-184",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1019",
+   "passage_id": "FC-2026-184#0"
+  },
+  {
+   "subject": "FC-2026-184",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "FC-2026-184#0"
+  },
+  {
+   "subject": "FC-2026-184",
+   "relation": "COVERS_PART",
+   "object": "BR-472",
+   "passage_id": "FC-2026-184#1"
+  },
+  {
+   "subject": "FC-2026-184",
+   "relation": "COVERS_PART",
+   "object": "CV-126",
+   "passage_id": "FC-2026-184#1"
+  },
+  {
+   "subject": "FC-2026-184",
+   "relation": "COVERS_PART",
+   "object": "GS-645",
+   "passage_id": "FC-2026-184#1"
+  },
+  {
+   "subject": "FC-2026-184",
+   "relation": "COVERS_PART",
+   "object": "IM-405",
+   "passage_id": "FC-2026-184#2"
+  },
+  {
+   "subject": "FC-2026-184",
+   "relation": "COVERS_PART",
+   "object": "SP-419",
+   "passage_id": "FC-2026-184#2"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1017",
+   "passage_id": "FC-2026-193#0"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "FC-2026-193#0"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "COVERS_PART",
+   "object": "BR-312",
+   "passage_id": "FC-2026-193#1"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "COVERS_PART",
+   "object": "BR-472",
+   "passage_id": "FC-2026-193#1"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "COVERS_PART",
+   "object": "BR-599",
+   "passage_id": "FC-2026-193#1"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "COVERS_PART",
+   "object": "BR-812",
+   "passage_id": "FC-2026-193#2"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "COVERS_PART",
+   "object": "FL-858",
+   "passage_id": "FC-2026-193#2"
+  },
+  {
+   "subject": "FC-2026-193",
+   "relation": "COVERS_PART",
+   "object": "VH-680",
+   "passage_id": "FC-2026-193#2"
+  },
+  {
+   "subject": "SA-2026-013",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1013",
+   "passage_id": "SA-2026-013#0"
+  },
+  {
+   "subject": "SA-2026-013",
+   "relation": "DELIVERS_TO",
+   "object": "Timisoara",
+   "passage_id": "SA-2026-013#0"
+  },
+  {
+   "subject": "SA-2026-013",
+   "relation": "COVERS_PART",
+   "object": "FL-890",
+   "passage_id": "SA-2026-013#1"
+  },
+  {
+   "subject": "SA-2026-013",
+   "relation": "COVERS_PART",
+   "object": "VH-310",
+   "passage_id": "SA-2026-013#1"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1001",
+   "passage_id": "SA-2024-192#0"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "DELIVERS_TO",
+   "object": "Porto",
+   "passage_id": "SA-2024-192#0"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "COVERS_PART",
+   "object": "BR-599",
+   "passage_id": "SA-2024-192#1"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "COVERS_PART",
+   "object": "BR-812",
+   "passage_id": "SA-2024-192#1"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "COVERS_PART",
+   "object": "GS-168",
+   "passage_id": "SA-2024-192#1"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "COVERS_PART",
+   "object": "SH-212",
+   "passage_id": "SA-2024-192#2"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "COVERS_PART",
+   "object": "SP-225",
+   "passage_id": "SA-2024-192#2"
+  },
+  {
+   "subject": "SA-2024-192",
+   "relation": "COVERS_PART",
+   "object": "VH-204",
+   "passage_id": "SA-2024-192#2"
+  },
+  {
+   "subject": "FC-2024-190",
+   "relation": "WITH_SUPPLIER",
+   "object": "S-1008",
+   "passage_id": "FC-2024-190#0"
+  },
+  {
+   "subject": "FC-2024-190",
+   "relation": "DELIVERS_TO",
+   "object": "Timisoara",
+   "passage_id": "FC-2024-190#0"
+  },
+  {
+   "subject": "FC-2024-190",
+   "relation": "COVERS_PART",
+   "object": "BR-599",
+   "passage_id": "FC-2024-190#1"
+  },
+  {
+   "subject": "FC-2024-190",
+   "relation": "COVERS_PART",
+   "object": "GS-645",
+   "passage_id": "FC-2024-190#1"
+  },
+  {
+   "subject": "FC-2024-190",
+   "relation": "COVERS_PART",
+   "object": "PC-630",
+   "passage_id": "FC-2024-190#1"
+  },
+  {
+   "subject": "FC-2024-190",
+   "relation": "COVERS_PART",
+   "object": "SP-225",
+   "passage_id": "FC-2024-190#2"
+  },
+  {
+   "subject": "FC-2024-190",
+   "relation": "COVERS_PART",
+   "object": "SP-419",
+   "passage_id": "FC-2024-190#2"
+  }
+ ],
+ "gold_mentions": [
+  {
+   "passage_id": "SA-2026-059#0",
+   "text": "Marastva Components s.r.o.",
+   "supplier": "S-1001"
+  },
+  {
+   "passage_id": "SA-2025-186#0",
+   "text": "Vessol",
+   "supplier": "S-1002"
+  },
+  {
+   "passage_id": "FC-2025-160#0",
+   "text": "Bertre Plastics GmbH",
+   "supplier": "S-1003"
+  },
+  {
+   "passage_id": "SA-2026-193#0",
+   "text": "BERORA METAL KFT.",
+   "supplier": "S-1004"
+  },
+  {
+   "passage_id": "FC-2026-041#0",
+   "text": "Kinlin Industries Ltd",
+   "supplier": "S-1005"
+  },
+  {
+   "passage_id": "SA-2024-141#0",
+   "text": "KINLIN PRECISION SP. Z O.O.",
+   "supplier": "S-1006"
+  },
+  {
+   "passage_id": "SA-2024-055#0",
+   "text": "Kinlin Components GmbH",
+   "supplier": "S-1007"
+  },
+  {
+   "passage_id": "SA-2026-108#0",
+   "text": "Kinpelnel",
+   "supplier": "S-1008"
+  },
+  {
+   "passage_id": "FC-2026-039#0",
+   "text": "DEXBER COMPONENTS A.S.",
+   "supplier": "S-1009"
+  },
+  {
+   "passage_id": "FC-2026-016#0",
+   "text": "MOTOVTRE COMPONENTS KFT.",
+   "supplier": "S-1010"
+  },
+  {
+   "passage_id": "FC-2026-116#0",
+   "text": "KINLIN CASTINGS B.V.",
+   "supplier": "S-1011"
+  },
+  {
+   "passage_id": "SA-2025-131#0",
+   "text": "Kinora Forge",
+   "supplier": "S-1012"
+  },
+  {
+   "passage_id": "FC-2025-032#0",
+   "text": "Oramotre Components",
+   "supplier": "S-1013"
+  },
+  {
+   "passage_id": "FC-2026-165#0",
+   "text": "Vatov Seals",
+   "supplier": "S-1014"
+  },
+  {
+   "passage_id": "SA-2025-042#0",
+   "text": "Komoqu Castings",
+   "supplier": "S-1015"
+  },
+  {
+   "passage_id": "SA-2024-092#0",
+   "text": "Tovmar Precision",
+   "supplier": "S-1016"
+  },
+  {
+   "passage_id": "SA-2026-005#0",
+   "text": "Tredexmo",
+   "supplier": "S-1017"
+  },
+  {
+   "passage_id": "FC-2024-068#0",
+   "text": "KINRANPEL FORGE KFT.",
+   "supplier": "S-1018"
+  },
+  {
+   "passage_id": "SA-2025-039#0",
+   "text": "Tredex",
+   "supplier": "S-1019"
+  },
+  {
+   "passage_id": "FC-2025-005#0",
+   "text": "Draora Castings",
+   "supplier": "S-1020"
+  },
+  {
+   "passage_id": "FC-2025-003#0",
+   "text": "PELKIN FORGE SP. Z O.O.",
+   "supplier": "S-1021"
+  },
+  {
+   "passage_id": "SA-2024-047#0",
+   "text": "Mokin Plastics Kft.",
+   "supplier": "S-1022"
+  },
+  {
+   "passage_id": "SA-2024-065#0",
+   "text": "Dexber",
+   "supplier": "S-1009"
+  },
+  {
+   "passage_id": "SA-2024-115#0",
+   "text": "Tredexmo Plastics",
+   "supplier": "S-1017"
+  },
+  {
+   "passage_id": "FC-2026-187#0",
+   "text": "Kinlin Castings",
+   "supplier": "S-1011"
+  },
+  {
+   "passage_id": "SA-2024-022#0",
+   "text": "Bertre Plastics GmbH",
+   "supplier": "S-1003"
+  },
+  {
+   "passage_id": "SA-2024-068#0",
+   "text": "DEXBER COMPONENTS A.S.",
+   "supplier": "S-1009"
+  },
+  {
+   "passage_id": "FC-2024-086#0",
+   "text": "Kinora Forge",
+   "supplier": "S-1012"
+  },
+  {
+   "passage_id": "FC-2024-037#0",
+   "text": "KINPELNEL SEALS B.V.",
+   "supplier": "S-1008"
+  },
+  {
+   "passage_id": "FC-2026-184#0",
+   "text": "TREDEX CASTINGS S.A.",
+   "supplier": "S-1019"
+  },
+  {
+   "passage_id": "FC-2026-193#0",
+   "text": "Tredexmo",
+   "supplier": "S-1017"
+  },
+  {
+   "passage_id": "SA-2026-013#0",
+   "text": "Oramotre Components",
+   "supplier": "S-1013"
+  },
+  {
+   "passage_id": "SA-2024-192#0",
+   "text": "Marastva Components s.r.o.",
+   "supplier": "S-1001"
+  },
+  {
+   "passage_id": "FC-2024-190#0",
+   "text": "Kinpelnel Seals",
+   "supplier": "S-1008"
+  },
+  {
+   "passage_id": "NOTE-001#0",
+   "text": "Berora Metal Kft.",
+   "supplier": "S-1004"
+  },
+  {
+   "passage_id": "NOTE-002#0",
+   "text": "KINLIN COMPONENTS GMBH",
+   "supplier": "S-1007"
+  },
+  {
+   "passage_id": "NOTE-003#0",
+   "text": "Marastva",
+   "supplier": "S-1001"
+  },
+  {
+   "passage_id": "NOTE-004#0",
+   "text": "Pelkin Forge",
+   "supplier": "S-1021"
+  },
+  {
+   "passage_id": "NOTE-005#0",
+   "text": "Kinpelnel Seals B.V.",
+   "supplier": "S-1008"
+  },
+  {
+   "passage_id": "NOTE-006#0",
+   "text": "Vessol Metal s.r.o.",
+   "supplier": "S-1002"
+  },
+  {
+   "passage_id": "NOTE-007#0",
+   "text": "Vatov Seals A.S.",
+   "supplier": "S-1014"
+  },
+  {
+   "passage_id": "NOTE-008#0",
+   "text": "Kinora Forge",
+   "supplier": "S-1012"
+  },
+  {
+   "passage_id": "NOTE-009#0",
+   "text": "Vatov Seals",
+   "supplier": "S-1014"
+  },
+  {
+   "passage_id": "NOTE-010#0",
+   "text": "Tredexmo Plastics A.S.",
+   "supplier": "S-1017"
+  },
+  {
+   "passage_id": "NOTE-011#0",
+   "text": "Kinlin Components",
+   "supplier": "S-1007"
+  },
+  {
+   "passage_id": "NOTE-012#0",
+   "text": "Berora",
+   "supplier": "S-1004"
+  },
+  {
+   "passage_id": "NOTE-013#0",
+   "text": "TOVMAR PRECISION KFT.",
+   "supplier": "S-1016"
+  },
+  {
+   "passage_id": "NOTE-014#0",
+   "text": "Vessol Metal",
+   "supplier": "S-1002"
+  },
+  {
+   "passage_id": "NOTE-015#0",
+   "text": "Vessol Metal s.r.o.",
+   "supplier": "S-1002"
+  },
+  {
+   "passage_id": "NOTE-016#0",
+   "text": "Kinlin Castings B.V.",
+   "supplier": "S-1011"
+  },
+  {
+   "passage_id": "NOTE-017#0",
+   "text": "KINLIN PRECISION SP. Z O.O.",
+   "supplier": "S-1006"
+  },
+  {
+   "passage_id": "NOTE-018#0",
+   "text": "Oramotre Components",
+   "supplier": "S-1013"
+  },
+  {
+   "passage_id": "NOTE-019#0",
+   "text": "Marastva Components s.r.o.",
+   "supplier": "S-1001"
+  },
+  {
+   "passage_id": "NOTE-020#0",
+   "text": "Berora",
+   "supplier": "S-1004"
+  },
+  {
+   "passage_id": "NOTE-021#0",
+   "text": "Vatov Seals A.S.",
+   "supplier": "S-1014"
+  },
+  {
+   "passage_id": "NOTE-022#0",
+   "text": "Kinora",
+   "supplier": "S-1012"
+  },
+  {
+   "passage_id": "NOTE-023#0",
+   "text": "Tovmar Precision Kft.",
+   "supplier": "S-1016"
+  },
+  {
+   "passage_id": "NOTE-024#0",
+   "text": "VESSOL METAL S.R.O.",
+   "supplier": "S-1002"
+  },
+  {
+   "passage_id": "NOTE-025#0",
+   "text": "Dexber Components",
+   "supplier": "S-1009"
+  },
+  {
+   "passage_id": "NOTE-026#0",
+   "text": "Dexber Components",
+   "supplier": "S-1009"
+  },
+  {
+   "passage_id": "NOTE-027#0",
+   "text": "Kinlin Castings",
+   "supplier": "S-1011"
+  },
+  {
+   "passage_id": "NOTE-028#0",
+   "text": "Pelkin Forge sp. z o.o.",
+   "supplier": "S-1021"
+  },
+  {
+   "passage_id": "NOTE-029#0",
+   "text": "KOMOQU CASTINGS S.R.O.",
+   "supplier": "S-1015"
+  },
+  {
+   "passage_id": "NOTE-030#0",
+   "text": "Tovmar Precision",
+   "supplier": "S-1016"
+  }
+ ]
+}
