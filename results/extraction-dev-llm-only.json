@@ -1,0 +1,51 @@
+{
+ "split": "dev",
+ "variant": "llm-only",
+ "models": {
+  "extraction": "mlx-community/Qwen3-8B-4bit",
+  "entities": null
+ },
+ "passages": 52,
+ "scores": {
+  "predicted": 68,
+  "gold": 68,
+  "correct": 68,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "by_relation": {
+   "WITH_SUPPLIER": {
+    "predicted": 12,
+    "gold": 12,
+    "correct": 12
+   },
+   "COVERS_PART": {
+    "predicted": 44,
+    "gold": 44,
+    "correct": 44
+   },
+   "DELIVERS_TO": {
+    "predicted": 12,
+    "gold": 12,
+    "correct": 12
+   }
+  }
+ },
+ "rejected": {},
+ "sent_to_review": 0,
+ "seconds": {
+  "gliner": 0.0,
+  "llm": 237.6
+ },
+ "peak_memory_gb": 5.91,
+ "versions": {
+  "python": "3.12.16",
+  "machine": "arm64",
+  "gliner": "0.2.30",
+  "mlx-lm": "0.32.2",
+  "sentence-transformers": "6.3.0",
+  "networkx": "3.7",
+  "rapidfuzz": "3.14.7",
+  "torch": "2.15.0"
+ }
+}

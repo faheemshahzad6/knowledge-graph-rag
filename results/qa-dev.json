@@ -1,0 +1,269 @@
+{
+ "split": "dev",
+ "extraction_variant": "llm-only",
+ "models": {
+  "answer_and_router": "mlx-community/Qwen3-8B-4bit",
+  "embedding": "BAAI/bge-small-en-v1.5"
+ },
+ "settings": {
+  "k": [
+   8
+  ],
+  "k_within_contract_documents": 4,
+  "decoding": "greedy",
+  "thinking": "off"
+ },
+ "questions": 30,
+ "passages": 52,
+ "summary": {
+  "vector-k8": {
+   "lookup": {
+    "n": 5,
+    "correct": 4,
+    "accuracy": 0.8,
+    "ci95": [
+     0.3755282641185388,
+     0.9637768390302125
+    ],
+    "mean_recall": 0.8,
+    "mean_precision": 0.8
+   },
+   "list": {
+    "n": 5,
+    "correct": 0,
+    "accuracy": 0.0,
+    "ci95": [
+     -2.7755575615628914e-17,
+     0.43449149475208104
+    ],
+    "mean_recall": 0.33999999999999997,
+    "mean_precision": 0.25757575757575757
+   },
+   "count": {
+    "n": 5,
+    "correct": 4,
+    "accuracy": 0.8,
+    "ci95": [
+     0.3755282641185388,
+     0.9637768390302125
+    ]
+   },
+   "two-hop": {
+    "n": 5,
+    "correct": 0,
+    "accuracy": 0.0,
+    "ci95": [
+     -2.7755575615628914e-17,
+     0.43449149475208104
+    ],
+    "mean_recall": 0.3,
+    "mean_precision": 0.3
+   },
+   "open": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ]
+   },
+   "graph-then-text": {
+    "n": 5,
+    "correct": 0,
+    "accuracy": 0.0,
+    "ci95": [
+     -2.7755575615628914e-17,
+     0.43449149475208104
+    ]
+   },
+   "all": {
+    "n": 30,
+    "correct": 13,
+    "accuracy": 0.43333333333333335,
+    "ci95": [
+     0.2737723743061511,
+     0.6080299045459127
+    ],
+    "mean_recall": 0.48000000000000004,
+    "mean_precision": 0.45252525252525255
+   }
+  },
+  "graph-router": {
+   "lookup": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   },
+   "list": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   },
+   "count": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ]
+   },
+   "two-hop": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   },
+   "open": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ]
+   },
+   "graph-then-text": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ]
+   },
+   "all": {
+    "n": 30,
+    "correct": 30,
+    "accuracy": 1.0,
+    "ci95": [
+     0.8864829086095221,
+     1.0
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   }
+  },
+  "graph-router-gold-graph": {
+   "lookup": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   },
+   "list": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   },
+   "count": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ]
+   },
+   "two-hop": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   },
+   "open": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ]
+   },
+   "graph-then-text": {
+    "n": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "ci95": [
+     0.5655085052479191,
+     1.0000000000000002
+    ]
+   },
+   "all": {
+    "n": 30,
+    "correct": 30,
+    "accuracy": 1.0,
+    "ci95": [
+     0.8864829086095221,
+     1.0
+    ],
+    "mean_recall": 1.0,
+    "mean_precision": 1.0
+   }
+  }
+ },
+ "router": {
+  "route_ok": 30,
+  "plan_ok_graph_questions": 20,
+  "graph_questions": 20,
+  "fallbacks": 0,
+  "unparsed": 0
+ },
+ "router_vs_vector": {
+  "router_only_right": 17,
+  "vector_only_right": 0,
+  "mcnemar_p": 1.52587890625e-05
+ },
+ "seconds": {
+  "vector-k8": 176.7,
+  "router-plans": 102.1,
+  "graph-router": 20.9,
+  "graph-router-gold-graph": 16.7,
+  "embedding_index": 9.3
+ },
+ "peak_memory_gb": 6.51,
+ "versions": {
+  "python": "3.12.16",
+  "machine": "arm64",
+  "gliner": "0.2.30",
+  "mlx-lm": "0.32.2",
+  "sentence-transformers": "6.3.0",
+  "networkx": "3.7",
+  "rapidfuzz": "3.14.7",
+  "torch": "2.15.0"
+ }
+}

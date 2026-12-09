@@ -1,0 +1,440 @@
+[
+ {
+  "subject": "SA-2026-089",
+  "relation": "WITH_SUPPLIER",
+  "object": "unresolved:Northfield Pumps",
+  "passage_id": "SA-2026-089#0"
+ },
+ {
+  "subject": "SA-2026-089",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1001",
+  "passage_id": "SA-2026-089#0"
+ },
+ {
+  "subject": "SA-2026-089",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "SA-2026-089#0"
+ },
+ {
+  "subject": "SA-2026-089",
+  "relation": "COVERS_PART",
+  "object": "SH-272",
+  "passage_id": "SA-2026-089#1"
+ },
+ {
+  "subject": "SA-2026-089",
+  "relation": "COVERS_PART",
+  "object": "SH-475",
+  "passage_id": "SA-2026-089#1"
+ },
+ {
+  "subject": "SA-2026-089",
+  "relation": "COVERS_PART",
+  "object": "SH-633",
+  "passage_id": "SA-2026-089#1"
+ },
+ {
+  "subject": "SA-2026-089",
+  "relation": "COVERS_PART",
+  "object": "SP-779",
+  "passage_id": "SA-2026-089#2"
+ },
+ {
+  "subject": "SA-2026-089",
+  "relation": "COVERS_PART",
+  "object": "VH-889",
+  "passage_id": "SA-2026-089#2"
+ },
+ {
+  "subject": "FC-2026-144",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1002",
+  "passage_id": "FC-2026-144#0"
+ },
+ {
+  "subject": "FC-2026-144",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "FC-2026-144#0"
+ },
+ {
+  "subject": "FC-2026-144",
+  "relation": "COVERS_PART",
+  "object": "BU-780",
+  "passage_id": "FC-2026-144#1"
+ },
+ {
+  "subject": "FC-2026-144",
+  "relation": "COVERS_PART",
+  "object": "IM-210",
+  "passage_id": "FC-2026-144#1"
+ },
+ {
+  "subject": "FC-2026-144",
+  "relation": "COVERS_PART",
+  "object": "IM-819",
+  "passage_id": "FC-2026-144#1"
+ },
+ {
+  "subject": "FC-2026-144",
+  "relation": "COVERS_PART",
+  "object": "SH-475",
+  "passage_id": "FC-2026-144#2"
+ },
+ {
+  "subject": "FC-2026-144",
+  "relation": "COVERS_PART",
+  "object": "VH-415",
+  "passage_id": "FC-2026-144#2"
+ },
+ {
+  "subject": "SA-2025-092",
+  "relation": "WITH_SUPPLIER",
+  "object": "unresolved:Northfield Pumps",
+  "passage_id": "SA-2025-092#0"
+ },
+ {
+  "subject": "SA-2025-092",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1003",
+  "passage_id": "SA-2025-092#0"
+ },
+ {
+  "subject": "SA-2025-092",
+  "relation": "DELIVERS_TO",
+  "object": "Valladolid",
+  "passage_id": "SA-2025-092#0"
+ },
+ {
+  "subject": "SA-2025-092",
+  "relation": "COVERS_PART",
+  "object": "BU-479",
+  "passage_id": "SA-2025-092#1"
+ },
+ {
+  "subject": "SA-2025-092",
+  "relation": "COVERS_PART",
+  "object": "SH-272",
+  "passage_id": "SA-2025-092#1"
+ },
+ {
+  "subject": "SA-2025-092",
+  "relation": "COVERS_PART",
+  "object": "SH-475",
+  "passage_id": "SA-2025-092#1"
+ },
+ {
+  "subject": "SA-2025-092",
+  "relation": "COVERS_PART",
+  "object": "VH-580",
+  "passage_id": "SA-2025-092#2"
+ },
+ {
+  "subject": "SA-2026-008",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1004",
+  "passage_id": "SA-2026-008#0"
+ },
+ {
+  "subject": "SA-2026-008",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "SA-2026-008#0"
+ },
+ {
+  "subject": "SA-2026-008",
+  "relation": "COVERS_PART",
+  "object": "BU-780",
+  "passage_id": "SA-2026-008#1"
+ },
+ {
+  "subject": "SA-2026-008",
+  "relation": "COVERS_PART",
+  "object": "IM-210",
+  "passage_id": "SA-2026-008#1"
+ },
+ {
+  "subject": "SA-2026-008",
+  "relation": "COVERS_PART",
+  "object": "VH-415",
+  "passage_id": "SA-2026-008#1"
+ },
+ {
+  "subject": "FC-2026-019",
+  "relation": "WITH_SUPPLIER",
+  "object": "unresolved:Northfield Pumps",
+  "passage_id": "FC-2026-019#0"
+ },
+ {
+  "subject": "FC-2026-019",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1005",
+  "passage_id": "FC-2026-019#0"
+ },
+ {
+  "subject": "FC-2026-019",
+  "relation": "DELIVERS_TO",
+  "object": "Gyor",
+  "passage_id": "FC-2026-019#0"
+ },
+ {
+  "subject": "FC-2026-019",
+  "relation": "COVERS_PART",
+  "object": "BU-479",
+  "passage_id": "FC-2026-019#1"
+ },
+ {
+  "subject": "FC-2026-019",
+  "relation": "COVERS_PART",
+  "object": "VH-580",
+  "passage_id": "FC-2026-019#1"
+ },
+ {
+  "subject": "SA-2024-160",
+  "relation": "WITH_SUPPLIER",
+  "object": "unresolved:Northfield Pumps",
+  "passage_id": "SA-2024-160#0"
+ },
+ {
+  "subject": "SA-2024-160",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1006",
+  "passage_id": "SA-2024-160#0"
+ },
+ {
+  "subject": "SA-2024-160",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "SA-2024-160#0"
+ },
+ {
+  "subject": "SA-2024-160",
+  "relation": "COVERS_PART",
+  "object": "BU-780",
+  "passage_id": "SA-2024-160#1"
+ },
+ {
+  "subject": "SA-2024-160",
+  "relation": "COVERS_PART",
+  "object": "CV-503",
+  "passage_id": "SA-2024-160#1"
+ },
+ {
+  "subject": "SA-2024-160",
+  "relation": "COVERS_PART",
+  "object": "SH-475",
+  "passage_id": "SA-2024-160#1"
+ },
+ {
+  "subject": "SA-2024-160",
+  "relation": "COVERS_PART",
+  "object": "VH-415",
+  "passage_id": "SA-2024-160#2"
+ },
+ {
+  "subject": "SA-2026-183",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1007",
+  "passage_id": "SA-2026-183#0"
+ },
+ {
+  "subject": "SA-2026-183",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "SA-2026-183#0"
+ },
+ {
+  "subject": "SA-2026-183",
+  "relation": "COVERS_PART",
+  "object": "BU-479",
+  "passage_id": "SA-2026-183#1"
+ },
+ {
+  "subject": "SA-2026-183",
+  "relation": "COVERS_PART",
+  "object": "BU-780",
+  "passage_id": "SA-2026-183#1"
+ },
+ {
+  "subject": "SA-2026-183",
+  "relation": "COVERS_PART",
+  "object": "IM-819",
+  "passage_id": "SA-2026-183#1"
+ },
+ {
+  "subject": "SA-2026-183",
+  "relation": "COVERS_PART",
+  "object": "SH-633",
+  "passage_id": "SA-2026-183#2"
+ },
+ {
+  "subject": "SA-2026-183",
+  "relation": "COVERS_PART",
+  "object": "VH-580",
+  "passage_id": "SA-2026-183#2"
+ },
+ {
+  "subject": "SA-2025-049",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1008",
+  "passage_id": "SA-2025-049#0"
+ },
+ {
+  "subject": "SA-2025-049",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "SA-2025-049#0"
+ },
+ {
+  "subject": "SA-2025-049",
+  "relation": "COVERS_PART",
+  "object": "SH-272",
+  "passage_id": "SA-2025-049#1"
+ },
+ {
+  "subject": "SA-2025-049",
+  "relation": "COVERS_PART",
+  "object": "VH-580",
+  "passage_id": "SA-2025-049#1"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "WITH_SUPPLIER",
+  "object": "unresolved:Northfield Pumps",
+  "passage_id": "SA-2024-058#0"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1009",
+  "passage_id": "SA-2024-058#0"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "DELIVERS_TO",
+  "object": "Gyor",
+  "passage_id": "SA-2024-058#0"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "COVERS_PART",
+  "object": "BU-479",
+  "passage_id": "SA-2024-058#1"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "COVERS_PART",
+  "object": "CV-503",
+  "passage_id": "SA-2024-058#1"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "COVERS_PART",
+  "object": "FL-188",
+  "passage_id": "SA-2024-058#1"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "COVERS_PART",
+  "object": "IM-819",
+  "passage_id": "SA-2024-058#2"
+ },
+ {
+  "subject": "SA-2024-058",
+  "relation": "COVERS_PART",
+  "object": "SP-779",
+  "passage_id": "SA-2024-058#2"
+ },
+ {
+  "subject": "FC-2026-178",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1010",
+  "passage_id": "FC-2026-178#0"
+ },
+ {
+  "subject": "FC-2026-178",
+  "relation": "DELIVERS_TO",
+  "object": "Valladolid",
+  "passage_id": "FC-2026-178#0"
+ },
+ {
+  "subject": "FC-2026-178",
+  "relation": "COVERS_PART",
+  "object": "BU-479",
+  "passage_id": "FC-2026-178#1"
+ },
+ {
+  "subject": "FC-2026-178",
+  "relation": "COVERS_PART",
+  "object": "IM-332",
+  "passage_id": "FC-2026-178#1"
+ },
+ {
+  "subject": "FC-2026-178",
+  "relation": "COVERS_PART",
+  "object": "SH-633",
+  "passage_id": "FC-2026-178#1"
+ },
+ {
+  "subject": "FC-2026-077",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1007",
+  "passage_id": "FC-2026-077#0"
+ },
+ {
+  "subject": "FC-2026-077",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "FC-2026-077#0"
+ },
+ {
+  "subject": "FC-2026-077",
+  "relation": "COVERS_PART",
+  "object": "BU-780",
+  "passage_id": "FC-2026-077#1"
+ },
+ {
+  "subject": "FC-2026-077",
+  "relation": "COVERS_PART",
+  "object": "FL-188",
+  "passage_id": "FC-2026-077#1"
+ },
+ {
+  "subject": "FC-2026-077",
+  "relation": "COVERS_PART",
+  "object": "VH-889",
+  "passage_id": "FC-2026-077#1"
+ },
+ {
+  "subject": "FC-2025-145",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1005",
+  "passage_id": "FC-2025-145#0"
+ },
+ {
+  "subject": "FC-2025-145",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "FC-2025-145#0"
+ },
+ {
+  "subject": "FC-2025-145",
+  "relation": "COVERS_PART",
+  "object": "BU-479",
+  "passage_id": "FC-2025-145#1"
+ },
+ {
+  "subject": "FC-2025-145",
+  "relation": "COVERS_PART",
+  "object": "SH-272",
+  "passage_id": "FC-2025-145#1"
+ },
+ {
+  "subject": "FC-2025-145",
+  "relation": "COVERS_PART",
+  "object": "VH-415",
+  "passage_id": "FC-2025-145#1"
+ }
+]

@@ -1,0 +1,222 @@
+{
+ "master_records": 22,
+ "documents": {
+  "mentions": 64,
+  "merged correctly": 64
+ },
+ "stress": {
+  "typing error": {
+   "names": 22,
+   "merged correctly": 21,
+   "sent to review": 1
+  },
+  "shared first word": {
+   "names": 1,
+   "sent to review": 1
+  },
+  "not in master records": {
+   "names": 10,
+   "left unmatched": 10
+  }
+ },
+ "stress_examples": [
+  {
+   "kind": "typing error",
+   "text": "Marasvta Components s.r.o.",
+   "gold": "S-1001",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Vesssol Metal s.r.o.",
+   "gold": "S-1002",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Bertr Plastics GmbH",
+   "gold": "S-1003",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Beroa Metal Kft.",
+   "gold": "S-1004",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Knlin Industries Ltd",
+   "gold": "S-1005",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Knilin Precision sp. z o.o.",
+   "gold": "S-1006",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Kinln Components GmbH",
+   "gold": "S-1007",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Kinpelneel Seals B.V.",
+   "gold": "S-1008",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Deexber Components A.S.",
+   "gold": "S-1009",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Moovtre Components Kft.",
+   "gold": "S-1010",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Kilnin Castings B.V.",
+   "gold": "S-1011",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Kinra Forge sp. z o.o.",
+   "gold": "S-1012",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Oramotree Components A.S.",
+   "gold": "S-1013",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Vaov Seals A.S.",
+   "gold": "S-1014",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Kommoqu Castings s.r.o.",
+   "gold": "S-1015",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Tovmarr Precision Kft.",
+   "gold": "S-1016",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Trdexmo Plastics A.S.",
+   "gold": "S-1017",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Knranpel Forge Kft.",
+   "gold": "S-1018",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Trdex Castings S.A.",
+   "gold": "S-1019",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Drora Castings A.S.",
+   "gold": "S-1020",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "typing error",
+   "text": "Pelikn Forge sp. z o.o.",
+   "gold": "S-1021",
+   "result": "sent to review"
+  },
+  {
+   "kind": "typing error",
+   "text": "Mokkin Plastics Kft.",
+   "gold": "S-1022",
+   "result": "merged correctly"
+  },
+  {
+   "kind": "shared first word",
+   "text": "Kinlin",
+   "gold": null,
+   "result": "sent to review"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Valves 90",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Tools 33",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Valves 35",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Alloys 48",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Tools 56",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Alloys 31",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Tools 43",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Tools 52",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Alloys 87",
+   "gold": null,
+   "result": "left unmatched"
+  },
+  {
+   "kind": "not in master records",
+   "text": "Nordic Valves 10",
+   "gold": null,
+   "result": "left unmatched"
+  }
+ ]
+}

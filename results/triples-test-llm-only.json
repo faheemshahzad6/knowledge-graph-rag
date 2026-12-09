@@ -1,0 +1,1226 @@
+[
+ {
+  "subject": "SA-2026-059",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1001",
+  "passage_id": "SA-2026-059#0"
+ },
+ {
+  "subject": "SA-2026-059",
+  "relation": "DELIVERS_TO",
+  "object": "Gyor",
+  "passage_id": "SA-2026-059#0"
+ },
+ {
+  "subject": "SA-2026-059",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "SA-2026-059#1"
+ },
+ {
+  "subject": "SA-2026-059",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "SA-2026-059#1"
+ },
+ {
+  "subject": "SA-2026-059",
+  "relation": "COVERS_PART",
+  "object": "GS-551",
+  "passage_id": "SA-2026-059#1"
+ },
+ {
+  "subject": "SA-2026-059",
+  "relation": "COVERS_PART",
+  "object": "PC-455",
+  "passage_id": "SA-2026-059#2"
+ },
+ {
+  "subject": "SA-2026-059",
+  "relation": "COVERS_PART",
+  "object": "SP-419",
+  "passage_id": "SA-2026-059#2"
+ },
+ {
+  "subject": "SA-2026-059",
+  "relation": "COVERS_PART",
+  "object": "VH-204",
+  "passage_id": "SA-2026-059#2"
+ },
+ {
+  "subject": "SA-2025-186",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1002",
+  "passage_id": "SA-2025-186#0"
+ },
+ {
+  "subject": "SA-2025-186",
+  "relation": "DELIVERS_TO",
+  "object": "Kocaeli",
+  "passage_id": "SA-2025-186#0"
+ },
+ {
+  "subject": "SA-2025-186",
+  "relation": "COVERS_PART",
+  "object": "BR-812",
+  "passage_id": "SA-2025-186#1"
+ },
+ {
+  "subject": "SA-2025-186",
+  "relation": "COVERS_PART",
+  "object": "BR-867",
+  "passage_id": "SA-2025-186#1"
+ },
+ {
+  "subject": "SA-2025-186",
+  "relation": "COVERS_PART",
+  "object": "FL-858",
+  "passage_id": "SA-2025-186#1"
+ },
+ {
+  "subject": "SA-2025-186",
+  "relation": "COVERS_PART",
+  "object": "SP-225",
+  "passage_id": "SA-2025-186#2"
+ },
+ {
+  "subject": "FC-2025-160",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1003",
+  "passage_id": "FC-2025-160#0"
+ },
+ {
+  "subject": "FC-2025-160",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "FC-2025-160#0"
+ },
+ {
+  "subject": "FC-2025-160",
+  "relation": "COVERS_PART",
+  "object": "PC-455",
+  "passage_id": "FC-2025-160#1"
+ },
+ {
+  "subject": "FC-2025-160",
+  "relation": "COVERS_PART",
+  "object": "SP-225",
+  "passage_id": "FC-2025-160#1"
+ },
+ {
+  "subject": "SA-2026-193",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1004",
+  "passage_id": "SA-2026-193#0"
+ },
+ {
+  "subject": "SA-2026-193",
+  "relation": "DELIVERS_TO",
+  "object": "Gyor",
+  "passage_id": "SA-2026-193#0"
+ },
+ {
+  "subject": "SA-2026-193",
+  "relation": "COVERS_PART",
+  "object": "BR-812",
+  "passage_id": "SA-2026-193#1"
+ },
+ {
+  "subject": "SA-2026-193",
+  "relation": "COVERS_PART",
+  "object": "CV-485",
+  "passage_id": "SA-2026-193#1"
+ },
+ {
+  "subject": "SA-2026-193",
+  "relation": "COVERS_PART",
+  "object": "IM-470",
+  "passage_id": "SA-2026-193#1"
+ },
+ {
+  "subject": "SA-2026-193",
+  "relation": "COVERS_PART",
+  "object": "SH-212",
+  "passage_id": "SA-2026-193#2"
+ },
+ {
+  "subject": "SA-2026-193",
+  "relation": "COVERS_PART",
+  "object": "SH-649",
+  "passage_id": "SA-2026-193#2"
+ },
+ {
+  "subject": "FC-2026-041",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1005",
+  "passage_id": "FC-2026-041#0"
+ },
+ {
+  "subject": "FC-2026-041",
+  "relation": "DELIVERS_TO",
+  "object": "Gyor",
+  "passage_id": "FC-2026-041#0"
+ },
+ {
+  "subject": "FC-2026-041",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "FC-2026-041#1"
+ },
+ {
+  "subject": "FC-2026-041",
+  "relation": "COVERS_PART",
+  "object": "CV-126",
+  "passage_id": "FC-2026-041#1"
+ },
+ {
+  "subject": "FC-2026-041",
+  "relation": "COVERS_PART",
+  "object": "SH-806",
+  "passage_id": "FC-2026-041#1"
+ },
+ {
+  "subject": "SA-2024-141",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1006",
+  "passage_id": "SA-2024-141#0"
+ },
+ {
+  "subject": "SA-2024-141",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "SA-2024-141#0"
+ },
+ {
+  "subject": "SA-2024-141",
+  "relation": "COVERS_PART",
+  "object": "BR-247",
+  "passage_id": "SA-2024-141#1"
+ },
+ {
+  "subject": "SA-2024-141",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "SA-2024-141#1"
+ },
+ {
+  "subject": "SA-2024-141",
+  "relation": "COVERS_PART",
+  "object": "BR-867",
+  "passage_id": "SA-2024-141#1"
+ },
+ {
+  "subject": "SA-2024-055",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1007",
+  "passage_id": "SA-2024-055#0"
+ },
+ {
+  "subject": "SA-2024-055",
+  "relation": "DELIVERS_TO",
+  "object": "Brno",
+  "passage_id": "SA-2024-055#0"
+ },
+ {
+  "subject": "SA-2024-055",
+  "relation": "COVERS_PART",
+  "object": "FL-715",
+  "passage_id": "SA-2024-055#1"
+ },
+ {
+  "subject": "SA-2024-055",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "SA-2024-055#1"
+ },
+ {
+  "subject": "SA-2024-055",
+  "relation": "COVERS_PART",
+  "object": "GS-645",
+  "passage_id": "SA-2024-055#1"
+ },
+ {
+  "subject": "SA-2024-055",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "SA-2024-055#2"
+ },
+ {
+  "subject": "SA-2026-108",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1008",
+  "passage_id": "SA-2026-108#0"
+ },
+ {
+  "subject": "SA-2026-108",
+  "relation": "DELIVERS_TO",
+  "object": "Gyor",
+  "passage_id": "SA-2026-108#0"
+ },
+ {
+  "subject": "SA-2026-108",
+  "relation": "COVERS_PART",
+  "object": "PC-455",
+  "passage_id": "SA-2026-108#1"
+ },
+ {
+  "subject": "SA-2026-108",
+  "relation": "COVERS_PART",
+  "object": "SH-806",
+  "passage_id": "SA-2026-108#1"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1009",
+  "passage_id": "FC-2026-039#0"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "FC-2026-039#0"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "COVERS_PART",
+  "object": "BR-247",
+  "passage_id": "FC-2026-039#1"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "FC-2026-039#1"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "COVERS_PART",
+  "object": "BR-812",
+  "passage_id": "FC-2026-039#1"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "COVERS_PART",
+  "object": "CV-126",
+  "passage_id": "FC-2026-039#2"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "COVERS_PART",
+  "object": "CV-485",
+  "passage_id": "FC-2026-039#2"
+ },
+ {
+  "subject": "FC-2026-039",
+  "relation": "COVERS_PART",
+  "object": "SH-749",
+  "passage_id": "FC-2026-039#2"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1010",
+  "passage_id": "FC-2026-016#0"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "DELIVERS_TO",
+  "object": "Kocaeli",
+  "passage_id": "FC-2026-016#0"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "COVERS_PART",
+  "object": "BR-593",
+  "passage_id": "FC-2026-016#1"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "COVERS_PART",
+  "object": "BR-867",
+  "passage_id": "FC-2026-016#1"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "FC-2026-016#1"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "COVERS_PART",
+  "object": "SP-225",
+  "passage_id": "FC-2026-016#2"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "COVERS_PART",
+  "object": "VH-204",
+  "passage_id": "FC-2026-016#2"
+ },
+ {
+  "subject": "FC-2026-016",
+  "relation": "COVERS_PART",
+  "object": "VH-680",
+  "passage_id": "FC-2026-016#2"
+ },
+ {
+  "subject": "FC-2026-116",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1011",
+  "passage_id": "FC-2026-116#0"
+ },
+ {
+  "subject": "FC-2026-116",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "FC-2026-116#0"
+ },
+ {
+  "subject": "FC-2026-116",
+  "relation": "COVERS_PART",
+  "object": "BR-599",
+  "passage_id": "FC-2026-116#1"
+ },
+ {
+  "subject": "FC-2026-116",
+  "relation": "COVERS_PART",
+  "object": "SH-749",
+  "passage_id": "FC-2026-116#1"
+ },
+ {
+  "subject": "SA-2025-131",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1012",
+  "passage_id": "SA-2025-131#0"
+ },
+ {
+  "subject": "SA-2025-131",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "SA-2025-131#0"
+ },
+ {
+  "subject": "SA-2025-131",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "SA-2025-131#1"
+ },
+ {
+  "subject": "SA-2025-131",
+  "relation": "COVERS_PART",
+  "object": "GS-168",
+  "passage_id": "SA-2025-131#1"
+ },
+ {
+  "subject": "SA-2025-131",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "SA-2025-131#1"
+ },
+ {
+  "subject": "SA-2025-131",
+  "relation": "COVERS_PART",
+  "object": "VH-204",
+  "passage_id": "SA-2025-131#2"
+ },
+ {
+  "subject": "SA-2025-131",
+  "relation": "COVERS_PART",
+  "object": "VH-680",
+  "passage_id": "SA-2025-131#2"
+ },
+ {
+  "subject": "FC-2025-032",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1013",
+  "passage_id": "FC-2025-032#0"
+ },
+ {
+  "subject": "FC-2025-032",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "FC-2025-032#0"
+ },
+ {
+  "subject": "FC-2025-032",
+  "relation": "COVERS_PART",
+  "object": "BR-599",
+  "passage_id": "FC-2025-032#1"
+ },
+ {
+  "subject": "FC-2025-032",
+  "relation": "COVERS_PART",
+  "object": "FL-715",
+  "passage_id": "FC-2025-032#1"
+ },
+ {
+  "subject": "FC-2025-032",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "FC-2025-032#1"
+ },
+ {
+  "subject": "FC-2025-032",
+  "relation": "COVERS_PART",
+  "object": "IM-405",
+  "passage_id": "FC-2025-032#2"
+ },
+ {
+  "subject": "FC-2025-032",
+  "relation": "COVERS_PART",
+  "object": "SH-649",
+  "passage_id": "FC-2025-032#2"
+ },
+ {
+  "subject": "FC-2026-165",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1014",
+  "passage_id": "FC-2026-165#0"
+ },
+ {
+  "subject": "FC-2026-165",
+  "relation": "DELIVERS_TO",
+  "object": "Timisoara",
+  "passage_id": "FC-2026-165#0"
+ },
+ {
+  "subject": "FC-2026-165",
+  "relation": "COVERS_PART",
+  "object": "BU-503",
+  "passage_id": "FC-2026-165#1"
+ },
+ {
+  "subject": "FC-2026-165",
+  "relation": "COVERS_PART",
+  "object": "CV-126",
+  "passage_id": "FC-2026-165#1"
+ },
+ {
+  "subject": "FC-2026-165",
+  "relation": "COVERS_PART",
+  "object": "GS-168",
+  "passage_id": "FC-2026-165#1"
+ },
+ {
+  "subject": "FC-2026-165",
+  "relation": "COVERS_PART",
+  "object": "SH-806",
+  "passage_id": "FC-2026-165#2"
+ },
+ {
+  "subject": "SA-2025-042",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1015",
+  "passage_id": "SA-2025-042#0"
+ },
+ {
+  "subject": "SA-2025-042",
+  "relation": "DELIVERS_TO",
+  "object": "Timisoara",
+  "passage_id": "SA-2025-042#0"
+ },
+ {
+  "subject": "SA-2025-042",
+  "relation": "COVERS_PART",
+  "object": "CV-472",
+  "passage_id": "SA-2025-042#1"
+ },
+ {
+  "subject": "SA-2025-042",
+  "relation": "COVERS_PART",
+  "object": "SH-649",
+  "passage_id": "SA-2025-042#1"
+ },
+ {
+  "subject": "SA-2025-042",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "SA-2025-042#1"
+ },
+ {
+  "subject": "SA-2024-092",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1016",
+  "passage_id": "SA-2024-092#0"
+ },
+ {
+  "subject": "SA-2024-092",
+  "relation": "DELIVERS_TO",
+  "object": "Kocaeli",
+  "passage_id": "SA-2024-092#0"
+ },
+ {
+  "subject": "SA-2024-092",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "SA-2024-092#1"
+ },
+ {
+  "subject": "SA-2024-092",
+  "relation": "COVERS_PART",
+  "object": "PC-590",
+  "passage_id": "SA-2024-092#1"
+ },
+ {
+  "subject": "SA-2026-005",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1017",
+  "passage_id": "SA-2026-005#0"
+ },
+ {
+  "subject": "SA-2026-005",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "SA-2026-005#0"
+ },
+ {
+  "subject": "SA-2026-005",
+  "relation": "COVERS_PART",
+  "object": "BR-599",
+  "passage_id": "SA-2026-005#1"
+ },
+ {
+  "subject": "SA-2026-005",
+  "relation": "COVERS_PART",
+  "object": "GS-645",
+  "passage_id": "SA-2026-005#1"
+ },
+ {
+  "subject": "SA-2026-005",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "SA-2026-005#1"
+ },
+ {
+  "subject": "SA-2026-005",
+  "relation": "COVERS_PART",
+  "object": "VH-204",
+  "passage_id": "SA-2026-005#2"
+ },
+ {
+  "subject": "FC-2024-068",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1018",
+  "passage_id": "FC-2024-068#0"
+ },
+ {
+  "subject": "FC-2024-068",
+  "relation": "DELIVERS_TO",
+  "object": "Kocaeli",
+  "passage_id": "FC-2024-068#0"
+ },
+ {
+  "subject": "FC-2024-068",
+  "relation": "COVERS_PART",
+  "object": "CV-485",
+  "passage_id": "FC-2024-068#1"
+ },
+ {
+  "subject": "FC-2024-068",
+  "relation": "COVERS_PART",
+  "object": "GS-551",
+  "passage_id": "FC-2024-068#1"
+ },
+ {
+  "subject": "SA-2025-039",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "SA-2025-039#0"
+ },
+ {
+  "subject": "SA-2025-039",
+  "relation": "COVERS_PART",
+  "object": "BR-593",
+  "passage_id": "SA-2025-039#1"
+ },
+ {
+  "subject": "SA-2025-039",
+  "relation": "COVERS_PART",
+  "object": "BR-812",
+  "passage_id": "SA-2025-039#1"
+ },
+ {
+  "subject": "SA-2025-039",
+  "relation": "COVERS_PART",
+  "object": "GS-551",
+  "passage_id": "SA-2025-039#1"
+ },
+ {
+  "subject": "SA-2025-039",
+  "relation": "COVERS_PART",
+  "object": "IM-405",
+  "passage_id": "SA-2025-039#2"
+ },
+ {
+  "subject": "SA-2025-039",
+  "relation": "COVERS_PART",
+  "object": "SH-212",
+  "passage_id": "SA-2025-039#2"
+ },
+ {
+  "subject": "SA-2025-039",
+  "relation": "COVERS_PART",
+  "object": "SP-419",
+  "passage_id": "SA-2025-039#2"
+ },
+ {
+  "subject": "FC-2025-005",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1020",
+  "passage_id": "FC-2025-005#0"
+ },
+ {
+  "subject": "FC-2025-005",
+  "relation": "DELIVERS_TO",
+  "object": "Timisoara",
+  "passage_id": "FC-2025-005#0"
+ },
+ {
+  "subject": "FC-2025-005",
+  "relation": "COVERS_PART",
+  "object": "BR-812",
+  "passage_id": "FC-2025-005#1"
+ },
+ {
+  "subject": "FC-2025-005",
+  "relation": "COVERS_PART",
+  "object": "GS-168",
+  "passage_id": "FC-2025-005#1"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1021",
+  "passage_id": "FC-2025-003#0"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "DELIVERS_TO",
+  "object": "Kocaeli",
+  "passage_id": "FC-2025-003#0"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "COVERS_PART",
+  "object": "BR-472",
+  "passage_id": "FC-2025-003#1"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "COVERS_PART",
+  "object": "BU-503",
+  "passage_id": "FC-2025-003#1"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "FC-2025-003#1"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "COVERS_PART",
+  "object": "GS-551",
+  "passage_id": "FC-2025-003#2"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "COVERS_PART",
+  "object": "SH-628",
+  "passage_id": "FC-2025-003#2"
+ },
+ {
+  "subject": "FC-2025-003",
+  "relation": "COVERS_PART",
+  "object": "SP-225",
+  "passage_id": "FC-2025-003#2"
+ },
+ {
+  "subject": "SA-2024-047",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1022",
+  "passage_id": "SA-2024-047#0"
+ },
+ {
+  "subject": "SA-2024-047",
+  "relation": "DELIVERS_TO",
+  "object": "Gyor",
+  "passage_id": "SA-2024-047#0"
+ },
+ {
+  "subject": "SA-2024-047",
+  "relation": "COVERS_PART",
+  "object": "FL-715",
+  "passage_id": "SA-2024-047#1"
+ },
+ {
+  "subject": "SA-2024-047",
+  "relation": "COVERS_PART",
+  "object": "GS-645",
+  "passage_id": "SA-2024-047#1"
+ },
+ {
+  "subject": "SA-2024-047",
+  "relation": "COVERS_PART",
+  "object": "IM-127",
+  "passage_id": "SA-2024-047#1"
+ },
+ {
+  "subject": "SA-2024-047",
+  "relation": "COVERS_PART",
+  "object": "VH-204",
+  "passage_id": "SA-2024-047#2"
+ },
+ {
+  "subject": "SA-2024-065",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1009",
+  "passage_id": "SA-2024-065#0"
+ },
+ {
+  "subject": "SA-2024-065",
+  "relation": "DELIVERS_TO",
+  "object": "Brno",
+  "passage_id": "SA-2024-065#0"
+ },
+ {
+  "subject": "SA-2024-065",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "SA-2024-065#1"
+ },
+ {
+  "subject": "SA-2024-065",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "SA-2024-065#1"
+ },
+ {
+  "subject": "SA-2024-115",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1017",
+  "passage_id": "SA-2024-115#0"
+ },
+ {
+  "subject": "SA-2024-115",
+  "relation": "DELIVERS_TO",
+  "object": "Brno",
+  "passage_id": "SA-2024-115#0"
+ },
+ {
+  "subject": "SA-2024-115",
+  "relation": "COVERS_PART",
+  "object": "IM-127",
+  "passage_id": "SA-2024-115#1"
+ },
+ {
+  "subject": "SA-2024-115",
+  "relation": "COVERS_PART",
+  "object": "SH-212",
+  "passage_id": "SA-2024-115#1"
+ },
+ {
+  "subject": "SA-2024-115",
+  "relation": "COVERS_PART",
+  "object": "SP-419",
+  "passage_id": "SA-2024-115#1"
+ },
+ {
+  "subject": "SA-2024-115",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "SA-2024-115#2"
+ },
+ {
+  "subject": "SA-2024-115",
+  "relation": "COVERS_PART",
+  "object": "VH-310",
+  "passage_id": "SA-2024-115#2"
+ },
+ {
+  "subject": "FC-2026-187",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1011",
+  "passage_id": "FC-2026-187#0"
+ },
+ {
+  "subject": "FC-2026-187",
+  "relation": "DELIVERS_TO",
+  "object": "Timisoara",
+  "passage_id": "FC-2026-187#0"
+ },
+ {
+  "subject": "FC-2026-187",
+  "relation": "COVERS_PART",
+  "object": "BR-593",
+  "passage_id": "FC-2026-187#1"
+ },
+ {
+  "subject": "FC-2026-187",
+  "relation": "COVERS_PART",
+  "object": "PC-455",
+  "passage_id": "FC-2026-187#1"
+ },
+ {
+  "subject": "FC-2026-187",
+  "relation": "COVERS_PART",
+  "object": "SH-212",
+  "passage_id": "FC-2026-187#1"
+ },
+ {
+  "subject": "SA-2024-022",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1003",
+  "passage_id": "SA-2024-022#0"
+ },
+ {
+  "subject": "SA-2024-022",
+  "relation": "DELIVERS_TO",
+  "object": "Timisoara",
+  "passage_id": "SA-2024-022#0"
+ },
+ {
+  "subject": "SA-2024-022",
+  "relation": "COVERS_PART",
+  "object": "BR-472",
+  "passage_id": "SA-2024-022#1"
+ },
+ {
+  "subject": "SA-2024-022",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "SA-2024-022#1"
+ },
+ {
+  "subject": "SA-2024-022",
+  "relation": "COVERS_PART",
+  "object": "GS-645",
+  "passage_id": "SA-2024-022#1"
+ },
+ {
+  "subject": "SA-2024-022",
+  "relation": "COVERS_PART",
+  "object": "SH-806",
+  "passage_id": "SA-2024-022#2"
+ },
+ {
+  "subject": "SA-2024-022",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "SA-2024-022#2"
+ },
+ {
+  "subject": "SA-2024-068",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1009",
+  "passage_id": "SA-2024-068#0"
+ },
+ {
+  "subject": "SA-2024-068",
+  "relation": "DELIVERS_TO",
+  "object": "Kocaeli",
+  "passage_id": "SA-2024-068#0"
+ },
+ {
+  "subject": "SA-2024-068",
+  "relation": "COVERS_PART",
+  "object": "BR-472",
+  "passage_id": "SA-2024-068#1"
+ },
+ {
+  "subject": "SA-2024-068",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "SA-2024-068#1"
+ },
+ {
+  "subject": "SA-2024-068",
+  "relation": "COVERS_PART",
+  "object": "IM-405",
+  "passage_id": "SA-2024-068#1"
+ },
+ {
+  "subject": "SA-2024-068",
+  "relation": "COVERS_PART",
+  "object": "VH-680",
+  "passage_id": "SA-2024-068#2"
+ },
+ {
+  "subject": "FC-2024-086",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1012",
+  "passage_id": "FC-2024-086#0"
+ },
+ {
+  "subject": "FC-2024-086",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "FC-2024-086#0"
+ },
+ {
+  "subject": "FC-2024-086",
+  "relation": "COVERS_PART",
+  "object": "GS-551",
+  "passage_id": "FC-2024-086#1"
+ },
+ {
+  "subject": "FC-2024-086",
+  "relation": "COVERS_PART",
+  "object": "SP-225",
+  "passage_id": "FC-2024-086#1"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1008",
+  "passage_id": "FC-2024-037#0"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "DELIVERS_TO",
+  "object": "Linz",
+  "passage_id": "FC-2024-037#0"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "FC-2024-037#1"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "COVERS_PART",
+  "object": "BR-472",
+  "passage_id": "FC-2024-037#1"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "COVERS_PART",
+  "object": "IM-127",
+  "passage_id": "FC-2024-037#1"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "COVERS_PART",
+  "object": "IM-405",
+  "passage_id": "FC-2024-037#2"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "COVERS_PART",
+  "object": "SH-212",
+  "passage_id": "FC-2024-037#2"
+ },
+ {
+  "subject": "FC-2024-037",
+  "relation": "COVERS_PART",
+  "object": "SP-591",
+  "passage_id": "FC-2024-037#2"
+ },
+ {
+  "subject": "FC-2026-184",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1019",
+  "passage_id": "FC-2026-184#0"
+ },
+ {
+  "subject": "FC-2026-184",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "FC-2026-184#0"
+ },
+ {
+  "subject": "FC-2026-184",
+  "relation": "COVERS_PART",
+  "object": "BR-472",
+  "passage_id": "FC-2026-184#1"
+ },
+ {
+  "subject": "FC-2026-184",
+  "relation": "COVERS_PART",
+  "object": "CV-126",
+  "passage_id": "FC-2026-184#1"
+ },
+ {
+  "subject": "FC-2026-184",
+  "relation": "COVERS_PART",
+  "object": "GS-645",
+  "passage_id": "FC-2026-184#1"
+ },
+ {
+  "subject": "FC-2026-184",
+  "relation": "COVERS_PART",
+  "object": "IM-405",
+  "passage_id": "FC-2026-184#2"
+ },
+ {
+  "subject": "FC-2026-184",
+  "relation": "COVERS_PART",
+  "object": "SP-419",
+  "passage_id": "FC-2026-184#2"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1017",
+  "passage_id": "FC-2026-193#0"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "FC-2026-193#0"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "COVERS_PART",
+  "object": "BR-312",
+  "passage_id": "FC-2026-193#1"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "COVERS_PART",
+  "object": "BR-472",
+  "passage_id": "FC-2026-193#1"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "COVERS_PART",
+  "object": "BR-599",
+  "passage_id": "FC-2026-193#1"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "COVERS_PART",
+  "object": "BR-812",
+  "passage_id": "FC-2026-193#2"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "COVERS_PART",
+  "object": "FL-858",
+  "passage_id": "FC-2026-193#2"
+ },
+ {
+  "subject": "FC-2026-193",
+  "relation": "COVERS_PART",
+  "object": "VH-680",
+  "passage_id": "FC-2026-193#2"
+ },
+ {
+  "subject": "SA-2026-013",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1013",
+  "passage_id": "SA-2026-013#0"
+ },
+ {
+  "subject": "SA-2026-013",
+  "relation": "DELIVERS_TO",
+  "object": "Timisoara",
+  "passage_id": "SA-2026-013#0"
+ },
+ {
+  "subject": "SA-2026-013",
+  "relation": "COVERS_PART",
+  "object": "FL-890",
+  "passage_id": "SA-2026-013#1"
+ },
+ {
+  "subject": "SA-2026-013",
+  "relation": "COVERS_PART",
+  "object": "VH-310",
+  "passage_id": "SA-2026-013#1"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1001",
+  "passage_id": "SA-2024-192#0"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "DELIVERS_TO",
+  "object": "Porto",
+  "passage_id": "SA-2024-192#0"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "COVERS_PART",
+  "object": "BR-599",
+  "passage_id": "SA-2024-192#1"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "COVERS_PART",
+  "object": "BR-812",
+  "passage_id": "SA-2024-192#1"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "COVERS_PART",
+  "object": "GS-168",
+  "passage_id": "SA-2024-192#1"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "COVERS_PART",
+  "object": "SH-212",
+  "passage_id": "SA-2024-192#2"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "COVERS_PART",
+  "object": "SP-225",
+  "passage_id": "SA-2024-192#2"
+ },
+ {
+  "subject": "SA-2024-192",
+  "relation": "COVERS_PART",
+  "object": "VH-204",
+  "passage_id": "SA-2024-192#2"
+ },
+ {
+  "subject": "FC-2024-190",
+  "relation": "WITH_SUPPLIER",
+  "object": "S-1008",
+  "passage_id": "FC-2024-190#0"
+ },
+ {
+  "subject": "FC-2024-190",
+  "relation": "DELIVERS_TO",
+  "object": "Timisoara",
+  "passage_id": "FC-2024-190#0"
+ },
+ {
+  "subject": "FC-2024-190",
+  "relation": "COVERS_PART",
+  "object": "BR-599",
+  "passage_id": "FC-2024-190#1"
+ },
+ {
+  "subject": "FC-2024-190",
+  "relation": "COVERS_PART",
+  "object": "GS-645",
+  "passage_id": "FC-2024-190#1"
+ },
+ {
+  "subject": "FC-2024-190",
+  "relation": "COVERS_PART",
+  "object": "PC-630",
+  "passage_id": "FC-2024-190#1"
+ },
+ {
+  "subject": "FC-2024-190",
+  "relation": "COVERS_PART",
+  "object": "SP-225",
+  "passage_id": "FC-2024-190#2"
+ },
+ {
+  "subject": "FC-2024-190",
+  "relation": "COVERS_PART",
+  "object": "SP-419",
+  "passage_id": "FC-2024-190#2"
+ }
+]

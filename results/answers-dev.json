@@ -1,0 +1,3290 @@
+[
+ {
+  "id": "q001",
+  "type": "lookup",
+  "question": "Who is the supplier under contract SA-2026-089?",
+  "gold": [
+   "S-1001"
+  ],
+  "vector-k8": {
+   "answer": "The supplier under contract SA-2026-089 is ORATRE INDUSTRIES S.R.O.\n\nANSWER: ORATRE INDUSTRIES S.R.O.",
+   "passages": [
+    "SA-2024-058#2",
+    "SA-2025-092#2",
+    "SA-2026-008#1",
+    "SA-2025-049#0",
+    "SA-2024-160#2",
+    "SA-2026-089#0",
+    "SA-2026-183#0",
+    "SA-2025-092#1"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2026-089"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Oratre Industries s.r.o.",
+   "path": {
+    "S-1001": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2026-089"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Oratre Industries s.r.o.",
+   "path": {
+    "S-1001": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q002",
+  "type": "lookup",
+  "question": "Who is the supplier under contract FC-2026-144?",
+  "gold": [
+   "S-1002"
+  ],
+  "vector-k8": {
+   "answer": "The supplier under contract FC-2026-144 is Draastsol Components.\n\nANSWER: Draastsol Components",
+   "passages": [
+    "FC-2026-144#0",
+    "FC-2026-178#0",
+    "SA-2025-049#0",
+    "FC-2026-077#0",
+    "SA-2026-183#0",
+    "FC-2026-019#0",
+    "SA-2026-089#0",
+    "FC-2025-145#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "FC-2026-144"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Components B.V.",
+   "path": {
+    "S-1002": [
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1002",
+      "passage_id": "FC-2026-144#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "FC-2026-144"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Components B.V.",
+   "path": {
+    "S-1002": [
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1002",
+      "passage_id": "FC-2026-144#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q003",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to FC-2026-077?",
+  "gold": [
+   "S-1007"
+  ],
+  "vector-k8": {
+   "answer": "The counterparty to FC-2026-077 is Berzelmo Industries.  \nANSWER: Berzelmo Industries",
+   "passages": [
+    "SA-2025-049#0",
+    "FC-2026-019#0",
+    "FC-2026-077#1",
+    "FC-2026-178#0",
+    "FC-2026-144#0",
+    "FC-2026-077#0",
+    "FC-2026-077#2",
+    "SA-2026-183#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "FC-2026-077"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Berzelmo Industries GmbH",
+   "path": {
+    "S-1007": [
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "FC-2026-077"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Berzelmo Industries GmbH",
+   "path": {
+    "S-1007": [
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q004",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2024-160?",
+  "gold": [
+   "S-1006"
+  ],
+  "vector-k8": {
+   "answer": "The counterparty to SA-2024-160 is VESBER SEALS B.V.\n\nANSWER: VESBER SEALS B.V.",
+   "passages": [
+    "SA-2024-160#2",
+    "SA-2025-092#2",
+    "SA-2025-049#0",
+    "SA-2026-008#1",
+    "SA-2026-183#0",
+    "SA-2024-058#2",
+    "SA-2024-160#3",
+    "SA-2024-160#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2024-160"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Vesber Seals B.V.",
+   "path": {
+    "S-1006": [
+     {
+      "from": "contract:SA-2024-160",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1006",
+      "passage_id": "SA-2024-160#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2024-160"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Vesber Seals B.V.",
+   "path": {
+    "S-1006": [
+     {
+      "from": "contract:SA-2024-160",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1006",
+      "passage_id": "SA-2024-160#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q005",
+  "type": "lookup",
+  "question": "Which supplier is the counterparty to SA-2025-092?",
+  "gold": [
+   "S-1003"
+  ],
+  "vector-k8": {
+   "answer": "The supplier for SA-2025-092 is not explicitly named in the provided passages. However, the supplier for SA-2025-049 and SA-2026-183 is identified as Dextov Components sp. z o.o. and Berzelmo, respectively. Since SA-2025-092 is not directly linked to a supplier in the given passages, the counterparty cannot be determined from the information provided.\n\nANSWER: Not specified in the provided passages.",
+   "passages": [
+    "SA-2025-092#2",
+    "SA-2025-049#0",
+    "SA-2025-092#3",
+    "SA-2026-183#0",
+    "SA-2025-092#1",
+    "SA-2026-008#1",
+    "SA-2026-089#0",
+    "SA-2024-160#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2025-092"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Plastics GmbH",
+   "path": {
+    "S-1003": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2025-092"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Plastics GmbH",
+   "path": {
+    "S-1003": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q006",
+  "type": "list",
+  "question": "List every part covered by our contracts with Oratre Industries.",
+  "gold": [
+   "SH-272",
+   "SH-475",
+   "SH-633",
+   "SP-779",
+   "VH-889"
+  ],
+  "vector-k8": {
+   "answer": "The parts covered by contracts with Oratre Industries are: bushing BU-479; valve housing VH-415; compression spring SP-779; valve housing VH-889; bushing BU-479; valve housing VH-580; bushing BU-479; bushing BU-780; impeller IM-819; bushing BU-780; check valve CV-503; drive shaft SH-475; drive shaft SH-272; drive shaft SH-633; drive shaft SH-272; drive shaft SH-475.\n\nANSWER: bushing BU-479; valve housing VH-415; compression spring SP-779; valve housing VH-889; valve housing VH-580; bushing BU-780; impeller IM-819; check valve CV-503; drive shaft SH-272; drive shaft SH-475; drive shaft SH-633",
+   "passages": [
+    "FC-2025-145#1",
+    "SA-2026-089#2",
+    "FC-2026-019#1",
+    "FC-2025-145#0",
+    "SA-2026-183#1",
+    "NOTE-003#0",
+    "SA-2024-160#1",
+    "SA-2026-089#1"
+   ],
+   "correct": false,
+   "precision": 0.45454545454545453,
+   "recall": 1.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "part",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Oratre Industries"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: SH-272; SH-475; SH-633; SP-779; VH-889",
+   "path": {
+    "SH-272": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "SH-475": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-475",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "SH-633": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-633",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "SP-779": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SP-779",
+      "passage_id": "SA-2026-089#2"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "VH-889": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:VH-889",
+      "passage_id": "SA-2026-089#2"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "part",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Oratre Industries"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: SH-272; SH-475; SH-633; SP-779; VH-889",
+   "path": {
+    "SH-272": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "SH-475": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-475",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "SH-633": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-633",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "SP-779": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SP-779",
+      "passage_id": "SA-2026-089#2"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "VH-889": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:VH-889",
+      "passage_id": "SA-2026-089#2"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q007",
+  "type": "list",
+  "question": "List every part covered by our contracts with Vessoltov Industries.",
+  "gold": [
+   "BU-479",
+   "CV-503",
+   "FL-188",
+   "IM-819",
+   "SP-779"
+  ],
+  "vector-k8": {
+   "answer": "VH-889; VH-580; VH-415; SH-272; SH-475; SP-779\n\nANSWER: VH-889; VH-580; VH-415; SH-272; SH-475; SP-779",
+   "passages": [
+    "NOTE-007#0",
+    "FC-2026-019#1",
+    "FC-2025-145#1",
+    "FC-2026-144#2",
+    "SA-2025-092#2",
+    "SA-2026-089#2",
+    "SA-2025-049#1",
+    "SA-2024-160#2"
+   ],
+   "correct": false,
+   "precision": 0.16666666666666666,
+   "recall": 0.2
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "part",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Vessoltov Industries"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: BU-479; CV-503; FL-188; IM-819; SP-779",
+   "path": {
+    "BU-479": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:BU-479",
+      "passage_id": "SA-2024-058#1"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "CV-503": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:CV-503",
+      "passage_id": "SA-2024-058#1"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "FL-188": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:FL-188",
+      "passage_id": "SA-2024-058#1"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "IM-819": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "SA-2024-058#2"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "SP-779": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:SP-779",
+      "passage_id": "SA-2024-058#2"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "part",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Vessoltov Industries"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: BU-479; CV-503; FL-188; IM-819; SP-779",
+   "path": {
+    "BU-479": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:BU-479",
+      "passage_id": "SA-2024-058#1"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "CV-503": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:CV-503",
+      "passage_id": "SA-2024-058#1"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "FL-188": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:FL-188",
+      "passage_id": "SA-2024-058#1"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "IM-819": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "SA-2024-058#2"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ],
+    "SP-779": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:SP-779",
+      "passage_id": "SA-2024-058#2"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q008",
+  "type": "list",
+  "question": "List every supplier that supplies the valve housing VH-889.",
+  "gold": [
+   "S-1001",
+   "S-1007"
+  ],
+  "vector-k8": {
+   "answer": "Draastsol Plastics GmbH;Vessoltov Industries\n\nANSWER: Draastsol Plastics GmbH;Vessoltov Industries",
+   "passages": [
+    "NOTE-007#0",
+    "SA-2025-092#2",
+    "SA-2024-160#2",
+    "NOTE-005#0",
+    "SA-2026-008#1",
+    "SA-2024-058#1",
+    "FC-2026-077#1",
+    "SA-2026-089#2"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "VH-889"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Oratre Industries s.r.o.; Berzelmo Industries GmbH",
+   "path": {
+    "S-1001": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:VH-889",
+      "passage_id": "SA-2026-089#2"
+     }
+    ],
+    "S-1007": [
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "COVERS_PART",
+      "to": "part:VH-889",
+      "passage_id": "FC-2026-077#1"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "VH-889"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Oratre Industries s.r.o.; Berzelmo Industries GmbH",
+   "path": {
+    "S-1001": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:VH-889",
+      "passage_id": "SA-2026-089#2"
+     }
+    ],
+    "S-1007": [
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "COVERS_PART",
+      "to": "part:VH-889",
+      "passage_id": "FC-2026-077#1"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q009",
+  "type": "list",
+  "question": "Which parts does Beroralin Forge supply to us? List all of them.",
+  "gold": [
+   "BU-780",
+   "IM-210",
+   "VH-415"
+  ],
+  "vector-k8": {
+   "answer": "The parts supplied by Beroralin Forge GmbH are listed in the passage [SA-2026-008#0], which mentions the supply to Northfield Pumps. However, the specific parts are not explicitly listed in that passage. The other passages mention parts like valve housing VH-889, VH-580, CV-707, SH-475, VH-415, BU-479, SH-272, SH-633, and FL-188, but none are directly linked to Beroralin Forge GmbH as a supplier.\n\nANSWER: None of the parts listed are directly associated with Beroralin Forge GmbH as a supplier.",
+   "passages": [
+    "SA-2026-008#0",
+    "NOTE-007#0",
+    "NOTE-005#0",
+    "NOTE-002#0",
+    "FC-2026-144#2",
+    "FC-2025-145#1",
+    "NOTE-010#0",
+    "SA-2024-058#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "part",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Beroralin Forge"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: BU-780; IM-210; VH-415",
+   "path": {
+    "BU-780": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:BU-780",
+      "passage_id": "SA-2026-008#1"
+     },
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1004",
+      "passage_id": "SA-2026-008#0"
+     }
+    ],
+    "IM-210": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:IM-210",
+      "passage_id": "SA-2026-008#1"
+     },
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1004",
+      "passage_id": "SA-2026-008#0"
+     }
+    ],
+    "VH-415": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:VH-415",
+      "passage_id": "SA-2026-008#1"
+     },
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1004",
+      "passage_id": "SA-2026-008#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "part",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Beroralin Forge"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: BU-780; IM-210; VH-415",
+   "path": {
+    "BU-780": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:BU-780",
+      "passage_id": "SA-2026-008#1"
+     },
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1004",
+      "passage_id": "SA-2026-008#0"
+     }
+    ],
+    "IM-210": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:IM-210",
+      "passage_id": "SA-2026-008#1"
+     },
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1004",
+      "passage_id": "SA-2026-008#0"
+     }
+    ],
+    "VH-415": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:VH-415",
+      "passage_id": "SA-2026-008#1"
+     },
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1004",
+      "passage_id": "SA-2026-008#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q010",
+  "type": "list",
+  "question": "Which suppliers do we buy part VH-580 from? Give all of them.",
+  "gold": [
+   "S-1003",
+   "S-1005",
+   "S-1007",
+   "S-1008"
+  ],
+  "vector-k8": {
+   "answer": "Draastsol Plastics GmbH; Vessoltov Industries; Dextov Components sp. z o.o.\n\nANSWER: Draastsol Plastics GmbH; Vessoltov Industries; Dextov Components sp. z o.o.",
+   "passages": [
+    "NOTE-005#0",
+    "NOTE-007#0",
+    "SA-2025-092#2",
+    "NOTE-002#0",
+    "SA-2025-049#1",
+    "SA-2026-183#2",
+    "SA-2024-058#0",
+    "SA-2025-049#0"
+   ],
+   "correct": false,
+   "precision": 0.6666666666666666,
+   "recall": 0.5
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "VH-580"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Plastics GmbH; Oratre Plastics S.A.; Berzelmo Industries GmbH; Dextov Components sp. z o.o.",
+   "path": {
+    "S-1003": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "SA-2025-092#2"
+     }
+    ],
+    "S-1005": [
+     {
+      "from": "contract:FC-2026-019",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1005",
+      "passage_id": "FC-2026-019#0"
+     },
+     {
+      "from": "contract:FC-2026-019",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "FC-2026-019#1"
+     }
+    ],
+    "S-1007": [
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "SA-2026-183#0"
+     },
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "SA-2026-183#2"
+     }
+    ],
+    "S-1008": [
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1008",
+      "passage_id": "SA-2025-049#0"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "SA-2025-049#1"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "VH-580"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Plastics GmbH; Oratre Plastics S.A.; Berzelmo Industries GmbH; Dextov Components sp. z o.o.",
+   "path": {
+    "S-1003": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "SA-2025-092#2"
+     }
+    ],
+    "S-1005": [
+     {
+      "from": "contract:FC-2026-019",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1005",
+      "passage_id": "FC-2026-019#0"
+     },
+     {
+      "from": "contract:FC-2026-019",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "FC-2026-019#1"
+     }
+    ],
+    "S-1007": [
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "SA-2026-183#0"
+     },
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "SA-2026-183#2"
+     }
+    ],
+    "S-1008": [
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1008",
+      "passage_id": "SA-2025-049#0"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "COVERS_PART",
+      "to": "part:VH-580",
+      "passage_id": "SA-2025-049#1"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q011",
+  "type": "count",
+  "question": "How many contracts cover part IM-332?",
+  "gold": 1,
+  "vector-k8": {
+   "answer": "Looking at the passages, IM-332 is mentioned in [FC-2026-178#1] as one of the items covered. No other passage references IM-332.\n\nANSWER: 1",
+   "passages": [
+    "FC-2026-019#1",
+    "SA-2024-160#2",
+    "FC-2025-145#1",
+    "SA-2025-092#2",
+    "SA-2026-008#1",
+    "FC-2026-178#1",
+    "FC-2026-144#0",
+    "SA-2026-183#1"
+   ],
+   "correct": true,
+   "predicted": 1
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-332"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 1",
+   "path": {
+    "FC-2026-178": [
+     {
+      "from": "contract:FC-2026-178",
+      "relation": "COVERS_PART",
+      "to": "part:IM-332",
+      "passage_id": "FC-2026-178#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 1
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-332"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 1",
+   "path": {
+    "FC-2026-178": [
+     {
+      "from": "contract:FC-2026-178",
+      "relation": "COVERS_PART",
+      "to": "part:IM-332",
+      "passage_id": "FC-2026-178#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 1
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q012",
+  "type": "count",
+  "question": "How many contracts cover part CV-503?",
+  "gold": 2,
+  "vector-k8": {
+   "answer": "Let's analyze the passages to determine how many contracts cover part CV-503.\n\n1. **SA-2024-160#2**: This contract mentions \"check valve CV-503\" in clause 3.1.\n2. **SA-2024-058#1**: This contract also mentions \"check valve CV-503\" in clause 2.1.\n3. **FC-2025-145#1**: This contract includes \"check valve CV-503\" in Annex B.\n\nNo other contracts mention CV-503. Therefore, there are 3 contracts that cover part CV-503.\n\nANSWER: 3",
+   "passages": [
+    "SA-2025-092#2",
+    "SA-2024-160#2",
+    "SA-2024-160#1",
+    "SA-2024-058#1",
+    "FC-2026-019#1",
+    "SA-2026-183#2",
+    "FC-2025-145#1",
+    "FC-2026-077#1"
+   ],
+   "correct": false,
+   "predicted": 3
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "CV-503"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 2",
+   "path": {
+    "SA-2024-058": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:CV-503",
+      "passage_id": "SA-2024-058#1"
+     }
+    ],
+    "SA-2024-160": [
+     {
+      "from": "contract:SA-2024-160",
+      "relation": "COVERS_PART",
+      "to": "part:CV-503",
+      "passage_id": "SA-2024-160#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "CV-503"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 2",
+   "path": {
+    "SA-2024-058": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:CV-503",
+      "passage_id": "SA-2024-058#1"
+     }
+    ],
+    "SA-2024-160": [
+     {
+      "from": "contract:SA-2024-160",
+      "relation": "COVERS_PART",
+      "to": "part:CV-503",
+      "passage_id": "SA-2024-160#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 2
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q013",
+  "type": "count",
+  "question": "How many contracts cover part FL-188?",
+  "gold": 2,
+  "vector-k8": {
+   "answer": "The part FL-188 is mentioned in FC-2026-077#1 and SA-2024-058#1.\n\nANSWER: 2",
+   "passages": [
+    "FC-2026-077#1",
+    "FC-2025-145#1",
+    "FC-2026-077#0",
+    "FC-2026-019#1",
+    "FC-2026-144#0",
+    "FC-2026-144#3",
+    "SA-2024-058#1",
+    "FC-2026-077#2"
+   ],
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "FL-188"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 2",
+   "path": {
+    "FC-2026-077": [
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "COVERS_PART",
+      "to": "part:FL-188",
+      "passage_id": "FC-2026-077#1"
+     }
+    ],
+    "SA-2024-058": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:FL-188",
+      "passage_id": "SA-2024-058#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "FL-188"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 2",
+   "path": {
+    "FC-2026-077": [
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "COVERS_PART",
+      "to": "part:FL-188",
+      "passage_id": "FC-2026-077#1"
+     }
+    ],
+    "SA-2024-058": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:FL-188",
+      "passage_id": "SA-2024-058#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 2
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q014",
+  "type": "count",
+  "question": "How many contracts cover part IM-210?",
+  "gold": 2,
+  "vector-k8": {
+   "answer": "Looking at the passages, the impeller IM-210 is mentioned in [FC-2026-144#1] and [SA-2026-008#1]. \n\nANSWER: 2",
+   "passages": [
+    "FC-2026-144#1",
+    "FC-2026-144#2",
+    "SA-2026-008#1",
+    "FC-2026-019#1",
+    "FC-2026-077#1",
+    "SA-2025-092#2",
+    "SA-2024-160#2",
+    "FC-2025-145#1"
+   ],
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-210"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 2",
+   "path": {
+    "FC-2026-144": [
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "COVERS_PART",
+      "to": "part:IM-210",
+      "passage_id": "FC-2026-144#1"
+     }
+    ],
+    "SA-2026-008": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:IM-210",
+      "passage_id": "SA-2026-008#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-210"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 2",
+   "path": {
+    "FC-2026-144": [
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "COVERS_PART",
+      "to": "part:IM-210",
+      "passage_id": "FC-2026-144#1"
+     }
+    ],
+    "SA-2026-008": [
+     {
+      "from": "contract:SA-2026-008",
+      "relation": "COVERS_PART",
+      "to": "part:IM-210",
+      "passage_id": "SA-2026-008#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 2
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q015",
+  "type": "count",
+  "question": "How many contracts cover part SH-272?",
+  "gold": 4,
+  "vector-k8": {
+   "answer": "To determine how many contracts cover part SH-272, we examine the passages:\n\n- [SA-2026-089#1] covers drive shaft SH-272.\n- [SA-2025-049#1] covers drive shaft SH-272.\n- [SA-2025-092#1] covers drive shaft SH-272.\n- [FC-2025-145#1] covers drive shaft SH-272.\n- [SA-2026-183#2] does not cover SH-272.\n- [SA-2024-058#2] does not cover SH-272.\n- [SA-2026-008#1] does not cover SH-272.\n- [FC-2026-144#0] does not cover SH-272.\n\nThus, there are 4 contracts that cover part SH-272.\n\nANSWER: 4",
+   "passages": [
+    "SA-2026-089#1",
+    "SA-2025-049#1",
+    "SA-2025-092#1",
+    "FC-2025-145#1",
+    "SA-2026-183#2",
+    "SA-2024-058#2",
+    "SA-2026-008#1",
+    "FC-2026-144#0"
+   ],
+   "correct": true,
+   "predicted": 4
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "SH-272"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 4",
+   "path": {
+    "FC-2025-145": [
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "FC-2025-145#1"
+     }
+    ],
+    "SA-2025-049": [
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-049#1"
+     }
+    ],
+    "SA-2025-092": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-092#1"
+     }
+    ],
+    "SA-2026-089": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2026-089#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 4
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "SH-272"
+     }
+    ],
+    "aggregate": "count"
+   },
+   "route": "graph",
+   "answer": "ANSWER: 4",
+   "path": {
+    "FC-2025-145": [
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "FC-2025-145#1"
+     }
+    ],
+    "SA-2025-049": [
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-049#1"
+     }
+    ],
+    "SA-2025-092": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-092#1"
+     }
+    ],
+    "SA-2026-089": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2026-089#1"
+     }
+    ]
+   },
+   "correct": true,
+   "predicted": 4
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q016",
+  "type": "two-hop",
+  "question": "Which of our suppliers of IM-819 also deliver to the Gyor plant?",
+  "gold": [
+   "S-1009"
+  ],
+  "vector-k8": {
+   "answer": "The supplier of IM-819 is Vessoltov Industries, and they deliver to the Gyor plant as per SA-2024-058. \n\nANSWER: Vessoltov Industries; Oratre Plastics",
+   "passages": [
+    "SA-2024-058#0",
+    "FC-2026-019#0",
+    "NOTE-003#0",
+    "NOTE-008#0",
+    "NOTE-007#0",
+    "SA-2024-058#2",
+    "SA-2025-049#0",
+    "NOTE-005#0"
+   ],
+   "correct": false,
+   "precision": 0.5,
+   "recall": 1.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-819"
+     },
+     {
+      "type": "plant",
+      "name": "Gyor"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Vessoltov Industries B.V.",
+   "path": {
+    "S-1009": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "SA-2024-058#2"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Gyor",
+      "passage_id": "SA-2024-058#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-819"
+     },
+     {
+      "type": "plant",
+      "name": "Gyor"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Vessoltov Industries B.V.",
+   "path": {
+    "S-1009": [
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "SA-2024-058#2"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1009",
+      "passage_id": "SA-2024-058#0"
+     },
+     {
+      "from": "contract:SA-2024-058",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Gyor",
+      "passage_id": "SA-2024-058#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q017",
+  "type": "two-hop",
+  "question": "Of the suppliers of the impeller IM-819, which ones supply the Linz plant?",
+  "gold": [
+   "S-1002",
+   "S-1007"
+  ],
+  "vector-k8": {
+   "answer": "The suppliers of the impeller IM-819 are Berzelmo Industries and Vessoltov Industries. Among these, Berzelmo Industries supplies to the Linz plant.\n\nANSWER: Berzelmo Industries",
+   "passages": [
+    "SA-2026-008#0",
+    "NOTE-004#0",
+    "FC-2026-077#0",
+    "SA-2024-160#0",
+    "SA-2024-058#2",
+    "FC-2026-144#0",
+    "SA-2025-049#0",
+    "SA-2024-058#0"
+   ],
+   "correct": false,
+   "precision": 1.0,
+   "recall": 0.5
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-819"
+     },
+     {
+      "type": "plant",
+      "name": "Linz"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Components B.V.; Berzelmo Industries GmbH",
+   "path": {
+    "S-1002": [
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1002",
+      "passage_id": "FC-2026-144#0"
+     },
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "FC-2026-144#1"
+     },
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1002",
+      "passage_id": "FC-2026-144#0"
+     },
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Linz",
+      "passage_id": "FC-2026-144#0"
+     }
+    ],
+    "S-1007": [
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "SA-2026-183#0"
+     },
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "SA-2026-183#1"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Linz",
+      "passage_id": "FC-2026-077#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "IM-819"
+     },
+     {
+      "type": "plant",
+      "name": "Linz"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Components B.V.; Berzelmo Industries GmbH",
+   "path": {
+    "S-1002": [
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1002",
+      "passage_id": "FC-2026-144#0"
+     },
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "FC-2026-144#1"
+     },
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1002",
+      "passage_id": "FC-2026-144#0"
+     },
+     {
+      "from": "contract:FC-2026-144",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Linz",
+      "passage_id": "FC-2026-144#0"
+     }
+    ],
+    "S-1007": [
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "SA-2026-183#0"
+     },
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "COVERS_PART",
+      "to": "part:IM-819",
+      "passage_id": "SA-2026-183#1"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Linz",
+      "passage_id": "FC-2026-077#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q018",
+  "type": "two-hop",
+  "question": "Which of our suppliers of SH-272 also deliver to the Valladolid plant?",
+  "gold": [
+   "S-1003"
+  ],
+  "vector-k8": {
+   "answer": "The question refers to suppliers of SH-272, but none of the provided passages mention SH-272. However, the audit notes reference SH-633, not SH-272.\n\nANSWER: None",
+   "passages": [
+    "SA-2025-092#0",
+    "FC-2026-178#0",
+    "SA-2026-183#0",
+    "NOTE-010#0",
+    "SA-2025-049#0",
+    "SA-2026-008#0",
+    "NOTE-006#0",
+    "NOTE-009#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "SH-272"
+     },
+     {
+      "type": "plant",
+      "name": "Valladolid"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Plastics GmbH",
+   "path": {
+    "S-1003": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-092#1"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Valladolid",
+      "passage_id": "SA-2025-092#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "SH-272"
+     },
+     {
+      "type": "plant",
+      "name": "Valladolid"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Draastsol Plastics GmbH",
+   "path": {
+    "S-1003": [
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-092#1"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1003",
+      "passage_id": "SA-2025-092#0"
+     },
+     {
+      "from": "contract:SA-2025-092",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Valladolid",
+      "passage_id": "SA-2025-092#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q019",
+  "type": "two-hop",
+  "question": "Which of our suppliers of SH-272 also deliver to the Porto plant?",
+  "gold": [
+   "S-1001",
+   "S-1005",
+   "S-1008"
+  ],
+  "vector-k8": {
+   "answer": "The question refers to suppliers of SH-272, but no passage mentions SH-272 or its suppliers. Therefore, it is not possible to determine which suppliers of SH-272 also deliver to the Porto plant.\n\nANSWER: None",
+   "passages": [
+    "SA-2026-089#0",
+    "SA-2026-183#0",
+    "FC-2025-145#0",
+    "SA-2025-049#0",
+    "FC-2026-178#0",
+    "SA-2025-092#0",
+    "SA-2026-008#0",
+    "FC-2026-019#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "SH-272"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Oratre Industries s.r.o.; Oratre Plastics S.A.; Dextov Components sp. z o.o.",
+   "path": {
+    "S-1001": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Porto",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "S-1005": [
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1005",
+      "passage_id": "FC-2025-145#0"
+     },
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "FC-2025-145#1"
+     },
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1005",
+      "passage_id": "FC-2025-145#0"
+     },
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Porto",
+      "passage_id": "FC-2025-145#0"
+     }
+    ],
+    "S-1008": [
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1008",
+      "passage_id": "SA-2025-049#0"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-049#1"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1008",
+      "passage_id": "SA-2025-049#0"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Porto",
+      "passage_id": "SA-2025-049#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "SH-272"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Oratre Industries s.r.o.; Oratre Plastics S.A.; Dextov Components sp. z o.o.",
+   "path": {
+    "S-1001": [
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2026-089#1"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1001",
+      "passage_id": "SA-2026-089#0"
+     },
+     {
+      "from": "contract:SA-2026-089",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Porto",
+      "passage_id": "SA-2026-089#0"
+     }
+    ],
+    "S-1005": [
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1005",
+      "passage_id": "FC-2025-145#0"
+     },
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "FC-2025-145#1"
+     },
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1005",
+      "passage_id": "FC-2025-145#0"
+     },
+     {
+      "from": "contract:FC-2025-145",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Porto",
+      "passage_id": "FC-2025-145#0"
+     }
+    ],
+    "S-1008": [
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1008",
+      "passage_id": "SA-2025-049#0"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "COVERS_PART",
+      "to": "part:SH-272",
+      "passage_id": "SA-2025-049#1"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1008",
+      "passage_id": "SA-2025-049#0"
+     },
+     {
+      "from": "contract:SA-2025-049",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Porto",
+      "passage_id": "SA-2025-049#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q020",
+  "type": "two-hop",
+  "question": "Of the suppliers of the bushing BU-479, which ones supply the Linz plant?",
+  "gold": [
+   "S-1007"
+  ],
+  "vector-k8": {
+   "answer": "VESBER SEALS B.V.; Beroralin Forge GmbH\nANSWER: VESBER SEALS B.V.; Beroralin Forge GmbH",
+   "passages": [
+    "SA-2026-008#0",
+    "SA-2024-160#0",
+    "FC-2026-077#0",
+    "SA-2024-058#1",
+    "NOTE-008#0",
+    "FC-2026-077#1",
+    "NOTE-004#0",
+    "SA-2026-008#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "BU-479"
+     },
+     {
+      "type": "plant",
+      "name": "Linz"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Berzelmo Industries GmbH",
+   "path": {
+    "S-1007": [
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "SA-2026-183#0"
+     },
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "COVERS_PART",
+      "to": "part:BU-479",
+      "passage_id": "SA-2026-183#1"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Linz",
+      "passage_id": "FC-2026-077#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph",
+    "find": "supplier",
+    "anchors": [
+     {
+      "type": "part",
+      "name": "BU-479"
+     },
+     {
+      "type": "plant",
+      "name": "Linz"
+     }
+    ],
+    "aggregate": "list"
+   },
+   "route": "graph",
+   "answer": "ANSWER: Berzelmo Industries GmbH",
+   "path": {
+    "S-1007": [
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "SA-2026-183#0"
+     },
+     {
+      "from": "contract:SA-2026-183",
+      "relation": "COVERS_PART",
+      "to": "part:BU-479",
+      "passage_id": "SA-2026-183#1"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "WITH_SUPPLIER",
+      "to": "supplier:S-1007",
+      "passage_id": "FC-2026-077#0"
+     },
+     {
+      "from": "contract:FC-2026-077",
+      "relation": "DELIVERS_TO",
+      "to": "plant:Linz",
+      "passage_id": "FC-2026-077#0"
+     }
+    ]
+   },
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "route_ok": true,
+  "plan_ok": true
+ },
+ {
+  "id": "q021",
+  "type": "open",
+  "question": "What notice period applies to SA-2024-058?",
+  "gold": 12,
+  "vector-k8": {
+   "answer": "The notice period for termination under SA-2024-058 is 12 months.\n\nANSWER: 12 months",
+   "passages": [
+    "SA-2024-058#3",
+    "SA-2024-160#3",
+    "SA-2026-089#3",
+    "SA-2025-092#3",
+    "SA-2026-008#2",
+    "SA-2026-183#3",
+    "SA-2025-049#2",
+    "FC-2026-144#3"
+   ],
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "graph-router": {
+   "plan": {
+    "route": "text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2024-058"
+     }
+    ]
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for termination under SA-2024-058 is 12 months.\n\nANSWER: 12 months",
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "contract",
+      "name": "SA-2024-058"
+     }
+    ]
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for termination under SA-2024-058 is 12 months.\n\nANSWER: 12 months",
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q022",
+  "type": "open",
+  "question": "What notice period applies to FC-2026-077?",
+  "gold": 9,
+  "vector-k8": {
+   "answer": "The notice period for FC-2026-077 is nine months' written notice.\n\nANSWER: nine months' written notice",
+   "passages": [
+    "FC-2026-144#3",
+    "FC-2026-019#2",
+    "FC-2025-145#2",
+    "FC-2026-077#2",
+    "FC-2026-178#2",
+    "SA-2024-160#3",
+    "SA-2026-089#3",
+    "SA-2024-058#3"
+   ],
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "graph-router": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for FC-2026-077 is nine months' written notice.\n\nANSWER: nine months' written notice",
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for FC-2026-077 is nine months' written notice.\n\nANSWER: nine months' written notice",
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q023",
+  "type": "open",
+  "question": "What notice period applies to FC-2025-145?",
+  "gold": 6,
+  "vector-k8": {
+   "answer": "The notice period for FC-2025-145 is 6 months.\n\nANSWER: 6 months",
+   "passages": [
+    "FC-2025-145#2",
+    "FC-2026-144#3",
+    "FC-2026-019#2",
+    "FC-2026-178#2",
+    "FC-2026-077#2",
+    "SA-2024-160#3",
+    "SA-2026-089#3",
+    "SA-2025-092#3"
+   ],
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "graph-router": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for FC-2025-145 is 6 months.\n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for FC-2025-145 is 6 months.\n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q024",
+  "type": "open",
+  "question": "What notice period applies to SA-2025-092?",
+  "gold": 9,
+  "vector-k8": {
+   "answer": "The notice period for SA-2025-092 is 9 months.\n\nANSWER: 9 months",
+   "passages": [
+    "SA-2025-092#3",
+    "SA-2026-089#3",
+    "SA-2024-058#3",
+    "SA-2024-160#3",
+    "SA-2025-049#2",
+    "SA-2026-008#2",
+    "SA-2026-183#3",
+    "FC-2026-178#2"
+   ],
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "graph-router": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for SA-2025-092 is 9 months.\n\nANSWER: 9 months",
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for SA-2025-092 is 9 months.\n\nANSWER: 9 months",
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q025",
+  "type": "open",
+  "question": "What notice period applies to SA-2025-049?",
+  "gold": 6,
+  "vector-k8": {
+   "answer": "The notice period for SA-2025-049 is six months.\n\nANSWER: 6 months",
+   "passages": [
+    "SA-2026-089#3",
+    "SA-2025-092#3",
+    "SA-2024-058#3",
+    "SA-2024-160#3",
+    "SA-2025-049#2",
+    "SA-2026-008#2",
+    "SA-2026-183#3",
+    "FC-2026-019#2"
+   ],
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "graph-router": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for SA-2025-049 is six months.\n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "text"
+   },
+   "route": "text",
+   "fallback": false,
+   "answer": "The notice period for SA-2025-049 is six months.\n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q026",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Vesber Seals for VH-415 delivered to Linz?",
+  "gold": 6,
+  "vector-k8": {
+   "answer": "The notice period for the contract with Vesber Seals B.V. for VH-415 delivered to Linz is not explicitly mentioned in the provided passages. \n\nANSWER: Not specified",
+   "passages": [
+    "SA-2024-160#0",
+    "FC-2026-144#0",
+    "FC-2026-077#0",
+    "NOTE-008#0",
+    "SA-2024-160#2",
+    "SA-2025-092#2",
+    "FC-2026-077#1",
+    "SA-2024-058#1"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Vesber Seals"
+     },
+     {
+      "type": "part",
+      "name": "VH-415"
+     },
+     {
+      "type": "plant",
+      "name": "Linz"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What is the notice period?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2024-160"
+   ],
+   "passages": [
+    "SA-2024-160#3",
+    "SA-2024-160#1",
+    "SA-2024-160#2",
+    "SA-2024-160#0"
+   ],
+   "answer": "The notice period for termination is 6 months.\n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Vesber Seals"
+     },
+     {
+      "type": "part",
+      "name": "VH-415"
+     },
+     {
+      "type": "plant",
+      "name": "Linz"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What is the notice period?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2024-160"
+   ],
+   "passages": [
+    "SA-2024-160#3",
+    "SA-2024-160#1",
+    "SA-2024-160#2",
+    "SA-2024-160#0"
+   ],
+   "answer": "The notice period for termination is 6 months.\n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q027",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Berzelmo Industries supplies BU-479 to the Porto plant?",
+  "gold": 60,
+  "vector-k8": {
+   "answer": "None of the provided passages mention payment terms for the supply of BU-479 or specify Berzelmo Industries supplying BU-479. Therefore, the payment terms cannot be determined from the given information.\n\nANSWER: Payment terms are not specified in the provided passages.",
+   "passages": [
+    "SA-2026-183#0",
+    "FC-2026-077#0",
+    "SA-2026-089#0",
+    "FC-2025-145#0",
+    "SA-2025-049#0",
+    "FC-2026-144#0",
+    "FC-2026-178#0",
+    "FC-2026-077#1"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Berzelmo Industries"
+     },
+     {
+      "type": "part",
+      "name": "BU-479"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What payment terms apply?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2026-183"
+   ],
+   "passages": [
+    "SA-2026-183#3",
+    "SA-2026-183#1",
+    "SA-2026-183#2",
+    "SA-2026-183#0"
+   ],
+   "answer": "The payment terms for the contract are net 60 days from receipt of invoices.\n\nANSWER: net 60 days from receipt of invoices",
+   "correct": true,
+   "predicted": [
+    60
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Berzelmo Industries"
+     },
+     {
+      "type": "part",
+      "name": "BU-479"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What payment terms apply?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2026-183"
+   ],
+   "passages": [
+    "SA-2026-183#3",
+    "SA-2026-183#1",
+    "SA-2026-183#2",
+    "SA-2026-183#0"
+   ],
+   "answer": "The payment terms for the contract are net 60 days from receipt of invoices.\n\nANSWER: net 60 days from receipt of invoices",
+   "correct": true,
+   "predicted": [
+    60
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q028",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Dextov Components for SH-272 delivered to Porto?",
+  "gold": 6,
+  "vector-k8": {
+   "answer": "The notice period for the contract with Dextov Components is not explicitly mentioned in the provided passages. However, the contract with Dextov Components is SA-2025-049, which is a supply agreement, and there is no mention of a notice period for termination in the passage for SA-2025-049.\n\nANSWER: 0",
+   "passages": [
+    "SA-2025-049#0",
+    "SA-2026-183#0",
+    "FC-2026-178#0",
+    "FC-2026-144#0",
+    "FC-2026-077#0",
+    "SA-2026-089#0",
+    "FC-2026-019#2",
+    "FC-2026-178#2"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Dextov Components"
+     },
+     {
+      "type": "part",
+      "name": "SH-272"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What is the notice period?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2025-049"
+   ],
+   "passages": [
+    "SA-2025-049#2",
+    "SA-2025-049#0",
+    "SA-2025-049#1"
+   ],
+   "answer": "The notice period for the contract with Dextov Components is six months. \n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Dextov Components"
+     },
+     {
+      "type": "part",
+      "name": "SH-272"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What is the notice period?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2025-049"
+   ],
+   "passages": [
+    "SA-2025-049#2",
+    "SA-2025-049#0",
+    "SA-2025-049#1"
+   ],
+   "answer": "The notice period for the contract with Dextov Components is six months. \n\nANSWER: 6 months",
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q029",
+  "type": "graph-then-text",
+  "question": "What payment terms apply to the contract under which Draastsol Plastics supplies BU-479 to the Valladolid plant?",
+  "gold": 90,
+  "vector-k8": {
+   "answer": "The passages provided do not mention any payment terms for the contract under which Draastsol Plastics supplies BU-479 to the Valladolid plant.\n\nANSWER: No information provided.",
+   "passages": [
+    "SA-2025-092#0",
+    "NOTE-006#0",
+    "FC-2026-144#0",
+    "NOTE-005#0",
+    "FC-2026-178#0",
+    "NOTE-010#0",
+    "FC-2025-145#0",
+    "SA-2026-183#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Draastsol Plastics"
+     },
+     {
+      "type": "part",
+      "name": "BU-479"
+     },
+     {
+      "type": "plant",
+      "name": "Valladolid"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What payment terms apply?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2025-092"
+   ],
+   "passages": [
+    "SA-2025-092#2",
+    "SA-2025-092#3",
+    "SA-2025-092#1",
+    "SA-2025-092#0"
+   ],
+   "answer": "The payment terms for the contract under which Draastsol Plastics supplies BU-479 to the Valladolid plant are that invoices are due 90 days after receipt.\n\nANSWER: 90 days after receipt",
+   "correct": true,
+   "predicted": [
+    90
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Draastsol Plastics"
+     },
+     {
+      "type": "part",
+      "name": "BU-479"
+     },
+     {
+      "type": "plant",
+      "name": "Valladolid"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What payment terms apply?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2025-092"
+   ],
+   "passages": [
+    "SA-2025-092#2",
+    "SA-2025-092#3",
+    "SA-2025-092#1",
+    "SA-2025-092#0"
+   ],
+   "answer": "The payment terms for the contract under which Draastsol Plastics supplies BU-479 to the Valladolid plant are that invoices are due 90 days after receipt.\n\nANSWER: 90 days after receipt",
+   "correct": true,
+   "predicted": [
+    90
+   ]
+  },
+  "route_ok": true
+ },
+ {
+  "id": "q030",
+  "type": "graph-then-text",
+  "question": "What is the notice period of our contract with Berzelmo Industries for IM-819 delivered to Porto?",
+  "gold": 12,
+  "vector-k8": {
+   "answer": "The notice period for the contract with Berzelmo Industries (FC-2026-077) is not explicitly mentioned in the provided passages. However, the contract with Berzelmo Industries (FC-2026-077) delivers goods to the buyer's plant in Linz, not Porto. The contract with Berzelmo (SA-2026-183) delivers goods to Porto, but the notice period for that contract is not specified in the provided passages.\n\nANSWER: Not specified",
+   "passages": [
+    "SA-2026-183#0",
+    "FC-2026-077#0",
+    "SA-2025-049#0",
+    "FC-2026-144#0",
+    "SA-2026-089#0",
+    "FC-2026-178#0",
+    "FC-2026-178#2",
+    "FC-2026-019#2"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Berzelmo Industries"
+     },
+     {
+      "type": "part",
+      "name": "IM-819"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What is the notice period?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2026-183"
+   ],
+   "passages": [
+    "SA-2026-183#3",
+    "SA-2026-183#1",
+    "SA-2026-183#0",
+    "SA-2026-183#2"
+   ],
+   "answer": "The notice period for the contract with Berzelmo Industries is twelve months. \n\nANSWER: twelve months",
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "graph-router-gold-graph": {
+   "plan": {
+    "route": "graph-then-text",
+    "find": "contract",
+    "anchors": [
+     {
+      "type": "supplier",
+      "name": "Berzelmo Industries"
+     },
+     {
+      "type": "part",
+      "name": "IM-819"
+     },
+     {
+      "type": "plant",
+      "name": "Porto"
+     }
+    ],
+    "aggregate": "list",
+    "ask": "What is the notice period?"
+   },
+   "route": "graph-then-text",
+   "contracts": [
+    "SA-2026-183"
+   ],
+   "passages": [
+    "SA-2026-183#3",
+    "SA-2026-183#1",
+    "SA-2026-183#0",
+    "SA-2026-183#2"
+   ],
+   "answer": "The notice period for the contract with Berzelmo Industries is twelve months. \n\nANSWER: twelve months",
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "route_ok": true
+ }
+]

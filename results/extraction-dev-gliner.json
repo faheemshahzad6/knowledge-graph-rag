@@ -1,0 +1,53 @@
+{
+ "split": "dev",
+ "variant": "gliner",
+ "models": {
+  "extraction": "mlx-community/Qwen3-8B-4bit",
+  "entities": "urchade/gliner_medium-v2.1"
+ },
+ "passages": 52,
+ "scores": {
+  "predicted": 73,
+  "gold": 68,
+  "correct": 68,
+  "precision": 0.9315068493150684,
+  "recall": 1.0,
+  "f1": 0.9645390070921985,
+  "by_relation": {
+   "WITH_SUPPLIER": {
+    "predicted": 17,
+    "gold": 12,
+    "correct": 12
+   },
+   "COVERS_PART": {
+    "predicted": 44,
+    "gold": 44,
+    "correct": 44
+   },
+   "DELIVERS_TO": {
+    "predicted": 12,
+    "gold": 12,
+    "correct": 12
+   }
+  }
+ },
+ "rejected": {
+  "supplier none": 5
+ },
+ "sent_to_review": 5,
+ "seconds": {
+  "gliner": 19.0,
+  "llm": 191.4
+ },
+ "peak_memory_gb": 5.92,
+ "versions": {
+  "python": "3.12.16",
+  "machine": "arm64",
+  "gliner": "0.2.30",
+  "mlx-lm": "0.32.2",
+  "sentence-transformers": "6.3.0",
+  "networkx": "3.7",
+  "rapidfuzz": "3.14.7",
+  "torch": "2.15.0"
+ }
+}

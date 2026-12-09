@@ -1,0 +1,3421 @@
+[
+ {
+  "id": "q001",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a contract with the identifier FC-2024-037.\n\nANSWER: None of the provided passages mention a contract with the identifier FC-2024-037.",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "SA-2025-131#0",
+    "SA-2024-141#0",
+    "SA-2024-192#0",
+    "SA-2024-047#0",
+    "SA-2024-115#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q002",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a contract with the number FC-2026-184.\n\nANSWER: None of the provided passages mention a contract with the number FC-2026-184.",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "SA-2024-092#0",
+    "SA-2025-131#0",
+    "SA-2024-068#0",
+    "SA-2024-115#0",
+    "SA-2024-141#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q003",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to FC-2024-190 is Tredexmo; Kinora Forge; DEXBER COMPONENTS A.S. \n\nANSWER: Tredexmo; Kinora Forge; DEXBER COMPONENTS A.S.",
+   "passages": [
+    "SA-2025-131#0",
+    "FC-2026-193#0",
+    "FC-2024-190#2",
+    "SA-2024-092#0",
+    "FC-2026-039#0",
+    "SA-2024-141#0",
+    "FC-2024-190#3",
+    "SA-2026-005#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q004",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to SA-2026-005 is Tredexmo.\n\nANSWER: Tredexmo",
+   "passages": [
+    "SA-2026-005#0",
+    "SA-2024-092#0",
+    "SA-2024-115#0",
+    "SA-2025-131#0",
+    "SA-2026-005#3",
+    "SA-2026-005#2",
+    "SA-2024-068#0",
+    "SA-2024-047#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q005",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to FC-2024-086 is Kinora Forge.\n\nANSWER: Kinora Forge",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-165#0",
+    "SA-2025-131#0",
+    "SA-2024-092#0",
+    "FC-2026-039#0",
+    "FC-2024-086#0",
+    "SA-2026-005#0",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q006",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a supplier for SA-2025-039. The information about SA-2025-039 only relates to invoice terms and termination notice period.\n\nANSWER: Not specified in the provided passages.",
+   "passages": [
+    "SA-2026-005#0",
+    "SA-2024-092#0",
+    "SA-2024-115#0",
+    "SA-2025-131#0",
+    "SA-2024-068#0",
+    "SA-2024-047#0",
+    "SA-2024-141#0",
+    "SA-2025-039#3"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q007",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to SA-2024-055 is Kinlin Components GmbH.\n\nANSWER: Kinlin Components GmbH",
+   "passages": [
+    "SA-2026-005#0",
+    "SA-2024-055#0",
+    "SA-2024-092#0",
+    "SA-2024-115#0",
+    "SA-2024-055#2",
+    "SA-2025-131#0",
+    "SA-2024-068#0",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q008",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to SA-2024-141 is KINLIN PRECISION SP. Z O.O.\n\nANSWER: KINLIN PRECISION SP. Z O.O.",
+   "passages": [
+    "SA-2024-141#0",
+    "SA-2024-092#0",
+    "SA-2026-005#0",
+    "SA-2024-115#0",
+    "SA-2024-141#2",
+    "SA-2025-131#0",
+    "SA-2024-192#0",
+    "SA-2026-193#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q009",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to SA-2024-022 is Bertre Plastics GmbH.\n\nANSWER: Bertre Plastics GmbH",
+   "passages": [
+    "SA-2026-005#0",
+    "SA-2024-092#0",
+    "SA-2024-115#0",
+    "SA-2024-022#0",
+    "SA-2025-131#0",
+    "SA-2024-022#2",
+    "SA-2024-068#0",
+    "SA-2024-047#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q010",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to FC-2026-193 is Tredexmo.  \nANSWER: Tredexmo",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-165#0",
+    "SA-2024-092#0",
+    "FC-2026-039#0",
+    "SA-2025-131#0",
+    "SA-2026-005#0",
+    "FC-2026-193#3",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q011",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract SA-2024-092 is Tovmar Precision.\n\nANSWER: Tovmar Precision",
+   "passages": [
+    "SA-2024-092#0",
+    "SA-2024-115#0",
+    "SA-2026-005#0",
+    "SA-2024-068#0",
+    "SA-2026-193#0",
+    "SA-2024-047#0",
+    "SA-2025-131#0",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q012",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract FC-2025-003 is PELKIN FORGE SP. Z O.O.\n\nANSWER: PELKIN FORGE SP. Z O.O.",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "FC-2025-003#0",
+    "SA-2025-131#0",
+    "SA-2024-141#0",
+    "SA-2026-005#0",
+    "SA-2024-092#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q013",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract FC-2025-005 is Draora Castings.\n\nANSWER: Draora Castings",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "FC-2025-005#0",
+    "SA-2025-131#0",
+    "SA-2026-005#0",
+    "SA-2024-141#0",
+    "SA-2024-115#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q014",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to SA-2024-068 is DEXBER COMPONENTS A.S.\n\nANSWER: DEXBER COMPONENTS A.S.",
+   "passages": [
+    "SA-2024-068#0",
+    "SA-2024-092#0",
+    "SA-2026-005#0",
+    "SA-2024-068#2",
+    "SA-2024-115#0",
+    "SA-2025-131#0",
+    "SA-2024-068#3",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q015",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to SA-2026-193 is BERORA METAL KFT.\n\nANSWER: BERORA METAL KFT",
+   "passages": [
+    "SA-2026-005#0",
+    "SA-2024-092#0",
+    "SA-2026-193#0",
+    "SA-2024-115#0",
+    "SA-2025-131#0",
+    "SA-2024-068#0",
+    "SA-2024-047#0",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q016",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a contract with the number SA-2025-042.\n\nANSWER: None of the provided passages mention a contract with the number SA-2025-042.",
+   "passages": [
+    "SA-2024-092#0",
+    "SA-2026-005#0",
+    "SA-2024-115#0",
+    "SA-2024-068#0",
+    "SA-2026-193#0",
+    "SA-2025-131#0",
+    "SA-2024-047#0",
+    "SA-2024-141#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q017",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract FC-2026-016 is MOTOVTRE COMPONENTS KFT.\n\nANSWER: MOTOVTRE COMPONENTS KFT.",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "FC-2026-016#0",
+    "SA-2024-092#0",
+    "SA-2026-005#0",
+    "SA-2024-068#0",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q018",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The question refers to FC-2026-041, but none of the provided passages mention the counterparty for this specific contract. However, the passage [FC-2026-041#2] only discusses payment terms and notice periods, not the supplier.\n\nANSWER: Not specified in the provided passages.",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-165#0",
+    "SA-2026-005#0",
+    "FC-2026-039#0",
+    "SA-2025-131#0",
+    "SA-2024-092#0",
+    "FC-2026-041#2",
+    "SA-2024-068#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q019",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to FC-2025-160 is Bertre Plastics GmbH.\n\nANSWER: Bertre Plastics GmbH",
+   "passages": [
+    "FC-2025-160#0",
+    "FC-2026-193#0",
+    "FC-2025-160#2",
+    "SA-2024-092#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "SA-2026-005#0",
+    "SA-2025-131#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q020",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract FC-2026-039 is DEXBER COMPONENTS A.S.\n\nANSWER: DEXBER COMPONENTS A.S.",
+   "passages": [
+    "FC-2026-039#0",
+    "FC-2026-193#0",
+    "FC-2026-165#0",
+    "SA-2024-092#0",
+    "SA-2024-068#0",
+    "SA-2025-131#0",
+    "SA-2024-192#0",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q021",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract FC-2025-032 is Oramotre Components.\n\nANSWER: Oramotre Components",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "FC-2025-032#0",
+    "SA-2024-092#0",
+    "SA-2024-141#0",
+    "SA-2025-131#0",
+    "SA-2024-068#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q022",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract SA-2025-131 is Kinora Forge.\n\nANSWER: Kinora Forge",
+   "passages": [
+    "SA-2025-131#0",
+    "SA-2024-092#0",
+    "SA-2024-115#0",
+    "SA-2026-005#0",
+    "SA-2024-141#0",
+    "FC-2026-193#0",
+    "SA-2024-068#0",
+    "SA-2026-193#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q023",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The counterparty to FC-2026-116 is KINLIN CASTINGS B.V.\n\nANSWER: KINLIN CASTINGS B.V.",
+   "passages": [
+    "FC-2026-193#0",
+    "SA-2025-131#0",
+    "FC-2026-116#0",
+    "FC-2026-039#0",
+    "SA-2026-005#0",
+    "FC-2026-165#0",
+    "SA-2024-092#0",
+    "SA-2024-141#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q024",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The contract SA-2026-059 does not mention a supplier in the provided passages.\n\nANSWER: None",
+   "passages": [
+    "SA-2024-092#0",
+    "SA-2026-005#0",
+    "SA-2024-115#0",
+    "SA-2024-068#0",
+    "SA-2026-193#0",
+    "SA-2026-059#3",
+    "SA-2024-047#0",
+    "FC-2026-039#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q025",
+  "type": "lookup",
+  "hybrid-k8": {
+   "answer": "The supplier under contract SA-2024-068 is DEXBER COMPONENTS A.S.\n\nANSWER: DEXBER COMPONENTS A.S.",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "SA-2025-131#0",
+    "SA-2024-092#0",
+    "SA-2024-141#0",
+    "SA-2024-068#0",
+    "SA-2024-115#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q026",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The suppliers of the gasket GS-551 are identified across multiple passages. The gasket GS-551 is mentioned in the following contracts:\n- FC-2024-068#1\n- FC-2025-003#2\n- FC-2024-086#1\n- SA-2026-059#1\n- SA-2025-039#1\n\nHowever, the specific supplier names are not provided in the given passages. Therefore, the exact suppliers cannot be determined from the information provided.\n\nANSWER: <not enough information>",
+   "passages": [
+    "FC-2024-068#1",
+    "FC-2025-003#2",
+    "FC-2024-086#1",
+    "SA-2026-059#1",
+    "SA-2025-039#1",
+    "FC-2025-005#1",
+    "SA-2025-131#1",
+    "FC-2024-190#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q027",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "flange FL-890; gasket GS-168; compression spring SP-225; compression spring SP-591; compression spring SP-225; gasket GS-551; drive shaft SH-628; mounting bracket BR-812; valve housing VH-204; valve housing VH-310; flange FL-890; valve housing VH-310; mounting bracket BR-599; gasket GS-168; compression spring SP-225; compression spring SP-419; compression spring SP-225; gasket GS-551; drive shaft SH-628; mounting bracket BR-812; gasket GS-168; compression spring SP-591; compression spring SP-225; gasket GS-551; drive shaft SH-628; mounting bracket BR-812; gasket GS-168; compression spring SP-225; compression spring SP-419; compression spring SP-225; gasket GS-551; drive shaft SH-628;",
+   "passages": [
+    "SA-2026-013#1",
+    "SA-2026-005#2",
+    "SA-2026-193#0",
+    "FC-2024-190#2",
+    "NOTE-001#0",
+    "FC-2025-005#1",
+    "SA-2025-131#1",
+    "FC-2025-003#2"
+   ],
+   "correct": false,
+   "precision": 0.09090909090909091,
+   "recall": 0.2
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q028",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "From the passages, the part PC-455 is mentioned in the following contracts:\n- SA-2026-108#1\n- SA-2026-059#2\n- FC-2025-160#1\n- FC-2026-187#1\n\nHowever, the specific suppliers for PC-455 are not directly named in the provided passages. The passages only mention the part numbers and do not specify the suppliers for PC-455.\n\nANSWER: Suppliers for PC-455 are not specified in the provided passages.",
+   "passages": [
+    "SA-2026-108#1",
+    "SA-2026-059#2",
+    "FC-2025-160#1",
+    "NOTE-018#0",
+    "FC-2026-187#1",
+    "NOTE-015#0",
+    "NOTE-029#0",
+    "NOTE-002#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q029",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The suppliers of mounting bracket BR-312 are identified across multiple contracts, but the specific supplier names are not provided in the given passages. Therefore, it is not possible to list the suppliers based on the information provided.\n\nANSWER: Supplier information not provided in the given passages.",
+   "passages": [
+    "FC-2024-037#1",
+    "FC-2026-039#1",
+    "FC-2026-193#1",
+    "SA-2024-092#1",
+    "SA-2024-141#1",
+    "SA-2026-059#1",
+    "FC-2026-041#1",
+    "SA-2024-065#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q030",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "From the passages, the part BR-599 is mentioned in the following contexts:\n\n- In FC-2025-032, the seller is required to deliver BR-599, but the supplier is not named.\n- In FC-2024-190, BR-599 is listed, but again, the supplier is not named.\n- In NOTE-001#0, Berora Metal Kft. is mentioned in relation to BR-599 at Kocaeli.\n- In NOTE-030#0, Tovmar Precision is mentioned for BR-247, not BR-599.\n- In NOTE-021#0, Vatov Seals A.S. is mentioned for BR-593, not BR-599.\n- In NOTE-024#0, VESSOL METAL S.R.O. is mentioned for BR-472, not BR-599.\n- In NOTE-016#0, Kinlin Castings B.V. is mentioned for BR-812, not BR-599.\n- In SA-2024-092",
+   "passages": [
+    "NOTE-001#0",
+    "FC-2025-032#1",
+    "FC-2024-190#1",
+    "NOTE-030#0",
+    "NOTE-021#0",
+    "NOTE-024#0",
+    "NOTE-016#0",
+    "SA-2024-092#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q031",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "compression spring SP-225; compression spring SP-419; flange FL-890; gasket GS-168; compression spring SP-591; drive shaft SH-628; gasket GS-551; mounting bracket BR-812; compression spring SP-225; gasket GS-168; drive shaft SH-628; compression spring SP-225; gasket GS-168; mounting bracket BR-812; gasket GS-168; drive shaft SH-628; compression spring SP-225; gasket GS-168; drive shaft SH-628; compression spring SP-225; gasket GS-168; drive shaft SH-628; compression spring SP-225; gasket GS-168; drive shaft SH-628; compression spring SP-225; gasket GS-168; drive shaft SH-628; compression spring SP-225; gasket GS-168; drive shaft SH-628; compression spring SP-225;",
+   "passages": [
+    "FC-2024-190#2",
+    "SA-2025-131#1",
+    "FC-2024-190#0",
+    "FC-2024-037#0",
+    "NOTE-005#0",
+    "FC-2025-003#2",
+    "FC-2025-005#1",
+    "FC-2026-165#0"
+   ],
+   "correct": false,
+   "precision": 0.375,
+   "recall": 0.23076923076923078
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q032",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The suppliers of the mounting bracket BR-867 are identified in the following passages:\n- [SA-2025-186#1] \n- [FC-2026-016#1] \n- [SA-2024-141#1] \n\nHowever, the specific supplier names are not mentioned in the provided passages. \n\nANSWER: <not specified>",
+   "passages": [
+    "SA-2025-186#1",
+    "FC-2026-016#1",
+    "SA-2024-141#1",
+    "FC-2025-005#1",
+    "FC-2025-032#1",
+    "NOTE-026#0",
+    "NOTE-030#0",
+    "SA-2026-059#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q033",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "KINLIN PRECISION SP. Z O.O.; Berora Metal Kft. \n\nANSWER: KINLIN PRECISION SP. Z O.O.; Berora Metal Kft.",
+   "passages": [
+    "SA-2024-055#2",
+    "SA-2024-115#2",
+    "SA-2024-065#1",
+    "SA-2025-042#1",
+    "SA-2025-131#1",
+    "NOTE-017#0",
+    "SA-2024-022#2",
+    "NOTE-001#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q034",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The parts supplied by Oramotre Components are: impeller IM-470; valve housing VH-204; flange FL-890; valve housing VH-310; mounting bracket BR-812; gasket GS-168; check valve CV-485.\n\nANSWER: impeller IM-470; valve housing VH-204; flange FL-890; valve housing VH-310; mounting bracket BR-812; gasket GS-168; check valve CV-485",
+   "passages": [
+    "NOTE-018#0",
+    "SA-2026-013#0",
+    "FC-2025-032#0",
+    "SA-2026-005#2",
+    "SA-2026-013#1",
+    "FC-2025-005#1",
+    "SA-2026-193#1",
+    "NOTE-002#0"
+   ],
+   "correct": false,
+   "precision": 0.2857142857142857,
+   "recall": 0.3333333333333333
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q035",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The parts supplied by Tredex Castings are not explicitly listed in the provided passages. However, based on the information given, Tredex Castings is mentioned as a supplier to Northfield Pumps, but no specific parts are detailed.\n\nANSWER: <no specific parts listed>",
+   "passages": [
+    "FC-2026-184#0",
+    "SA-2025-039#0",
+    "NOTE-027#0",
+    "FC-2026-187#0",
+    "NOTE-016#0",
+    "FC-2025-005#0",
+    "NOTE-029#0",
+    "SA-2024-092#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q036",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "Berora; Porto; Pelkin Forge\n\nANSWER: Berora; Porto; Pelkin Forge",
+   "passages": [
+    "FC-2024-190#2",
+    "NOTE-004#0",
+    "NOTE-012#0",
+    "SA-2026-059#2",
+    "SA-2025-039#2",
+    "FC-2026-184#2",
+    "SA-2024-022#2",
+    "SA-2024-055#2"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q037",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The parts supplied by Komoqu Castings are: gasket GS-168; flange FL-890; mounting bracket BR-812.\n\nANSWER: gasket GS-168; flange FL-890; mounting bracket BR-812",
+   "passages": [
+    "NOTE-029#0",
+    "SA-2025-042#0",
+    "SA-2026-059#1",
+    "FC-2025-005#1",
+    "FC-2025-005#0",
+    "FC-2025-003#1",
+    "NOTE-016#0",
+    "SA-2024-022#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q038",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The parts supplied by Tredexmo Plastics include: compression spring SP-225; compression spring SP-419; drive shaft SH-806; compression spring SP-591; flange FL-890; gasket GS-168; flange FL-715.\n\nANSWER: compression spring SP-225; compression spring SP-419; drive shaft SH-806; compression spring SP-591; flange FL-890; gasket GS-168; flange FL-715",
+   "passages": [
+    "SA-2024-115#0",
+    "NOTE-010#0",
+    "SA-2026-005#0",
+    "SA-2025-039#0",
+    "FC-2026-193#0",
+    "FC-2024-190#2",
+    "SA-2024-022#2",
+    "SA-2025-131#1"
+   ],
+   "correct": false,
+   "precision": 0.2857142857142857,
+   "recall": 0.15384615384615385
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q039",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The suppliers of the mounting bracket BR-247 are Tovmar Precision; the supplier for BR-247 in FC-2026-039 and SA-2024-141 is Tovmar Precision.\n\nANSWER: Tovmar Precision",
+   "passages": [
+    "NOTE-030#0",
+    "FC-2026-039#1",
+    "SA-2024-141#1",
+    "FC-2026-016#1",
+    "FC-2025-005#1",
+    "FC-2025-032#1",
+    "FC-2026-193#1",
+    "FC-2024-037#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q040",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "KINLIN COMPONENTS GMBH; KOMOQU CASTINGS S.R.O.; Vatov Seals A.S.\n\nANSWER: KINLIN COMPONENTS GMBH; KOMOQU CASTINGS S.R.O.; Vatov Seals A.S.",
+   "passages": [
+    "NOTE-002#0",
+    "NOTE-029#0",
+    "FC-2025-005#1",
+    "FC-2026-165#1",
+    "SA-2025-131#1",
+    "NOTE-007#0",
+    "SA-2024-192#1",
+    "FC-2025-003#2"
+   ],
+   "correct": false,
+   "precision": 0.3333333333333333,
+   "recall": 0.25
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q041",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The parts covered by contracts with Kinlin Industries Ltd are: gasket GS-168; compression spring SP-225; compression spring SP-419; gasket GS-551; drive shaft SH-628; compression spring SP-225. \n\nANSWER: gasket GS-168; compression spring SP-225; compression spring SP-419; gasket GS-551; drive shaft SH-628; compression spring SP-225",
+   "passages": [
+    "SA-2026-013#1",
+    "NOTE-002#0",
+    "SA-2026-005#2",
+    "FC-2026-041#0",
+    "SA-2025-131#1",
+    "FC-2024-190#2",
+    "FC-2025-003#2",
+    "FC-2026-187#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q042",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "Vatov Seals A.S.; Berora Metal Kft.; Tovmar Precision",
+   "passages": [
+    "FC-2026-016#1",
+    "FC-2025-003#1",
+    "SA-2025-039#1",
+    "NOTE-021#0",
+    "FC-2026-187#1",
+    "NOTE-001#0",
+    "NOTE-026#0",
+    "NOTE-030#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q043",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The suppliers of the gasket GS-645 are identified across multiple passages. The gasket GS-645 is mentioned in the following contracts:\n- SA-2024-055#1\n- SA-2024-047#1\n- SA-2024-022#1\n- SA-2026-005#1\n- FC-2026-184#1\n- FC-2024-190#1\n\nHowever, the specific supplier names are not provided in the given passages. Therefore, the supplier names cannot be determined from the information provided.\n\nANSWER: Supplier names are not specified in the provided passages.",
+   "passages": [
+    "SA-2024-055#1",
+    "SA-2024-047#1",
+    "FC-2025-005#1",
+    "SA-2024-022#1",
+    "SA-2026-005#1",
+    "FC-2026-184#1",
+    "FC-2024-190#1",
+    "FC-2025-003#2"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q044",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The part FL-890 is mentioned in multiple passages, but no specific supplier is named for FL-890 in the provided passages.\n\nANSWER: <no information provided>",
+   "passages": [
+    "SA-2026-013#1",
+    "SA-2026-059#1",
+    "FC-2025-003#1",
+    "SA-2024-022#1",
+    "SA-2025-131#1",
+    "SA-2024-055#1",
+    "FC-2025-032#1",
+    "SA-2024-068#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q045",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The suppliers of drive shaft SH-806 are mentioned in the following passages: SA-2024-022#2, FC-2026-165#2, SA-2026-108#1, FC-2026-041#1, and NOTE-011#0. However, the specific supplier names are not directly provided in the passages. The mention of \"Gyor plant\" in NOTE-011#0 suggests it might be involved, but it is not explicitly stated as the supplier. \n\nANSWER: Gyor plant; Kinlin Components",
+   "passages": [
+    "SA-2024-022#2",
+    "FC-2026-165#2",
+    "SA-2026-108#1",
+    "FC-2026-041#1",
+    "FC-2025-032#2",
+    "NOTE-011#0",
+    "SA-2025-039#2",
+    "FC-2025-003#2"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q046",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The parts supplied by Marastva Components s.r.o. include gasket GS-551; impeller IM-127. \n\nANSWER: gasket GS-551; impeller IM-127",
+   "passages": [
+    "SA-2024-192#0",
+    "SA-2026-059#0",
+    "NOTE-019#0",
+    "NOTE-003#0",
+    "SA-2024-068#0",
+    "SA-2026-013#1",
+    "SA-2026-005#2",
+    "NOTE-002#0"
+   ],
+   "correct": false,
+   "precision": 0.5,
+   "recall": 0.09090909090909091
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q047",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "compression spring SP-225; gasket GS-168; mounting bracket BR-812; drive shaft SH-628; compression spring SP-591; gasket GS-551; flange FL-890; impeller IM-405; drive shaft SH-649; compression spring SP-419; mounting bracket BR-312; compression spring SP-225; compression spring SP-591; gasket GS-168; compression spring SP-225; compression spring SP-419; mounting bracket BR-312; compression spring SP-225; compression spring SP-591; gasket GS-168; compression spring SP-225; compression spring SP-419; mounting bracket BR-312; compression spring SP-225; compression spring SP-591; gasket GS-168; compression spring SP-225; compression spring SP-419; mounting bracket BR-312; compression spring SP-225; compression spring SP-591; gasket GS-168;",
+   "passages": [
+    "FC-2025-005#1",
+    "NOTE-028#0",
+    "NOTE-004#0",
+    "FC-2025-003#0",
+    "FC-2025-003#2",
+    "FC-2024-190#2",
+    "SA-2025-131#1",
+    "FC-2025-032#2"
+   ],
+   "correct": false,
+   "precision": 0.36363636363636365,
+   "recall": 0.6666666666666666
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q048",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "VES SOL METAL S.R.O.; KINLIN PRECISION SP. Z O.O.; Dexber Components\n\nANSWER: VES SOL METAL S.R.O.; KINLIN PRECISION SP. Z O.O.; Dexber Components",
+   "passages": [
+    "NOTE-024#0",
+    "NOTE-026#0",
+    "NOTE-017#0",
+    "SA-2024-022#1",
+    "SA-2024-068#1",
+    "FC-2025-003#1",
+    "NOTE-018#0",
+    "NOTE-016#0"
+   ],
+   "correct": false,
+   "precision": 0.3333333333333333,
+   "recall": 0.16666666666666666
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q049",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "The parts supplied by MOTOVTRE COMPONENTS KFT. are: mounting bracket BR-812; gasket GS-168.\n\nANSWER: mounting bracket BR-812; gasket GS-168",
+   "passages": [
+    "FC-2026-016#0",
+    "FC-2025-005#1",
+    "SA-2026-059#1",
+    "NOTE-002#0",
+    "FC-2024-190#1",
+    "SA-2024-068#0",
+    "SA-2024-022#1",
+    "SA-2024-092#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q050",
+  "type": "list",
+  "hybrid-k8": {
+   "answer": "From the passages, the part SH-649 is mentioned in the following contexts:\n- [FC-2025-032#2] Items covered by FC-2025-032, part 2 of the price list: impeller IM-405, drive shaft SH-649.\n- [SA-2025-042#1] Under clause 2.1 of SA-2025-042 the seller shall deliver the following items: check valve CV-472, drive shaft SH-649, compression spring SP-591, each with a material certificate.\n- [SA-2026-193#2] Annex C to SA-2026-193 lists the items in scope: drive shaft SH-212, drive shaft SH-649. Unit prices are fixed for the first twelve months.\n\nHowever, none of the passages explicitly name the suppliers for SH-649. The suppliers are only mentioned in the notes, but they are for different parts (e.g., GS-168, IM-470, BR-472). Therefore",
+   "passages": [
+    "FC-2025-032#2",
+    "SA-2025-042#1",
+    "SA-2026-193#2",
+    "NOTE-018#0",
+    "NOTE-002#0",
+    "NOTE-029#0",
+    "SA-2024-022#2",
+    "NOTE-024#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q051",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, FL-858 is mentioned in [FC-2026-193#2] and [SA-2025-186#1]. \n\nANSWER: 2",
+   "passages": [
+    "FC-2026-193#2",
+    "SA-2025-186#1",
+    "SA-2026-013#1",
+    "FC-2024-190#2",
+    "FC-2025-003#1",
+    "SA-2025-131#1",
+    "FC-2025-005#1",
+    "SA-2024-022#1"
+   ],
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q052",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at all the passages, BR-312 is mentioned in the following contracts: FC-2026-193; FC-2024-037; FC-2026-039; SA-2024-092; SA-2024-141; SA-2024-065; SA-2026-059; and SA-2026-013.\n\nANSWER: 8",
+   "passages": [
+    "FC-2026-193#1",
+    "FC-2024-037#1",
+    "FC-2026-039#1",
+    "SA-2024-092#1",
+    "SA-2024-141#1",
+    "SA-2026-059#1",
+    "SA-2024-065#1",
+    "SA-2026-013#1"
+   ],
+   "correct": true,
+   "predicted": 8
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q053",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "From the passages, the suppliers delivering to the Brno plant are Kinlin Components GmbH; Tredexmo Plastics; and Tredexmo. Additionally, Kinlin Castings was mentioned in relation to the Brno plant, though it's not confirmed as a supplier. However, based on the information provided, the confirmed suppliers are Kinlin Components GmbH, Tredexmo Plastics, and Tredexmo.\n\nANSWER: 3",
+   "passages": [
+    "SA-2024-055#0",
+    "SA-2024-065#0",
+    "SA-2024-115#0",
+    "NOTE-008#0",
+    "NOTE-019#0",
+    "NOTE-027#0",
+    "SA-2026-005#0",
+    "NOTE-018#0"
+   ],
+   "correct": true,
+   "predicted": 3
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q054",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "To determine how many contracts cover part BR-812, we examine each passage for mentions of BR-812:\n\n1. [FC-2026-193#2] - BR-812 is listed.\n2. [SA-2025-186#1] - BR-812 is listed.\n3. [FC-2025-005#1] - BR-812 is listed.\n4. [FC-2026-039#1] - BR-812 is listed.\n5. [SA-2024-192#1] - BR-812 is listed.\n6. [SA-2025-039#1] - BR-812 is listed.\n7. [SA-2026-193#1] - BR-812 is listed.\n8. [FC-2026-193#1] - BR-812 is listed.\n\nThere are 8 contracts that cover part BR-812.\n\nANSWER: 8",
+   "passages": [
+    "FC-2026-193#2",
+    "SA-2025-186#1",
+    "FC-2025-005#1",
+    "FC-2026-039#1",
+    "SA-2024-192#1",
+    "SA-2025-039#1",
+    "SA-2026-193#1",
+    "FC-2026-193#1"
+   ],
+   "correct": false,
+   "predicted": 8
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q055",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "To determine how many contracts cover part SH-212, we examine the passages that mention this part:\n\n1. [SA-2024-192#2] - Mentions SH-212.\n2. [SA-2026-193#2] - Mentions SH-212.\n3. [FC-2026-187#1] - Mentions SH-212.\n4. [FC-2024-037#2] - Mentions SH-212.\n5. [SA-2024-115#1] - Mentions SH-212.\n6. [SA-2025-039#2] - Mentions SH-212.\n7. [FC-2024-190#2] - Mentions SH-212.\n8. [SA-2024-022#2] - Mentions SH-212.\n\nEach of these is a separate contract covering part SH-212.\n\nANSWER: 8",
+   "passages": [
+    "SA-2024-192#2",
+    "SA-2026-193#2",
+    "FC-2026-187#1",
+    "FC-2024-037#2",
+    "SA-2024-115#1",
+    "SA-2025-039#2",
+    "FC-2024-190#2",
+    "SA-2024-022#2"
+   ],
+   "correct": false,
+   "predicted": 8
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q056",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "None of the passages mention part BU-163.\n\nANSWER: 0",
+   "passages": [
+    "FC-2025-003#1",
+    "SA-2026-013#1",
+    "SA-2026-005#2",
+    "FC-2026-193#1",
+    "FC-2024-037#1",
+    "FC-2026-193#2",
+    "FC-2024-190#2",
+    "FC-2025-005#1"
+   ],
+   "correct": true,
+   "predicted": 0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q057",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, the Brno plant is mentioned as the delivery location for the following contracts:\n- SA-2024-115#0\n- SA-2024-055#0\n- SA-2024-065#0\n\nEach of these contracts refers to a different supplier and thus a different part.\n\nANSWER: 3",
+   "passages": [
+    "SA-2024-115#0",
+    "SA-2024-092#0",
+    "SA-2026-005#0",
+    "FC-2026-165#0",
+    "SA-2024-055#0",
+    "SA-2024-065#0",
+    "SA-2026-193#0",
+    "SA-2024-068#0"
+   ],
+   "correct": false,
+   "predicted": 3
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q058",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "The contracts covering part VH-310 are SA-2026-013#1, SA-2024-115#2, and FC-2026-193#2. \n\nANSWER: 3",
+   "passages": [
+    "SA-2026-013#1",
+    "SA-2026-005#2",
+    "SA-2024-115#2",
+    "SA-2024-068#2",
+    "FC-2026-193#0",
+    "FC-2026-193#2",
+    "FC-2026-184#1",
+    "FC-2026-193#1"
+   ],
+   "correct": false,
+   "predicted": 3
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q059",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "To determine how many different parts are delivered to the Timisoara plant, we need to identify the contracts that mention delivery to this plant. The relevant contracts are:\n\n- FC-2026-165: Delivered to the buyer's plant in Timisoara.\n- FC-2026-193: Delivered to the buyer's plant in Porto (not Timisoara).\n- SA-2026-013: Delivered to the Timisoara plant.\n- FC-2026-187: Delivered to the Northfield plant in Timisoara.\n- FC-2025-005: Delivered to the Timisoara plant.\n\nThe contracts FC-2026-165, SA-2026-013, FC-2026-187, and FC-2025-005 mention delivery to the Timisoara plant. However, the question asks for the number of different parts, not the number of contracts. Since the passage does not specify different parts, only the delivery location, we cannot determine the number of different parts based on the given information.\n\nANSWER: 0",
+   "passages": [
+    "FC-2026-165#0",
+    "FC-2026-193#0",
+    "SA-2026-013#0",
+    "SA-2026-005#0",
+    "FC-2026-187#0",
+    "FC-2025-005#0",
+    "SA-2024-092#0",
+    "SA-2024-115#0"
+   ],
+   "correct": false,
+   "predicted": 0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q060",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "To determine how many contracts cover part FL-715, we examine the passages:\n\n- [SA-2024-047#1] lists flange FL-715.\n- [SA-2024-055#1] lists flange FL-715.\n- [FC-2025-032#1] lists flange FL-715.\n- [SA-2025-131#1] does not list FL-715.\n- [FC-2025-003#1] does not list FL-715.\n- [SA-2026-013#1] does not list FL-715.\n- [SA-2024-068#1] does not list FL-715.\n\nThus, the contracts covering FL-715 are SA-2024-047, SA-2024-055, and FC-2025-032.\n\nANSWER: 3",
+   "passages": [
+    "SA-2024-047#1",
+    "SA-2024-055#1",
+    "FC-2025-032#1",
+    "FC-2025-005#1",
+    "SA-2025-131#1",
+    "FC-2025-003#1",
+    "SA-2026-013#1",
+    "SA-2024-068#1"
+   ],
+   "correct": true,
+   "predicted": 3
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q061",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, PC-630 is mentioned in [FC-2024-190#1]. No other passage lists PC-630.\n\nANSWER: 1",
+   "passages": [
+    "FC-2024-190#1",
+    "SA-2026-005#2",
+    "SA-2024-092#1",
+    "FC-2026-187#1",
+    "FC-2025-005#1",
+    "FC-2024-190#2",
+    "FC-2025-003#2",
+    "SA-2026-013#1"
+   ],
+   "correct": true,
+   "predicted": 1
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q062",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "From the passages, the suppliers delivering to the Linz plant are Tredexmo; Oramotre Components; Kinora Forge; KINPELNEL SE B.V.; and Vessol Metal s.r.o. (though the latter's delivery status is pending).\n\nANSWER: 5",
+   "passages": [
+    "SA-2026-005#0",
+    "FC-2025-032#0",
+    "FC-2024-086#0",
+    "NOTE-003#0",
+    "FC-2024-037#0",
+    "NOTE-020#0",
+    "NOTE-010#0",
+    "NOTE-006#0"
+   ],
+   "correct": false,
+   "predicted": 5
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q063",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "From the passages, the suppliers delivering to the Gyor plant are: Kinpelnel; Mokin Plastics Kft.; BERORA METAL KFT.; Marastva Components s.r.o.; Kinlin Industries Ltd.; Vatov Seals A.S.; Kinlin Components.\n\nANSWER: 7",
+   "passages": [
+    "SA-2026-108#0",
+    "SA-2024-047#0",
+    "SA-2026-193#0",
+    "NOTE-022#0",
+    "SA-2026-059#0",
+    "FC-2026-041#0",
+    "NOTE-007#0",
+    "NOTE-011#0"
+   ],
+   "correct": false,
+   "predicted": 7
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q064",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "The question asks for the number of different parts delivered to the Porto plant. However, the provided passages do not specify the parts, only the suppliers and delivery locations. Therefore, it is not possible to determine the number of different parts.\n\nANSWER: Cannot be determined",
+   "passages": [
+    "FC-2026-193#0",
+    "FC-2026-039#0",
+    "SA-2025-131#0",
+    "SA-2024-192#0",
+    "SA-2024-141#0",
+    "FC-2026-165#0",
+    "FC-2025-160#0",
+    "FC-2026-116#0"
+   ],
+   "correct": false,
+   "predicted": null
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q065",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, SH-749 is mentioned in [FC-2026-116#1] and [FC-2026-039#2]. \n\nANSWER: 2",
+   "passages": [
+    "FC-2026-116#1",
+    "FC-2026-039#2",
+    "FC-2025-032#2",
+    "FC-2025-003#2",
+    "SA-2024-115#2",
+    "FC-2026-187#1",
+    "SA-2024-022#2",
+    "FC-2024-037#2"
+   ],
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q066",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, GS-168 is mentioned in the following contracts:\n- FC-2025-005#1\n- SA-2024-192#1\n- SA-2025-131#1\n- FC-2026-165#1\n- NOTE-002#0 (mentions GS-168 but does not cover a contract)\n- NOTE-029#0 (mentions GS-168 but does not cover a contract)\n- SA-2026-005#2 (does not mention GS-168)\n\nThe contracts that cover GS-168 are FC-2025-005#1, SA-2024-192#1, SA-2025-131#1, and FC-2026-165#1.\n\nANSWER: 4",
+   "passages": [
+    "FC-2025-005#1",
+    "SA-2024-192#1",
+    "SA-2025-131#1",
+    "NOTE-002#0",
+    "FC-2026-165#1",
+    "FC-2025-003#2",
+    "NOTE-029#0",
+    "SA-2026-005#2"
+   ],
+   "correct": true,
+   "predicted": 4
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q067",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "To determine how many contracts cover part BR-599, we examine each passage:\n\n1. [FC-2026-116#1] - Lists BR-599.\n2. [FC-2026-193#1] - Lists BR-599.\n3. [SA-2026-005#1] - Lists BR-599.\n4. [FC-2024-190#1] - Lists BR-599.\n5. [FC-2025-032#1] - Lists BR-599.\n6. [SA-2024-192#1] - Lists BR-599.\n7. [FC-2025-003#1] - Does not list BR-599.\n8. [SA-2024-092#1] - Does not list BR-599.\n\nBR-599 is covered in 6 contracts.\n\nANSWER: 6",
+   "passages": [
+    "FC-2026-116#1",
+    "FC-2026-193#1",
+    "SA-2026-005#1",
+    "FC-2024-190#1",
+    "FC-2025-032#1",
+    "SA-2024-192#1",
+    "FC-2025-003#1",
+    "SA-2024-092#1"
+   ],
+   "correct": true,
+   "predicted": 6
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q068",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "I will count the number of contracts that mention the part VH-204.\n\n1. [SA-2026-005#2] mentions VH-204.\n2. [SA-2024-047#2] mentions VH-204.\n3. [SA-2025-131#2] mentions VH-204.\n4. [SA-2024-192#2] mentions VH-204.\n5. [FC-2026-016#2] mentions VH-204.\n6. [SA-2026-059#2] mentions VH-204.\n7. [FC-2026-193#2] mentions VH-680, but not VH-204.\n\nThere are 6 contracts that cover part VH-204.\n\nANSWER: 6",
+   "passages": [
+    "SA-2026-005#2",
+    "SA-2024-047#2",
+    "SA-2025-131#2",
+    "SA-2024-192#2",
+    "SA-2026-013#1",
+    "FC-2026-016#2",
+    "SA-2026-059#2",
+    "FC-2026-193#2"
+   ],
+   "correct": true,
+   "predicted": 6
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q069",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a contract covering part FL-271. The only reference to FL-271 is in a note about a request from Vessol Metal s.r.o., but no contract is specified.\n\nANSWER: 0",
+   "passages": [
+    "SA-2026-013#1",
+    "FC-2026-193#2",
+    "FC-2025-003#1",
+    "FC-2024-037#3",
+    "FC-2026-187#2",
+    "FC-2026-193#3",
+    "FC-2025-005#1",
+    "NOTE-006#0"
+   ],
+   "correct": true,
+   "predicted": 0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q070",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at all the passages, the compression spring SP-225 is mentioned in the following contracts: FC-2024-190#2; SA-2025-186#2; SA-2024-192#2; FC-2025-003#2; FC-2024-086#1; FC-2026-016#2; and FC-2025-160#1. \n\nANSWER: 7",
+   "passages": [
+    "FC-2024-190#2",
+    "SA-2025-186#2",
+    "SA-2024-192#2",
+    "FC-2025-003#2",
+    "FC-2024-086#1",
+    "FC-2026-016#2",
+    "FC-2025-160#1",
+    "SA-2024-022#2"
+   ],
+   "correct": true,
+   "predicted": 7
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q071",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "From the passages, the suppliers delivering to the Timisoara plant are: Oramotre Components; Draora Castings; Vatov Seals; Bertre Plastics GmbH; Komoqu Castings; Kinpelnel Seals; Kinlin Castings.\n\nANSWER: 7",
+   "passages": [
+    "SA-2026-013#0",
+    "FC-2025-005#0",
+    "FC-2026-165#0",
+    "SA-2024-022#0",
+    "SA-2025-042#0",
+    "FC-2024-190#0",
+    "FC-2026-187#0",
+    "NOTE-005#0"
+   ],
+   "correct": true,
+   "predicted": 7
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q072",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, VH-680 is mentioned in the following contracts:\n- SA-2024-068#2\n- FC-2026-193#2\n- FC-2026-016#2\n\nANSWER: 3",
+   "passages": [
+    "SA-2025-131#2",
+    "SA-2024-068#2",
+    "SA-2026-005#2",
+    "FC-2026-193#2",
+    "FC-2026-016#2",
+    "SA-2026-013#1",
+    "FC-2026-184#1",
+    "FC-2025-005#1"
+   ],
+   "correct": false,
+   "predicted": 3
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q073",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, PC-455 is mentioned in the following contracts: SA-2026-059#2, FC-2026-187#1, FC-2025-160#1, and SA-2026-108#1. \n\nANSWER: 4",
+   "passages": [
+    "SA-2026-059#2",
+    "SA-2026-005#2",
+    "FC-2026-187#1",
+    "FC-2025-160#1",
+    "SA-2026-108#1",
+    "FC-2025-005#1",
+    "FC-2026-193#2",
+    "SA-2024-092#1"
+   ],
+   "correct": true,
+   "predicted": 4
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q074",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, BR-247 is mentioned in [FC-2026-039#1] and [SA-2024-141#1]. \n\nANSWER: 2",
+   "passages": [
+    "FC-2026-039#1",
+    "SA-2024-141#1",
+    "FC-2024-190#2",
+    "FC-2025-005#1",
+    "FC-2026-193#1",
+    "FC-2025-003#1",
+    "NOTE-030#0",
+    "FC-2024-037#1"
+   ],
+   "correct": true,
+   "predicted": 2
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q075",
+  "type": "count",
+  "hybrid-k8": {
+   "answer": "Looking at the passages, PC-590 is mentioned in [SA-2024-092#1]. No other passage lists PC-590.\n\nANSWER: 1",
+   "passages": [
+    "SA-2024-092#1",
+    "FC-2026-187#1",
+    "FC-2024-190#1",
+    "FC-2024-190#2",
+    "SA-2026-005#2",
+    "FC-2025-032#2",
+    "FC-2026-193#2",
+    "FC-2025-003#1"
+   ],
+   "correct": true,
+   "predicted": 1
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q076",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "None of the mentioned suppliers deliver BR-472. The incoming inspections mentioned are for SH-749, BR-312, SH-212, SH-628, SH-806, and no BR-472 is referenced.\n\nANSWER: None",
+   "passages": [
+    "NOTE-022#0",
+    "NOTE-028#0",
+    "NOTE-009#0",
+    "NOTE-023#0",
+    "SA-2026-059#0",
+    "FC-2026-041#0",
+    "NOTE-011#0",
+    "SA-2026-108#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q077",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of BR-472 are VESSOL METAL S.R.O. and the current suppliers of BR-472, which are not explicitly named in the provided passages. However, the delivery address for all contracts mentioned is the Northfield plant in Linz. Therefore, all suppliers mentioned in the contracts deliver to the Linz plant.\n\nANSWER: VESSOL METAL S.R.O.; current suppliers of BR-472",
+   "passages": [
+    "FC-2025-032#0",
+    "NOTE-010#0",
+    "NOTE-020#0",
+    "FC-2024-037#0",
+    "FC-2024-086#0",
+    "NOTE-003#0",
+    "SA-2026-005#0",
+    "NOTE-024#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q078",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "None of the suppliers mentioned in the passages provide BR-812. The mounting brackets referenced in the quality notes (BR-312, BR-599, BR-593) are not linked to any specific supplier in the provided passages.\n\nANSWER: None",
+   "passages": [
+    "FC-2025-160#0",
+    "SA-2025-039#0",
+    "FC-2026-116#0",
+    "FC-2026-184#0",
+    "NOTE-014#0",
+    "NOTE-025#0",
+    "NOTE-013#0",
+    "FC-2026-193#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q079",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "None of the mentioned suppliers deliver to the Gyor plant for IM-405. \n\nANSWER: None",
+   "passages": [
+    "NOTE-009#0",
+    "NOTE-007#0",
+    "NOTE-022#0",
+    "NOTE-011#0",
+    "NOTE-023#0",
+    "SA-2026-059#0",
+    "SA-2026-108#0",
+    "FC-2026-041#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q080",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of the pump casing PC-455 that supply the Porto plant are Tredex; Bertre Plastics GmbH; KINLIN CASTINGS B.V.; TREDEX CASTINGS S.A.\n\nANSWER: Tredex; Bertre Plastics GmbH; KINLIN CASTINGS B.V.; TREDEX CASTINGS S.A.",
+   "passages": [
+    "FC-2025-160#1",
+    "SA-2025-039#0",
+    "FC-2025-160#0",
+    "SA-2026-108#1",
+    "SA-2026-059#2",
+    "SA-2025-186#0",
+    "FC-2026-116#0",
+    "FC-2026-184#0"
+   ],
+   "correct": false,
+   "precision": 0.6666666666666666,
+   "recall": 0.6666666666666666
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q081",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The supplier of the bushing BU-503 is not explicitly mentioned in the provided passages. However, the Timisoara plant is the delivery address for multiple suppliers, including Kinlin Castings, Kinpelnel Seals, Komoqu Castings, and Bertre Plastics GmbH. Since the bushing BU-503 is listed in FC-2026-165, and the delivery address for that contract is not specified, it is not possible to definitively determine which supplier provides the bushing BU-503 to the Timisoara plant based on the given information.\n\nANSWER: Kinlin Castings; Kinpelnel Seals; Komoqu Castings; Bertre Plastics GmbH",
+   "passages": [
+    "SA-2024-022#0",
+    "SA-2025-042#0",
+    "FC-2026-165#1",
+    "FC-2026-187#0",
+    "FC-2024-190#0",
+    "SA-2026-013#0",
+    "FC-2025-005#0",
+    "NOTE-005#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q082",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of BR-247 mentioned are Tovmar Precision, but they deliver to Timisoara, not Kocaeli. No other suppliers of BR-247 are mentioned. \n\nANSWER: None",
+   "passages": [
+    "SA-2025-186#0",
+    "FC-2026-016#0",
+    "FC-2024-068#0",
+    "FC-2025-003#0",
+    "SA-2024-068#0",
+    "SA-2024-092#0",
+    "NOTE-026#0",
+    "NOTE-030#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q083",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of the impeller IM-405 are Oramotre Components; Kinora Forge. Both supply the Linz plant.\n\nANSWER: Oramotre Components; Kinora Forge",
+   "passages": [
+    "NOTE-003#0",
+    "FC-2025-032#2",
+    "FC-2025-032#0",
+    "FC-2024-086#0",
+    "NOTE-018#0",
+    "SA-2025-039#2",
+    "FC-2026-184#2",
+    "FC-2024-037#0"
+   ],
+   "correct": false,
+   "precision": 0.5,
+   "recall": 0.5
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q084",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The information provided does not mention any supplier delivering FL-858 or any other flange to the Linz plant. Therefore, there is no data to confirm which suppliers of FL-858 also deliver to the Linz plant.\n\nANSWER: None",
+   "passages": [
+    "FC-2025-032#0",
+    "FC-2024-086#0",
+    "NOTE-020#0",
+    "NOTE-003#0",
+    "NOTE-010#0",
+    "FC-2024-037#0",
+    "NOTE-006#0",
+    "SA-2026-005#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q085",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The supplier of VH-204 is Tredexmo, and they deliver to the Linz plant.\n\nANSWER: Tredexmo",
+   "passages": [
+    "FC-2025-032#0",
+    "NOTE-003#0",
+    "FC-2024-086#0",
+    "FC-2024-037#0",
+    "NOTE-010#0",
+    "SA-2026-005#2",
+    "NOTE-020#0",
+    "SA-2026-005#0"
+   ],
+   "correct": false,
+   "precision": 1.0,
+   "recall": 0.5
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q086",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The information provided does not mention any supplier delivering PC-455 or specify which suppliers deliver to the Gyor plant beyond the audits noted. Therefore, it is not possible to determine which suppliers of PC-455 also deliver to the Gyor plant based on the given data.\n\nANSWER: Unable to determine",
+   "passages": [
+    "NOTE-023#0",
+    "SA-2026-108#0",
+    "SA-2026-059#0",
+    "NOTE-009#0",
+    "FC-2026-041#0",
+    "NOTE-022#0",
+    "NOTE-007#0",
+    "NOTE-011#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q087",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "Komoqu Castings S.R.O.; KINLIN COMPONENTS GMBH; Draora Castings; Oramotre Components; Komoqu Castings; Kinpelnel Seals; Kinlin Castings; Bertre Plastics GmbH\n\nANSWER: Komoqu Castings S.R.O.; KINLIN COMPONENTS GMBH; Draora Castings; Oramotre Components; Komoqu Castings; Kinpelnel Seals; Kinlin Castings; Bertre Plastics GmbH",
+   "passages": [
+    "SA-2026-013#0",
+    "FC-2024-190#0",
+    "FC-2025-005#0",
+    "NOTE-002#0",
+    "SA-2025-042#0",
+    "NOTE-029#0",
+    "SA-2024-022#0",
+    "FC-2026-187#0"
+   ],
+   "correct": false,
+   "precision": 0.14285714285714285,
+   "recall": 0.5
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q088",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "Vatov Seals A.S.; Bertre Plastics GmbH; Komoqu Castings\n\nANSWER: Vatov Seals A.S.; Bertre Plastics GmbH; Komoqu Castings",
+   "passages": [
+    "NOTE-021#0",
+    "NOTE-030#0",
+    "NOTE-024#0",
+    "SA-2025-042#0",
+    "SA-2024-022#0",
+    "NOTE-016#0",
+    "SA-2025-039#1",
+    "NOTE-013#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q089",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of IM-405 are not explicitly listed in the provided passages. However, all suppliers mentioned deliver to the Kocaeli plant.\n\nANSWER: All suppliers; DEXBER COMPONENTS A.S.; MOTOVTRE COMPONENTS KFT.; PELKIN FORGE SP. Z O.O.; KINRANPEL FORGE KFT.; Tovmar Precision",
+   "passages": [
+    "SA-2025-186#0",
+    "FC-2026-016#0",
+    "FC-2025-003#0",
+    "FC-2024-068#0",
+    "SA-2024-068#0",
+    "SA-2024-092#0",
+    "SA-2025-039#2",
+    "NOTE-026#0"
+   ],
+   "correct": false,
+   "precision": 0.16666666666666666,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q090",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "KINLIN COMPONENTS GMBH; KINPELNEL SE B.V.; Tredexmo\n\nANSWER: KINLIN COMPONENTS GMBH; KINPELNEL SE B.V.; Tredexmo",
+   "passages": [
+    "FC-2024-068#1",
+    "NOTE-002#0",
+    "FC-2025-032#0",
+    "FC-2024-086#0",
+    "FC-2025-003#2",
+    "FC-2024-037#0",
+    "FC-2024-086#1",
+    "SA-2026-005#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q091",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of the compression spring SP-419 that supply the Porto plant are Berora; Tredex; Bertre Plastics GmbH.\n\nANSWER: Berora; Tredex; Bertre Plastics GmbH",
+   "passages": [
+    "NOTE-012#0",
+    "NOTE-004#0",
+    "FC-2024-190#2",
+    "SA-2025-039#0",
+    "SA-2025-039#2",
+    "SA-2026-059#2",
+    "FC-2025-160#0",
+    "SA-2025-186#2"
+   ],
+   "correct": false,
+   "precision": 0.3333333333333333,
+   "recall": 0.3333333333333333
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q092",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of the impeller IM-405 are Tredexmo Plastics and Kinlin Components GmbH. Among these, Tredexmo Plastics supplies the Brno plant.\n\nANSWER: Tredexmo Plastics;Kinlin Components GmbH",
+   "passages": [
+    "SA-2024-065#0",
+    "NOTE-018#0",
+    "NOTE-027#0",
+    "FC-2025-032#2",
+    "SA-2024-115#0",
+    "SA-2024-055#0",
+    "NOTE-008#0",
+    "SA-2025-186#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q093",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of the mounting bracket BR-599 are Berora Metal Kft. and Dexber Components. Among these, Dexber Components supply the Brno plant.\n\nANSWER: Dexber Components",
+   "passages": [
+    "NOTE-021#0",
+    "SA-2024-065#0",
+    "NOTE-025#0",
+    "NOTE-024#0",
+    "NOTE-001#0",
+    "NOTE-016#0",
+    "FC-2026-193#1",
+    "SA-2024-192#1"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q094",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of the flange FL-890 are Dexber and Kinlin Components GmbH. Both supply the Brno plant.\n\nANSWER: Dexber;Kinlin Components GmbH",
+   "passages": [
+    "SA-2024-065#0",
+    "SA-2026-013#1",
+    "SA-2024-055#0",
+    "NOTE-008#0",
+    "SA-2024-115#0",
+    "SA-2024-055#1",
+    "NOTE-019#0",
+    "SA-2025-042#0"
+   ],
+   "correct": true,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q095",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "None of the suppliers mentioned in the passages supply BR-812. The incoming inspections mentioned are for SH-806, BR-312, SH-212, GS-168, SH-749, and not BR-812.\n\nANSWER: None",
+   "passages": [
+    "NOTE-011#0",
+    "NOTE-028#0",
+    "NOTE-009#0",
+    "NOTE-007#0",
+    "SA-2026-059#0",
+    "NOTE-022#0",
+    "FC-2026-041#0",
+    "SA-2026-108#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q096",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of PC-455 are Tredexmo Plastics A.S. as per SA-2026-005, which delivers to the Linz plant. \n\nANSWER: Tredexmo Plastics A.S.",
+   "passages": [
+    "FC-2025-032#0",
+    "FC-2024-086#0",
+    "FC-2024-037#0",
+    "NOTE-010#0",
+    "NOTE-020#0",
+    "FC-2025-160#1",
+    "NOTE-003#0",
+    "SA-2026-005#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q097",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The question refers to suppliers of BR-599, but none of the provided passages mention BR-599 or its suppliers. Therefore, there is no information to determine which suppliers of BR-599 also deliver to the Linz plant.\n\nANSWER: None",
+   "passages": [
+    "FC-2025-032#0",
+    "FC-2024-086#0",
+    "FC-2024-037#0",
+    "NOTE-010#0",
+    "NOTE-003#0",
+    "NOTE-020#0",
+    "SA-2026-005#0",
+    "NOTE-006#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q098",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of CV-485 are Vessol Metal s.r.o. and KINRANPEL FORGE KFT. Both deliver to the Kocaeli plant.  \nANSWER: Vessol Metal s.r.o.;KINRANPEL FORGE KFT.",
+   "passages": [
+    "SA-2025-186#0",
+    "FC-2026-016#0",
+    "FC-2024-068#0",
+    "FC-2025-003#0",
+    "FC-2024-068#1",
+    "NOTE-015#0",
+    "SA-2024-092#0",
+    "SA-2024-068#0"
+   ],
+   "correct": false,
+   "precision": 0.5,
+   "recall": 0.5
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q099",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of the mounting bracket BR-867 are not explicitly mentioned in the provided passages. However, the Porto plant is the delivery address for Bertre Plastics GmbH, which supplies Northfield Pumps. Since the Porto plant is the delivery address, it is implied that Bertre Plastics GmbH supplies the Porto plant.\n\nANSWER: Bertre Plastics GmbH",
+   "passages": [
+    "NOTE-025#0",
+    "NOTE-014#0",
+    "NOTE-021#0",
+    "NOTE-013#0",
+    "FC-2026-016#1",
+    "NOTE-016#0",
+    "NOTE-024#0",
+    "FC-2025-160#0"
+   ],
+   "correct": false,
+   "precision": 0.0,
+   "recall": 0.0
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q100",
+  "type": "two-hop",
+  "hybrid-k8": {
+   "answer": "The suppliers of IM-405 are Kinpelnel Seals B.V. and Kinlin Castings. Both deliver to the Timisoara plant.\n\nANSWER: Kinpelnel Seals B.V.;Kinlin Castings",
+   "passages": [
+    "SA-2026-013#0",
+    "SA-2025-042#0",
+    "NOTE-005#0",
+    "SA-2024-022#0",
+    "FC-2024-190#0",
+    "FC-2025-005#0",
+    "FC-2026-187#0",
+    "SA-2025-039#2"
+   ],
+   "correct": false,
+   "precision": 0.5,
+   "recall": 0.5
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q101",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for FC-2024-068 is twelve months' written notice.\n\nANSWER: twelve months' written notice",
+   "passages": [
+    "FC-2024-086#2",
+    "FC-2024-068#2",
+    "FC-2026-016#3",
+    "FC-2026-116#2",
+    "SA-2024-068#3",
+    "FC-2024-190#3",
+    "FC-2026-039#3",
+    "FC-2026-184#3"
+   ],
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q102",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for FC-2026-165 is 3 months.\n\nANSWER: 3 months",
+   "passages": [
+    "FC-2025-003#3",
+    "FC-2026-165#3",
+    "FC-2025-005#2",
+    "FC-2024-086#2",
+    "FC-2026-039#3",
+    "FC-2026-016#3",
+    "FC-2024-190#3",
+    "FC-2026-116#2"
+   ],
+   "correct": true,
+   "predicted": [
+    3
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q103",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for SA-2024-192 is nine months.\n\nANSWER: 9 months",
+   "passages": [
+    "SA-2024-068#3",
+    "SA-2024-192#3",
+    "SA-2024-047#3",
+    "SA-2024-065#2",
+    "SA-2024-092#2",
+    "SA-2026-193#3",
+    "SA-2025-131#3",
+    "SA-2024-192#1"
+   ],
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q104",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for SA-2024-115 are net 45 days from receipt.\n\nANSWER: net 45 days from receipt",
+   "passages": [
+    "SA-2024-115#3",
+    "SA-2024-022#3",
+    "SA-2024-192#3",
+    "SA-2024-141#2",
+    "SA-2024-055#3",
+    "SA-2026-108#2",
+    "SA-2024-115#1",
+    "SA-2024-115#0"
+   ],
+   "correct": true,
+   "predicted": [
+    45
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q105",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for SA-2026-059 are net 60 days from receipt.\n\nANSWER: net 60 days from receipt",
+   "passages": [
+    "SA-2024-055#3",
+    "SA-2024-022#3",
+    "SA-2026-108#2",
+    "SA-2024-192#3",
+    "SA-2024-115#3",
+    "SA-2024-141#2",
+    "SA-2026-059#3",
+    "SA-2026-059#2"
+   ],
+   "correct": true,
+   "predicted": [
+    60
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q106",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms of FC-2025-160 are invoices due 30 days after receipt.\n\nANSWER: 30 days after receipt",
+   "passages": [
+    "FC-2026-193#3",
+    "FC-2026-041#2",
+    "FC-2025-032#3",
+    "FC-2026-187#2",
+    "FC-2026-165#3",
+    "FC-2024-037#3",
+    "FC-2024-068#2",
+    "FC-2025-160#2"
+   ],
+   "correct": true,
+   "predicted": [
+    30
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q107",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The provided passages do not include any information about the payment terms for FC-2026-039.\n\nANSWER: No information provided",
+   "passages": [
+    "FC-2026-193#3",
+    "FC-2024-068#2",
+    "FC-2025-032#3",
+    "FC-2024-037#3",
+    "FC-2026-041#2",
+    "FC-2026-187#2",
+    "FC-2026-165#3",
+    "SA-2026-108#2"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q108",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for SA-2026-013 is 9 months.\n\nANSWER: 9 months",
+   "passages": [
+    "SA-2026-013#2",
+    "SA-2025-039#3",
+    "SA-2026-005#3",
+    "SA-2024-065#2",
+    "SA-2026-193#3",
+    "SA-2026-059#3",
+    "FC-2026-016#3",
+    "SA-2024-068#3"
+   ],
+   "correct": true,
+   "predicted": [
+    9
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q109",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms of SA-2025-042 are invoices payable 75 days after receipt.\n\nANSWER: invoices are payable 75 days after receipt",
+   "passages": [
+    "SA-2024-022#3",
+    "SA-2026-108#2",
+    "SA-2024-055#3",
+    "SA-2024-192#3",
+    "SA-2024-115#3",
+    "SA-2024-141#2",
+    "SA-2025-042#2",
+    "FC-2025-032#3"
+   ],
+   "correct": true,
+   "predicted": [
+    75
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q110",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for SA-2026-108 are net 90 days from receipt.\n\nANSWER: net 90 days from receipt",
+   "passages": [
+    "SA-2026-108#2",
+    "SA-2024-141#2",
+    "SA-2024-192#3",
+    "SA-2024-055#3",
+    "SA-2024-022#3",
+    "SA-2024-115#3",
+    "SA-2026-108#0",
+    "SA-2026-108#1"
+   ],
+   "correct": true,
+   "predicted": [
+    90
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q111",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for SA-2025-186 are net 45 days after receipt.\n\nANSWER: net 45 days after receipt",
+   "passages": [
+    "SA-2024-055#3",
+    "SA-2026-108#2",
+    "SA-2024-192#3",
+    "SA-2024-022#3",
+    "SA-2024-141#2",
+    "SA-2024-115#3",
+    "SA-2025-186#3",
+    "SA-2025-186#2"
+   ],
+   "correct": true,
+   "predicted": [
+    45
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q112",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for FC-2026-193 are invoices payable net 60 days from receipt.\n\nANSWER: net 60 days from receipt",
+   "passages": [
+    "FC-2026-193#3",
+    "FC-2026-165#3",
+    "FC-2024-037#3",
+    "FC-2024-068#2",
+    "FC-2025-032#3",
+    "FC-2026-187#2",
+    "FC-2026-041#2",
+    "SA-2026-108#2"
+   ],
+   "correct": true,
+   "predicted": [
+    60
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q113",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for SA-2024-141 are invoices payable net 90 days from receipt.\n\nANSWER: invoices payable net 90 days from receipt",
+   "passages": [
+    "SA-2024-141#2",
+    "SA-2024-055#3",
+    "SA-2024-192#3",
+    "SA-2024-022#3",
+    "SA-2024-115#3",
+    "SA-2026-108#2",
+    "FC-2024-037#3",
+    "FC-2026-041#2"
+   ],
+   "correct": true,
+   "predicted": [
+    90
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q114",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for FC-2026-016 are not explicitly mentioned in the provided passages. However, the passage for FC-2026-016 mentions the parties involved and the place of delivery but does not specify the payment terms.\n\nANSWER: Not specified",
+   "passages": [
+    "FC-2026-187#2",
+    "FC-2026-193#3",
+    "FC-2026-041#2",
+    "FC-2026-016#0",
+    "FC-2024-068#2",
+    "FC-2026-165#3",
+    "FC-2025-032#3",
+    "FC-2024-037#3"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q115",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms of SA-2025-131 are invoices due 45 days after receipt.\n\nANSWER: 45 days after receipt",
+   "passages": [
+    "SA-2026-108#2",
+    "SA-2024-055#3",
+    "SA-2024-022#3",
+    "SA-2024-192#3",
+    "SA-2024-115#3",
+    "SA-2024-141#2",
+    "SA-2025-131#3",
+    "SA-2025-131#1"
+   ],
+   "correct": true,
+   "predicted": [
+    45
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q116",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for SA-2026-005 are net 30 days from receipt.\n\nANSWER: net 30 days from receipt",
+   "passages": [
+    "SA-2026-108#2",
+    "SA-2024-115#3",
+    "SA-2024-055#3",
+    "SA-2024-022#3",
+    "SA-2024-192#3",
+    "SA-2024-141#2",
+    "SA-2026-005#2",
+    "SA-2026-005#3"
+   ],
+   "correct": true,
+   "predicted": [
+    30
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q117",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for FC-2026-041 is twelve months' written notice.\n\nANSWER: twelve months' written notice",
+   "passages": [
+    "FC-2024-086#2",
+    "FC-2025-005#2",
+    "FC-2026-041#2",
+    "FC-2026-016#3",
+    "FC-2026-116#2",
+    "FC-2024-190#3",
+    "FC-2026-184#3",
+    "SA-2024-065#2"
+   ],
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q118",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for FC-2024-037 is three months.\n\nANSWER: 3 months",
+   "passages": [
+    "FC-2024-037#3",
+    "FC-2025-003#3",
+    "FC-2026-039#3",
+    "FC-2025-005#2",
+    "FC-2024-086#2",
+    "FC-2026-116#2",
+    "FC-2026-016#3",
+    "FC-2024-190#3"
+   ],
+   "correct": true,
+   "predicted": [
+    3
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q119",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for FC-2025-005 are not explicitly mentioned in the provided passages. However, the payment terms for related contracts (FC-2025-032 and FC-2024-037) are net 60 days and net 45 days respectively, but these are not directly applicable to FC-2025-005.\n\nANSWER: Not specified",
+   "passages": [
+    "FC-2026-187#2",
+    "FC-2026-041#2",
+    "FC-2026-193#3",
+    "FC-2025-032#3",
+    "FC-2025-005#1",
+    "FC-2025-005#0",
+    "FC-2024-037#3",
+    "FC-2026-165#3"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q120",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for SA-2025-039 is 12 months.\n\nANSWER: 12 months",
+   "passages": [
+    "SA-2025-039#3",
+    "SA-2025-131#3",
+    "SA-2024-068#3",
+    "SA-2026-005#3",
+    "SA-2025-186#3",
+    "SA-2024-065#2",
+    "SA-2026-013#2",
+    "SA-2026-059#3"
+   ],
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q121",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms for FC-2026-187 are invoices payable net 45 days from receipt.\n\nANSWER: invoices are payable net 45 days from receipt",
+   "passages": [
+    "FC-2026-187#2",
+    "FC-2026-193#3",
+    "FC-2026-041#2",
+    "FC-2026-165#3",
+    "FC-2024-037#3",
+    "FC-2025-032#3",
+    "FC-2024-068#2",
+    "FC-2026-016#0"
+   ],
+   "correct": true,
+   "predicted": [
+    45
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q122",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms of SA-2024-047 are invoices payable 75 days after receipt.\n\nANSWER: 75 days after receipt",
+   "passages": [
+    "SA-2024-022#3",
+    "SA-2024-192#3",
+    "SA-2024-141#2",
+    "SA-2024-115#3",
+    "SA-2024-055#3",
+    "SA-2026-108#2",
+    "SA-2024-047#3",
+    "FC-2024-037#3"
+   ],
+   "correct": true,
+   "predicted": [
+    75
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q123",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The provided passages do not include any information about the payment terms for FC-2026-116.\n\nANSWER: No information available",
+   "passages": [
+    "FC-2026-193#3",
+    "FC-2026-165#3",
+    "FC-2024-068#2",
+    "FC-2025-032#3",
+    "FC-2026-041#2",
+    "FC-2026-187#2",
+    "FC-2024-037#3",
+    "SA-2024-055#3"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": false
+  }
+ },
+ {
+  "id": "q124",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The payment terms of FC-2024-086 are invoices fall due 90 days after receipt.\n\nANSWER: invoices fall due 90 days after receipt",
+   "passages": [
+    "FC-2026-165#3",
+    "FC-2024-068#2",
+    "FC-2026-193#3",
+    "FC-2026-041#2",
+    "FC-2025-032#3",
+    "FC-2026-187#2",
+    "FC-2024-037#3",
+    "FC-2024-086#2"
+   ],
+   "correct": true,
+   "predicted": [
+    90
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q125",
+  "type": "open",
+  "hybrid-k8": {
+   "answer": "The notice period for FC-2025-003 is 6 months.\n\nANSWER: 6 months",
+   "passages": [
+    "FC-2025-003#3",
+    "FC-2026-016#3",
+    "FC-2026-116#2",
+    "FC-2026-039#3",
+    "FC-2025-160#2",
+    "FC-2024-086#2",
+    "FC-2025-005#2",
+    "SA-2025-039#3"
+   ],
+   "correct": true,
+   "predicted": [
+    6
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q126",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a contract with Vessol Metal for BR-867 delivered to Kocaeli, nor do they specify a notice period for such a contract.\n\nANSWER: None",
+   "passages": [
+    "NOTE-024#0",
+    "SA-2025-186#0",
+    "NOTE-014#0",
+    "NOTE-015#0",
+    "SA-2024-068#0",
+    "NOTE-006#0",
+    "SA-2024-092#0",
+    "NOTE-001#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q127",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a notice period for the contract with Marastva Components s.r.o. for goods delivered to Porto. \n\nANSWER: None",
+   "passages": [
+    "SA-2024-192#0",
+    "FC-2026-039#0",
+    "FC-2026-193#0",
+    "SA-2025-131#0",
+    "FC-2026-165#0",
+    "NOTE-019#0",
+    "SA-2026-059#0",
+    "SA-2024-141#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q128",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a notice period for the contract with Marastva Components s.r.o. for PC-455 delivered to Gyor.\n\nANSWER: None",
+   "passages": [
+    "SA-2026-059#0",
+    "SA-2024-192#0",
+    "SA-2026-193#0",
+    "NOTE-019#0",
+    "SA-2024-047#0",
+    "FC-2026-039#0",
+    "FC-2026-165#0",
+    "FC-2026-193#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q129",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention payment terms for Bertre Plastics supplying SH-806 to the Timisoara plant.\n\nANSWER: None of the provided passages mention payment terms for Bertre Plastics supplying SH-806 to the Timisoara plant.",
+   "passages": [
+    "SA-2024-022#0",
+    "FC-2025-160#0",
+    "FC-2026-187#0",
+    "FC-2024-190#0",
+    "SA-2025-042#0",
+    "FC-2025-032#0",
+    "FC-2026-165#0",
+    "SA-2026-013#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q130",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention payment terms for the contract under which Kinpelnel Seals supplies GS-645 to the Timisoara plant.\n\nANSWER: None of the provided passages mention payment terms for the contract under which Kinpelnel Seals supplies GS-645 to the Timisoara plant.",
+   "passages": [
+    "FC-2024-190#0",
+    "FC-2026-187#0",
+    "FC-2024-037#0",
+    "FC-2026-165#0",
+    "NOTE-005#0",
+    "SA-2025-042#0",
+    "FC-2026-041#0",
+    "SA-2024-022#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q131",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention payment terms for the contract under which Kinpelnel Seals supplies PC-630 to the Timisoara plant.\n\nANSWER: None of the provided passages mention payment terms for the contract under which Kinpelnel Seals supplies PC-630 to the Timisoara plant.",
+   "passages": [
+    "FC-2024-190#0",
+    "FC-2026-187#0",
+    "FC-2024-037#0",
+    "FC-2026-165#0",
+    "NOTE-005#0",
+    "SA-2025-042#0",
+    "FC-2026-041#0",
+    "FC-2024-068#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q132",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a notice period for a contract with Pelkin Forge for GS-551 delivered to Kocaeli.\n\nANSWER: None",
+   "passages": [
+    "FC-2025-003#0",
+    "NOTE-028#0",
+    "NOTE-004#0",
+    "SA-2024-068#0",
+    "SA-2024-092#0",
+    "FC-2024-068#0",
+    "FC-2026-165#0",
+    "SA-2025-131#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q133",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention payment terms for the contract under which Vessol Metal supplies SP-225 to the Kocaeli plant.\n\nANSWER: None of the provided passages mention payment terms for the contract under which Vessol Metal supplies SP-225 to the Kocaeli plant.",
+   "passages": [
+    "SA-2025-186#0",
+    "FC-2024-068#0",
+    "FC-2025-003#0",
+    "FC-2026-016#0",
+    "SA-2024-068#0",
+    "NOTE-015#0",
+    "SA-2024-092#0",
+    "NOTE-006#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q134",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The notice period is not mentioned in the provided passages. \n\nANSWER: Not specified",
+   "passages": [
+    "FC-2025-160#0",
+    "FC-2026-193#0",
+    "SA-2024-022#0",
+    "FC-2026-039#0",
+    "SA-2025-131#0",
+    "SA-2024-115#0",
+    "SA-2024-192#0",
+    "FC-2026-165#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q135",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The notice period for the contract with Bertre Plastics for SP-225 delivered to Porto is not explicitly mentioned in the provided passages.\n\nANSWER: Not specified",
+   "passages": [
+    "FC-2025-160#0",
+    "FC-2026-193#0",
+    "SA-2024-022#0",
+    "FC-2026-039#0",
+    "SA-2025-131#0",
+    "SA-2024-115#0",
+    "SA-2024-192#0",
+    "NOTE-004#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q136",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention payment terms for the contract involving Mokin Plastics supplying GS-645 to the Gyor plant.\n\nANSWER: None of the provided passages mention payment terms for the contract involving Mokin Plastics supplying GS-645 to the Gyor plant.",
+   "passages": [
+    "SA-2024-047#0",
+    "FC-2026-041#0",
+    "SA-2026-059#0",
+    "FC-2025-160#0",
+    "SA-2026-108#0",
+    "SA-2026-193#0",
+    "SA-2024-115#0",
+    "SA-2024-022#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q137",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The notice period for the contract with Berora Metal Kft. for IM-470 delivered to Gyor is not explicitly mentioned in the provided passages. However, the notice period for termination is generally 12 months, as noted in similar contracts.\n\nANSWER: 12 months",
+   "passages": [
+    "SA-2026-193#0",
+    "NOTE-018#0",
+    "NOTE-012#0",
+    "SA-2024-047#0",
+    "NOTE-001#0",
+    "FC-2026-039#3",
+    "FC-2026-165#0",
+    "SA-2025-131#3"
+   ],
+   "correct": true,
+   "predicted": [
+    12
+   ]
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q138",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The passages provided do not mention any specific payment terms for the contract under which Dexber Components supplies CV-126 to the Porto plant. \n\nANSWER: Information not available",
+   "passages": [
+    "FC-2026-039#0",
+    "SA-2024-065#0",
+    "FC-2026-116#0",
+    "FC-2026-184#0",
+    "FC-2025-160#0",
+    "SA-2024-068#0",
+    "SA-2025-039#0",
+    "FC-2026-193#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q139",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The provided passages do not mention payment terms for any contract involving Tredex Castings supplying CV-126 to the Porto plant.\n\nANSWER: Information not available",
+   "passages": [
+    "FC-2026-184#0",
+    "FC-2026-116#0",
+    "SA-2025-039#0",
+    "FC-2026-187#0",
+    "FC-2026-193#0",
+    "FC-2025-160#0",
+    "FC-2026-039#0",
+    "FC-2024-190#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q140",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The notice period for the contract with Vatov Seals for BU-503 delivered to Timisoara is not mentioned in the provided passages.\n\nANSWER: Not specified",
+   "passages": [
+    "FC-2026-165#0",
+    "NOTE-021#0",
+    "NOTE-009#0",
+    "NOTE-005#0",
+    "NOTE-007#0",
+    "FC-2024-190#0",
+    "FC-2026-193#0",
+    "FC-2026-039#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q141",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a notice period for the contract with Kinlin Castings for SH-212 delivered to Timisoara.\n\nANSWER: None",
+   "passages": [
+    "FC-2026-187#0",
+    "NOTE-016#0",
+    "FC-2026-165#0",
+    "NOTE-027#0",
+    "FC-2025-005#0",
+    "SA-2024-141#0",
+    "FC-2026-116#0",
+    "FC-2024-190#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q142",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a notice period for the contract with Kinlin Castings for SH-749 delivered to Porto.\n\nANSWER: None",
+   "passages": [
+    "FC-2026-116#0",
+    "SA-2024-141#0",
+    "FC-2026-193#0",
+    "FC-2026-187#0",
+    "FC-2026-184#0",
+    "FC-2026-039#0",
+    "SA-2025-131#0",
+    "NOTE-016#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q143",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The passages provided do not specify the payment terms for the contract under which Oramotre Components supplies FL-715 to the Linz plant. \n\nANSWER: Not specified",
+   "passages": [
+    "FC-2025-032#0",
+    "FC-2024-086#0",
+    "FC-2024-037#0",
+    "SA-2026-013#0",
+    "NOTE-020#0",
+    "SA-2026-005#0",
+    "NOTE-010#0",
+    "FC-2026-187#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q144",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a notice period for the contract with Bertre Plastics for BR-472 delivered to Timisoara.\n\nANSWER: None",
+   "passages": [
+    "SA-2024-022#0",
+    "FC-2025-160#0",
+    "SA-2024-115#0",
+    "FC-2026-165#0",
+    "FC-2026-193#0",
+    "SA-2024-047#0",
+    "FC-2026-039#0",
+    "FC-2024-190#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q145",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The question refers to payment terms for Tredexmo Plastics supplying SP-419 to the Brno plant. However, none of the provided passages mention payment terms or specify the item \"SP-419.\" Therefore, the payment terms cannot be determined from the given information.\n\nANSWER: Payment terms are not specified in the provided passages.",
+   "passages": [
+    "SA-2024-115#0",
+    "SA-2024-065#0",
+    "FC-2026-193#0",
+    "SA-2024-055#0",
+    "SA-2026-005#0",
+    "FC-2025-160#0",
+    "SA-2024-022#0",
+    "SA-2025-039#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q146",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention payment terms for Pelkin Forge supplying BR-472 to the Kocaeli plant.\n\nANSWER: None",
+   "passages": [
+    "FC-2025-003#0",
+    "FC-2024-068#0",
+    "SA-2025-186#0",
+    "NOTE-004#0",
+    "FC-2024-086#0",
+    "FC-2026-016#0",
+    "NOTE-017#0",
+    "NOTE-026#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q147",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The provided passages do not mention any payment terms for the contract under which Komoqu Castings supplies SH-649 to the Timisoara plant.\n\nANSWER: Information not available",
+   "passages": [
+    "SA-2025-042#0",
+    "FC-2026-187#0",
+    "FC-2025-005#0",
+    "FC-2024-190#0",
+    "SA-2024-022#0",
+    "SA-2026-013#0",
+    "FC-2026-165#0",
+    "FC-2026-116#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q148",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention payment terms for the supply of SH-806 or specify terms related to Vatov Seals supplying to the Timisoara plant.\n\nANSWER: None provided",
+   "passages": [
+    "FC-2026-165#0",
+    "FC-2024-190#0",
+    "FC-2026-187#0",
+    "SA-2025-042#0",
+    "NOTE-009#0",
+    "SA-2024-022#0",
+    "NOTE-007#0",
+    "FC-2024-037#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q149",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "The notice period for the contract with Komoqu Castings for SP-591 delivered to Timisoara is not mentioned in the provided passages.\n\nANSWER: Not specified",
+   "passages": [
+    "SA-2025-042#0",
+    "NOTE-029#0",
+    "FC-2025-005#0",
+    "FC-2026-165#0",
+    "FC-2026-187#0",
+    "FC-2026-193#0",
+    "SA-2024-055#2",
+    "FC-2026-039#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ },
+ {
+  "id": "q150",
+  "type": "graph-then-text",
+  "hybrid-k8": {
+   "answer": "None of the provided passages mention a notice period for the contract with Kinpelnel Seals for IM-127 delivered to Linz.\n\nANSWER: None of the provided passages mention a notice period for the contract with Kinpelnel Seals for IM-127 delivered to Linz.",
+   "passages": [
+    "FC-2024-037#0",
+    "FC-2024-190#0",
+    "SA-2026-005#0",
+    "FC-2026-165#0",
+    "FC-2024-086#0",
+    "NOTE-005#0",
+    "FC-2025-032#0",
+    "FC-2026-039#0"
+   ],
+   "correct": false,
+   "predicted": []
+  },
+  "graph-router-hybrid-text": {
+   "correct": true
+  }
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "passage_id": "SA-2026-089#0",
+  "item": {
+   "contract": "SA-2026-089",
+   "relation": "WITH_SUPPLIER",
+   "object": "Northfield Pumps"
+  },
+  "why": "supplier none",
+  "candidates": []
+ },
+ {
+  "passage_id": "SA-2025-092#0",
+  "item": {
+   "contract": "SA-2025-092",
+   "relation": "WITH_SUPPLIER",
+   "object": "Northfield Pumps"
+  },
+  "why": "supplier none",
+  "candidates": []
+ },
+ {
+  "passage_id": "FC-2026-019#0",
+  "item": {
+   "contract": "FC-2026-019",
+   "relation": "WITH_SUPPLIER",
+   "object": "Northfield Pumps"
+  },
+  "why": "supplier none",
+  "candidates": []
+ },
+ {
+  "passage_id": "SA-2024-160#0",
+  "item": {
+   "contract": "SA-2024-160",
+   "relation": "WITH_SUPPLIER",
+   "object": "Northfield Pumps"
+  },
+  "why": "supplier none",
+  "candidates": []
+ },
+ {
+  "passage_id": "SA-2024-058#0",
+  "item": {
+   "contract": "SA-2024-058",
+   "relation": "WITH_SUPPLIER",
+   "object": "Northfield Pumps"
+  },
+  "why": "supplier none",
+  "candidates": []
+ }
+]
