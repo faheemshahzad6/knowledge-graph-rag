@@ -1,5 +1,7 @@
 # Knowledge graph beside vector search
 
+Built and measured by [Coreferent](https://www.coreferent.com): how often a knowledge graph router answers questions about links, lists and counts exactly, against vector search. Write-up: [coreferent.com/work/knowledge-graph-rag](https://www.coreferent.com/work/knowledge-graph-rag). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository measures a knowledge graph used beside vector search for questions about company documents. A language model reads invented purchasing contracts, records who supplies which part to which plant in a graph with a fixed schema, and a router sends each question to a graph query, to text search, or to both. On 150 held-out questions, the graph router answered 92.7% exactly right (139 questions), against 29.3% (44) for vector search alone and 37.3% (56) for keyword and vector search together, all with the same open model, Qwen3 8B. The gap is in lists, counts and questions that combine two relations: for complete lists both text baselines answered 0 of 25 right and the router 22 of 25. On questions about what a named contract says, the graph adds nothing, and the router hands them to text search. The documents are invented by a seeded program, so this is a controlled test of the method, not a result on real contracts.
 
 ## Results
